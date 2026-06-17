@@ -1,0 +1,66 @@
+{
+  "record_id": "recuQigT8cSoemICS",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.intppcocco",
+    "Physical Parameter": [
+      "recCvmBGO3xlXfmzb"
+    ],
+    "CF Standard Name (from MIP Variables)": "net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_coccolithophores",
+    "Title": "Net Primary Mole Productivity of Carbon by coccolithophores",
+    "Description": "Vertically integrated primary (organic carbon) production by the coccolithophores component alone\n",
+    "Spatial Shape": [
+      "reckvHBTLxjE66EtW"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recRcscycoMRHxCPV"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recSyjdrYoAr76Hdr"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "In progress",
+    "UID": "83bbfb86-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-15T16:37:41.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "ocnBgchem...day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New"
+  },
+  "resolved_data": {
+    "cf_standard_name": "net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_coccolithophores",
+    "variable_root_name": "intppcocco",
+    "units": "",
+    "realm": ""
+  }
+}

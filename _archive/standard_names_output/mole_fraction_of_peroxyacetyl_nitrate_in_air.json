@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "mole_fraction_of_peroxyacetyl_nitrate_in_air": {
+      "units": "mol mol-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "pan": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "phycdiaz_tavg-u-hxy-sea",
+  "type": "branded_variable",
+  "drs_name": "phycdiaz_tavg-u-hxy-sea",
+  "cf_standard_name": "recQ4RYHItxHO0YgI",
+  "cf_units": "mol m-3",
+  "cf_sn_status": "approved",
+  "variable_root_name": "phycdiaz",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-u-hxy-sea",
+  "description": "Mole Concentration of Diazotrophs Expressed as Carbon in Sea Water\n\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recMww97ieDt3ijoy",
+  "cell_measures": "rect8r7Q7cnflaof7",
+  "history": ": registered",
+  "realm": "recas8grkdrjgfhgs",
+  "cmip6_compound_name": "Oday.phycdiaz",
+  "temporal_label": "tavg",
+  "vertical_label": "u",
+  "horizontal_label": "hxy",
+  "area_label": "sea",
+  "bn_status": "accepted"
+}

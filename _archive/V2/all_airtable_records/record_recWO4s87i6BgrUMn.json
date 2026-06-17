@@ -1,0 +1,104 @@
+{
+  "record_id": "recWO4s87i6BgrUMn",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.ch4Clim",
+    "Link to Ranking": [
+      "recugu0bTFBa80LUk"
+    ],
+    "Physical Parameter": [
+      "recbWSZVuFOFTCMbA"
+    ],
+    "Title": "Mole Fraction of CH4",
+    "Description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.\n",
+    "Spatial Shape": [
+      "recsxsSPtWl0iZIiE"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rechG68ZcbaFKg2xH"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recK05YA5DHiMbB5u"
+    ],
+    "UID": "a92e26e4-817c-11e6-a4e2-5404a60d96b5",
+    "Processing Note": "Report only for simulations (e.g., prescribed concentration pi-control run), in which the CH4 does not vary from one year to the next. Report 12 monthly values, starting with January, even if the values do not vary seasonally.  When calling CMOR, identify this variable as ch4global, not ch4.   If  CH4 is spatially uniform, omit this field, but report Global Mean Mole Fraction of CH4 (see the table entry after the next).  Are these the preferred units or should it be a unitless fraction?  Should this field be reported instead on model levels?  Or should we also require either the vertically integrated mole fraction (or mass?) of this species or the vertically integrated globally averaged mole fraction (or mass?)?\nCHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:monC CMIP7:mon, CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: mean within years time: mean over years CMIP7:area: mean where air time: mean within years time: mean over years,\n",
+    "Table Section (CMIP6)": "Amon_oth",
+    "Provenance": "Amon ((isd.003))",
+    "Temporal Shape": [
+      "recSCJKcum2FMH5CY"
+    ],
+    "Cell Methods": [
+      "recCsLONJkbfDjGTM"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recKiqsvydRyg1BkW"
+    ],
+    "Disambiguation": "Clim",
+    "Temporal Sampling Rate": 12,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 19,
+    "Size": 15.5952,
+    "Conditional": true,
+    "Modelling Realm - Primary": [
+      "rec19ZQWCIOrAKcWY"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recXFcZVkaUikLwTI"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "mol mol-1"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmosChem.mon.ch4_tclm-p19-hxy-air",
+    "Branded Variable Name": "ch4_tclm-p19-hxy-air",
+    "Dimensions": "longitude, latitude, plev19, time2"
+  },
+  "resolved_data": {}
+}

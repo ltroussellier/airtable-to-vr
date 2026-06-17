@@ -1,0 +1,73 @@
+{
+  "record_id": "recLbL5uUV269ZGT1",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Odec.tos",
+    "Min Rank": "1295",
+    "Physical Parameter": [
+      "recdtbHo6cGcbLTn2"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_surface_temperature",
+    "Title": "Sea Surface Temperature",
+    "Description": "This may differ from \"surface temperature\" in regions of sea ice or floating ice shelves. For models using conservative temperature as the prognostic field, they should report the top ocean layer as surface potential temperature, which is the same as surface in situ temperature.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8V3mckONBDqVvp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectHjXyV1w1WxoU0"
+    ],
+    "Processing Note": "Note change from CMIP5 K to CMIP6 C. Report on native horizontal grid as well as on a spherical latitude/longitude grid.\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:degC CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Odec ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "Rank by File Count": "1455",
+    "Rank by Volume": "1472",
+    "Rank by Submissions": "1295",
+    "UID": "47954cc8-bb0b-11e6-8316-5980f7b176d1",
+    "CMIP7 Frequency": [
+      "recL1Cc1KX7qeYwxD"
+    ],
+    "Link to Ranking": [
+      "recFT4YO9noZqWH0D"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.0684,
+    "Units (from Physical Parameter)": [
+      "degC"
+    ],
+    "CMIP7 Compound Name": "ocean.tos..dec.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "tos"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_surface_temperature",
+    "variable_root_name": "tos",
+    "units": "",
+    "realm": ""
+  }
+}

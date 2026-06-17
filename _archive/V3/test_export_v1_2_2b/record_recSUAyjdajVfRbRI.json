@@ -1,0 +1,84 @@
+{
+  "record_id": "recSUAyjdajVfRbRI",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "AERmon.ccn02",
+    "Physical Parameter": [
+      "recL4Ah93yLq3g4op"
+    ],
+    "CF Standard Name (from MIP Variables)": "number_concentration_of_cloud_condensation_nuclei_assuming_reference_relative_humidity",
+    "Title": "CCN concentration at 0.2 percent supersaturation",
+    "Description": "This is the concentration of cloud condensation nuclei (CCN) at 0.2% supersaturation, based on aerosol chemical composition and size\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Coordinates": [
+      "recJIJGNL2piVUUOz"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8PrPg7U6V50s1D"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Atmosphere"
+    ],
+    "Atmosphere author team review": "In progress",
+    "CMIP7 Variable Groups": "SO_BGC-cloud_atmos_composition_monthly, aerchemmip_3d_monthly",
+    "UID": "83bbfc19-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-05T16:11:09.000Z",
+    "Size": 492.47999999999996,
+    "Units (from Physical Parameter)": [
+      "m-3"
+    ],
+    "Modeling Realm - Secondary": [
+      "recHwMqwlLHC0aSSU"
+    ],
+    "CMIP7 Compound Name": "aerosol.ccn02.tavg-l-hxy-u.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "CF Standard Name (from Coordinates)": [
+      "relative_humidity"
+    ],
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Southern Ocean Biogeochemistry to Clouds, Understanding the role of atmospheric composition for air quality and climate change",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, fast-track, picontrol, deck, aerchemmip, deck, fast-track, historical, scenarios",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, esm-piControl, piControl, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, hist-piAer, hist-piAQ, piClim-CH4, esm-scen7-vlho-AQ, piClim-aer, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, alevel, time, rh100p2pct",
+    "Status": "New",
+    "Branded Variable Name": "ccn02_tavg-l-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "ccn02"
+  },
+  "resolved_data": {
+    "cf_standard_name": "number_concentration_of_cloud_condensation_nuclei_assuming_reference_relative_humidity",
+    "variable_root_name": "ccn02",
+    "units": "",
+    "realm": ""
+  }
+}

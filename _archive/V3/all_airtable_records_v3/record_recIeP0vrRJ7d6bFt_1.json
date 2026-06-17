@@ -1,0 +1,77 @@
+{
+  "record_id": "recIeP0vrRJ7d6bFt",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.phos",
+    "Physical Parameter": [
+      "recbINoBNJNlmaVHj"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_water_ph_reported_on_total_scale",
+    "Title": "Surface pH",
+    "Description": "Near surface negative log10 of hydrogen ion concentration with the concentration expressed as mol H kg-1.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recRcscycoMRHxCPV"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "In progress",
+    "CMIP7 Variable Groups": "DCPP_Wider",
+    "UID": "83bbfb7b-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-09T16:12:45.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "ocnBgchem.ph.tavg-z0m-hxy-sea.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes",
+    "Experiment Groups (from Opportunity)": "dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps",
+    "List of Experiments": "dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim",
+    "Dimensions": "longitude, latitude, time",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/65",
+    "Status": "New",
+    "Branded Variable Name": "ph_tavg-z0m-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "ph"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_water_ph_reported_on_total_scale",
+    "variable_root_name": "phos",
+    "units": "",
+    "realm": ""
+  }
+}

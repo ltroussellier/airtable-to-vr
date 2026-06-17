@@ -1,0 +1,68 @@
+{
+  "record_id": "rec5gzcDHj5VDPSq6",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.phynano",
+    "Physical Parameter": [
+      "recVHnHKSjhtCD3wT"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_concentration_of_nanophytoplankton_expressed_as_carbon_in_sea_water",
+    "Title": "Mole Concentration of Nanophytoplankton Expressed as Carbon in Sea Water",
+    "Description": "Mole Concentration of Nanophytoplankton only Expressed as Carbon in Sea Water\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "ISSUE: missing CF name\n",
+    "Positive Direction": "down",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Theme": [
+      "Earth System",
+      "Ocean & sea-ice"
+    ],
+    "UID": "83bbfb4e-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-24T09:00:41.000Z",
+    "Size": 410.4,
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "ocnBgchem.phynano..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "phynano"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_concentration_of_nanophytoplankton_expressed_as_carbon_in_sea_water",
+    "variable_root_name": "phynano",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "record_id": "reczDsUB4nIIA92Ee",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlev.huss",
+    "Physical Parameter": [
+      "recAcmZKNbKOhHuD2"
+    ],
+    "CF Standard Name (from MIP Variables)": "specific_humidity",
+    "Title": "Near-Surface Specific Humidity",
+    "Description": "Near-surface (usually, 2 meter) specific humidity.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rec7wqN9JO80dJLik"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recpsnDjJLTeInpni"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectxxiQQwBXUszgx"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Atmosphere",
+      "Land & land-ice"
+    ],
+    "Atmosphere author team review": "In progress",
+    "Land & land-ice author team review": "In progress",
+    "Cross-thematic group review comment": "What is the point of having this information if 3 hr time aggregated information is provided on all of these variables or is it supposed to be samples? [CA] 3hr.huss is a BCV but it's instantaneous samples (time-point, time: point) while this variable is averaged (time-intv, time: mean). [JA] [CA] ok!",
+    "CMIP7 Variable Groups": "landice_global_allfreq",
+    "UID": "83bbfc79-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Created": "2024-09-08T20:21:22.000Z",
+    "Size": 998.64,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "CMIP7 Compound Name": "atmos.huss.tavg-h2m-hxy-u.6hr.GLB",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Ice sheet mass loss, contributions to sea level rise and freshwater flux input to the climate system\"",
+    "Experiment Groups (from Opportunity)": "scenarios, historical, picontrol, ismip7-scenario-extensions",
+    "List of Experiments": "scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, esm-scen7-hc-ext, scen7-vlloc-ext, esm-scen7-vlloc-ext, scen7-hc-ext-os, esm-scen7-hc-ext-os, scen7-mlc-ext, esm-scen7-mlc-ext, scen7-mc-ext, esm-scen7-mc-ext",
+    "Dimensions": "longitude, latitude, time, height2m",
+    "Status": "New",
+    "Branded Variable Name": "huss_tavg-h2m-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "huss"
+  },
+  "resolved_data": {
+    "cf_standard_name": "specific_humidity",
+    "variable_root_name": "huss",
+    "units": "",
+    "realm": ""
+  }
+}

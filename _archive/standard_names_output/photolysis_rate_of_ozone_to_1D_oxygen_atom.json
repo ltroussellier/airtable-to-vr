@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "photolysis_rate_of_ozone_to_1D_oxygen_atom": {
+      "units": "s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "photo1d": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "proposed name: photolysis\\_rate\\_of\\_ozone\\_to\\_O1D\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

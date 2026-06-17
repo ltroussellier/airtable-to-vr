@@ -1,0 +1,80 @@
+{
+  "record_id": "rec5BVjX2vBBZxLrI",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFsubhr.rsucs",
+    "Min Rank": "483",
+    "Physical Parameter": [
+      "rec4nl7n60Qkjt4ri"
+    ],
+    "CF Standard Name (from MIP Variables)": "upwelling_shortwave_flux_in_air_assuming_clear_sky",
+    "Title": "Upwelling Clear-Sky Shortwave Radiation",
+    "Description": "Upwelling clear-sky shortwave radiation  (includes the fluxes at the surface and TOA)\n",
+    "Spatial Shape": [
+      "recx9BylPVPNwyNPY"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recx54SUeoVKSCnkb"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNk1shTc8o7WtPq"
+    ],
+    "Processing Note": "Report on model half-levels (i.e., interfaces between model layers).\nCHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:subhrPt CMIP7:subhr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "up",
+    "Provenance": "CFsubhr ((isd.003))",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recw2P7dIoSLBoQMB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "CMIP7 Variable Groups": "cfmip_subhr, CFMIP_cfSites",
+    "Rank by File Count": "1324",
+    "Rank by Volume": "483",
+    "Rank by Submissions": "956",
+    "UID": "a955260e-817c-11e6-a4e2-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recbz2ZCDbDopspbN"
+    ],
+    "Link to Ranking": [
+      "reciebkOmZgUg0AM8"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1892.1599999999999,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "atmos.rsucs.tpt-l-hxys-u.subhr.GLB",
+    "Temporal Sampling Rate": "262800",
+    "Horizontal Mesh": "120",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "alevhalf, site, time1",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "rsucs_tpt-l-hxys-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "rsucs"
+  },
+  "resolved_data": {
+    "cf_standard_name": "upwelling_shortwave_flux_in_air_assuming_clear_sky",
+    "variable_root_name": "rsucs",
+    "units": "",
+    "realm": ""
+  }
+}

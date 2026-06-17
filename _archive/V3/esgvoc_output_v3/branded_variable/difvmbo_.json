@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "difvmbo_",
+  "type": "branded_variable",
+  "drs_name": "difvmbo_",
+  "cf_standard_name": "ocean_vertical_momentum_diffusivity_due_to_background",
+  "cf_units": "m2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "difvmbo",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Vertical/dianeutral diffusivity applied to momentum due to the background (i.e. caused by a time invariant imposed field which may be either constant over the globe or spatially varying, depending on the ocean model used).\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevel",
+    "time2"
+  ],
+  "cell_methods": "recnSauaAzN5AcbyB",
+  "cell_measures": "recxdGFHrfcEVyUXq",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Oclim.difvmbo",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

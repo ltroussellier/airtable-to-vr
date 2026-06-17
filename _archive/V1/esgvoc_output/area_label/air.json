@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "air",
+  "type": "area_label",
+  "drs_name": "air",
+  "description": "Area label: air",
+  "label": "air"
+}

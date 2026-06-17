@@ -1,0 +1,74 @@
+{
+  "record_id": "rechmpty4UbMpOo0Y",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Odec.uo",
+    "Min Rank": "1280",
+    "Physical Parameter": [
+      "recCsKn6vadxXDfab"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_water_x_velocity",
+    "Title": "Sea Water X Velocity",
+    "Description": "Prognostic x-ward velocity component resolved by the model.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8V3mckONBDqVvp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectHjXyV1w1WxoU0"
+    ],
+    "Processing Note": "Report on native horizontal grid. Online mapping to depth/pressure vertical grid if depth or pressure are not native.\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:time: mean CMIP7:area: mean where sea time: mean, CHANGE SINCE CMIP6 in Cell Measures - CMIP6:::OPT CMIP7:area: areacello volume: volcello,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m s-1 CMIP7:null,\n",
+    "Provenance": "Odec ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "Rank by File Count": "1489",
+    "Rank by Volume": "1280",
+    "Rank by Submissions": "1295",
+    "UID": "4795ac40-bb0b-11e6-8316-5980f7b176d1",
+    "CMIP7 Frequency": [
+      "recL1Cc1KX7qeYwxD"
+    ],
+    "Link to Ranking": [
+      "recEbYorbXEDLc8UX"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 3.42,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean.uo..dec.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "uo"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_water_x_velocity",
+    "variable_root_name": "uo",
+    "units": "",
+    "realm": ""
+  }
+}

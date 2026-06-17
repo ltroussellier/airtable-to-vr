@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "difmxybo2d_",
+  "type": "branded_variable",
+  "drs_name": "difmxybo2d_",
+  "cf_standard_name": "ocean_momentum_xy_biharmonic_diffusivity",
+  "cf_units": "m4 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "difmxybo2d",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Lateral biharmonic viscosity applied to the momentum equations.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time2"
+  ],
+  "cell_methods": "recnSauaAzN5AcbyB",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Oclim.difmxybo2d",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

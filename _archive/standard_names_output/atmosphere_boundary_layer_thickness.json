@@ -1,0 +1,76 @@
+{
+  "standard_name": {
+    "atmosphere_boundary_layer_thickness": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "minpblz": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmin-u-hxy-u": {
+              "brand_description": "minimum boundary layer height during the day (add cell\\_methods attribute: \"time: minimum\")\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean time: minimum",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tmin",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "bldep": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hxy-u": {
+              "brand_description": "Boundary Layer Depth every 3 hours\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+              ],
+              "cell_methods": "area: mean time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "maxpblz": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmax-u-hxy-u": {
+              "brand_description": "maximum boundary layer height during the day (add cell\\_methods attribute: \"time: maximum\")\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean time: maximum",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tmax",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}
