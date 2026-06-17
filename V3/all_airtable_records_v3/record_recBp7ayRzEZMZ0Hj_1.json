@@ -1,0 +1,65 @@
+{
+  "record_id": "recBp7ayRzEZMZ0Hj",
+  "status": "invalid",
+  "validation_issues": [
+    "missing_cf_standard_name"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.ppalg",
+    "CF Standard Name (from MIP Variables)": "tendency_of_mole_concentration_of_particulate_organic_matter_expressed_as_carbon_in_sea_water_due_to_net_primary_production_by_algae",
+    "Title": "Net Primary Production of Particulate Organic Matter by Algae",
+    "Description": "Tendency of mole concentration of particulate organic matter expressed in terms of carbon mole-fraction in sea-water (mol m-3 s-1) due to net primary production by algae.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Comments": [
+      "recehmU1JOUbk9KQg"
+    ],
+    "Theme": [
+      "Impacts & adaptation"
+    ],
+    "UID": "83bbfb9e-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-16T08:11:51.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "mol m-3 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Junk"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "",
+    "variable_root_name": "ppalg",
+    "units": "",
+    "realm": ""
+  }
+}

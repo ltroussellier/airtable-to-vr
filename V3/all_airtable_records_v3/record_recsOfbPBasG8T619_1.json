@@ -1,0 +1,93 @@
+{
+  "record_id": "recsOfbPBasG8T619",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Lmon.npp",
+    "Min Rank": "85",
+    "Physical Parameter": [
+      "recR6bOkEjAtGRw4p"
+    ],
+    "CF Standard Name (from MIP Variables)": "net_primary_productivity_of_biomass_expressed_as_carbon",
+    "Title": "Net Primary Production on Land as Carbon Mass Flux [kgC m-2 s-1]",
+    "Description": "\"Production of carbon\" means the production of biomass expressed as the mass of carbon which it contains. Net primary production is the excess of gross primary production (rate of synthesis of biomass from inorganic precursors) by autotrophs (\"producers\"), for example, photosynthesis in plants or phytoplankton, over the rate at which the autotrophs themselves respire some of this biomass. \"Productivity\" means production per unit area. The phrase \"expressed\\_as\" is used in the construction A\\_expressed\\_as\\_B, where B is a chemical constituent of A. It means that the quantity indicated by the standard name is calculated solely with respect to the B contained in A, neglecting all other chemical constituents of A.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckTnRVMTlLXdLTA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "needed for any model that does not compute GPP\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "down",
+    "Provenance": "Lmon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CDRMIP",
+      "DCPP",
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "C4MIP",
+      "CMIP",
+      "CMIP5",
+      "LS3MIP",
+      "PMIP",
+      "VIACSAB"
+    ],
+    "CMIP7 Variable Groups": "c4mip_land_cn_cycle_monthly, DCPP_Wider, land_carbon_cycle_tier1, FireMIP_monthly, ref_impacts_and_adaptation",
+    "Rank by File Count": "85",
+    "Rank by Volume": "579",
+    "Rank by Submissions": "144",
+    "UID": "bab26690-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec8ma7tLOnlzzAXO"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "land.npp.tavg-u-hxy-lnd.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes, Constructing a Global Carbon Budget, Benchmarking and Attributing Changes to Global Carbon and other Biogeochemical Cycles, Role of fire in the Earth system, Rapid Evaluation Framework",
+    "Experiment Groups (from Opportunity)": "dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps, fast-track, historical, scenarios, fast-track, historical, scenarios, picontrol, historical, scenarios, firemip_deck_subset, firemip_fast-track_subset, firemip-nonfasttrack, fast-track, deck",
+    "List of Experiments": "dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-4xCO2, piClim-anthro, piClim-control, piControl, dcppB-forecast-cmip6, land-hist, hist-nat, hist-aer, hist-GHG, historical, esm-hist, hist-noFire, esm-s7h-noFireChange, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "npp_tavg-u-hxy-lnd",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "npp"
+  },
+  "resolved_data": {
+    "cf_standard_name": "net_primary_productivity_of_biomass_expressed_as_carbon",
+    "variable_root_name": "npp",
+    "units": "",
+    "realm": ""
+  }
+}

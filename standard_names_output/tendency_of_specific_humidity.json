@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "tendency_of_specific_humidity": {
+      "units": "s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "tnhus": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "Tendency of Specific Humidity\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

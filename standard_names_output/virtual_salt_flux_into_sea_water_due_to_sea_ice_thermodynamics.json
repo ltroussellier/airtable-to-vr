@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "virtual_salt_flux_into_sea_water_due_to_sea_ice_thermodynamics": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "vsfsit": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "This variable measures the virtual salt flux into sea water due to the melting of sea ice. It is set to zero in models which receive a real water flux.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

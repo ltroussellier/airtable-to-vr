@@ -1,0 +1,81 @@
+{
+  "record_id": "rec7dsMb6JusVCkZi",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.fgco2abio",
+    "Min Rank": "891",
+    "Physical Parameter": [
+      "recASr7NrClnEZBOI"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_downward_mass_flux_of_carbon_dioxide_abiotic_analogue_expressed_as_carbon",
+    "Title": "Surface Downward Mass Flux of Carbon as Abiotic CO2 [kgC m-2 s-1]",
+    "Description": "Gas exchange flux of abiotic CO2 (positive into ocean)\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rece3ISIXdShIMuSy"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time depth0m CMIP7:longitude latitude time  depth0m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "down",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "C4MIP",
+      "CMIP5"
+    ],
+    "Rank by File Count": "1211",
+    "Rank by Volume": "891",
+    "Rank by Submissions": "1401",
+    "UID": "baa0dc68-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recrZ8adjcSSSlzS9"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem...mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "depth"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, depth0m",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_downward_mass_flux_of_carbon_dioxide_abiotic_analogue_expressed_as_carbon",
+    "variable_root_name": "fgco2abio",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "dispkexyfo2d_",
+  "type": "branded_variable",
+  "drs_name": "dispkexyfo2d_",
+  "cf_standard_name": "ocean_kinetic_energy_dissipation_per_unit_area_due_to_xy_friction",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "dispkexyfo2d",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Depth integrated impacts on kinetic energy arising from lateral frictional dissipation associated with Laplacian and/or biharmonic viscosity. For CMIP5, this diagnostic was 3d, whereas the CMIP6 depth integrated diagnostic is sufficient for many purposes and reduces archive requirements.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time2"
+  ],
+  "cell_methods": "recnSauaAzN5AcbyB",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Oclim.dispkexyfo2d",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

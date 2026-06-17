@@ -1,0 +1,72 @@
+{
+  "record_id": "recthbcfnvE57TntV",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.ppdiat",
+    "Min Rank": "246",
+    "Physical Parameter": [
+      "recTVdpqVh1EIsIiR"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_mole_concentration_of_particulate_organic_matter_expressed_as_carbon_in_sea_water_due_to_net_primary_production_by_diatoms",
+    "Title": "Net Primary Organic Carbon Production by Diatoms",
+    "Description": "Primary (organic carbon) production by the diatom component alone\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-3 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "C4MIP [C_Ocean_T2]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "C4MIP"
+    ],
+    "Rank by File Count": "1056",
+    "Rank by Volume": "246",
+    "Rank by Submissions": "1230",
+    "UID": "e708a206-aa7f-11e6-9a4a-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec6ieuSqRh316wLJ"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 410.4,
+    "Units (from Physical Parameter)": [
+      "mol m-3 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_mole_concentration_of_particulate_organic_matter_expressed_as_carbon_in_sea_water_due_to_net_primary_production_by_diatoms",
+    "variable_root_name": "ppdiat",
+    "units": "",
+    "realm": ""
+  }
+}

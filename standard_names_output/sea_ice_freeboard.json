@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "sea_ice_freeboard": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "sifb": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-si": {
+              "brand_description": "Mean height of sea-ice surface (i.e. snow-ice interface when snow covered) above sea level. This follows the classical definition of freeboard for in situ observations. In the satellite community, sometimes the total height of sea ice and snow above sea level is referred to as freeboard. This can easily be calculated by adding sisnthick to sifb.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sea_ice (mask=siconc)",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "si",
+              "realm": "seaice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

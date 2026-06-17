@@ -1,0 +1,72 @@
+{
+  "record_id": "rec2idj8HjEbJXdfs",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hr.ta",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "reckUZ0RJ96xKMcVZ"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_temperature",
+    "Title": "Air Temperature",
+    "Description": "Pressure levels (3)\n",
+    "Spatial Shape": [
+      "recxjo3T8qgdutrxH"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recgaMbMOhCao3mR3"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recubFAMTAWyFMsVB"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where air time: point,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:K CMIP7:null,\n",
+    "Provenance": "HighResMIP [1hr_energy]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recgyKgOmMbUgk4Ce"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "HighResMIP"
+    ],
+    "CMIP7 Variable Groups": "atmosphere_hourly",
+    "UID": "8bb14612-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "reciPhcxeakNVntJ9"
+    ],
+    "Link to Ranking": [
+      "recS7f1jzPh7ePbe0"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 17975.52,
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.ta..1hr.",
+    "Temporal Sampling Rate": "87600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "3",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev3, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "ta"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_temperature",
+    "variable_root_name": "ta",
+    "units": "",
+    "realm": ""
+  }
+}

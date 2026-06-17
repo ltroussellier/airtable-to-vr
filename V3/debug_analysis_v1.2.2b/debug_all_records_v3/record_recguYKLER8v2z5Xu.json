@@ -1,0 +1,75 @@
+{
+  "record_id": "recguYKLER8v2z5Xu",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.hus",
+    "Min Rank": "295",
+    "Physical Parameter": [
+      "recfjreFM7dLfTLfU"
+    ],
+    "CF Standard Name (from MIP Variables)": "specific_humidity",
+    "Title": "Specific Humidity",
+    "Description": "in Amon\n",
+    "Spatial Shape": [
+      "recyKtKcf7G4B86os"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where air,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n",
+    "Provenance": "HighResMIP [Amon_ext]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "HighResMIP"
+    ],
+    "Rank by File Count": "321",
+    "Rank by Volume": "295",
+    "Rank by Submissions": "366",
+    "UID": "81d83384-aa6a-11e6-9736-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec26i6SvY3R9MZJK"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 57.455999999999996,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.hus..mon.",
+    "Conditional": true,
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "7",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev7h, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "hus"
+  },
+  "resolved_data": {
+    "cf_standard_name": "specific_humidity",
+    "variable_root_name": "hus",
+    "units": "",
+    "realm": ""
+  }
+}

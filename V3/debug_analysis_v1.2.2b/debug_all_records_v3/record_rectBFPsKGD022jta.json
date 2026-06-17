@@ -1,0 +1,72 @@
+{
+  "record_id": "rectBFPsKGD022jta",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.rsdsis",
+    "Physical Parameter": [
+      "recOqJQIPp6duKFlU"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_downwelling_shortwave_flux_in_air",
+    "Title": "Surface Downwelling Shortwave Radiation over Ice Sheets",
+    "Description": "Surface Downwelling Shortwave Radiation over the ice-sheet covered portion of a grid cell, including snow. Can be used for computation of surface albedo.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "other than the different rule for spatial averaging, the variable is equivalent to Amon.rsds.\n",
+    "Positive Direction": "down",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recZq8CuyJVB6yy1g"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "UID": "80ab7202-a698-11ef-914a-613c0433d878",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-11-15T14:58:45.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "Flag - known issue": true,
+    "Modeling Realm - Secondary": [
+      "rec5hM5nmOwUTOQdi"
+    ],
+    "CMIP7 Compound Name": "land.rsds.tavg-u-hxy-is.mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Junk"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/68",
+    "Status": "Rejected",
+    "Branded Variable Name": "?_tavg-u-hxy-is",
+    "variableRootDD (from Physical Parameter)": "rsds"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+    "variable_root_name": "rsdsis",
+    "units": "",
+    "realm": ""
+  }
+}

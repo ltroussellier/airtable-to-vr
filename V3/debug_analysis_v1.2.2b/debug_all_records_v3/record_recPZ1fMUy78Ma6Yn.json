@@ -1,0 +1,80 @@
+{
+  "record_id": "recPZ1fMUy78Ma6Yn",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oyr.arag",
+    "Min Rank": "1251",
+    "Physical Parameter": [
+      "recx0iDoNwaL1LotG"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_concentration_of_aragonite_expressed_as_carbon_in_sea_water",
+    "Title": "Aragonite Concentration",
+    "Description": "sum of particulate aragonite components (e.g. Phytoplankton, Detrital, etc.)\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec4iDxAbcIUCK2qe"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recLkCHAP4sz4DjdD"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-3 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Oyr ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5",
+      "PMIP",
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1626",
+    "Rank by Volume": "1251",
+    "Rank by Submissions": "1681",
+    "UID": "ba9dd91e-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "recDmU5xJhdy7bW3G"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 34.199999999999996,
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.arag..yr.",
+    "Table Section (CMIP6)": "Oyr_3dtr",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "arag"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_concentration_of_aragonite_expressed_as_carbon_in_sea_water",
+    "variable_root_name": "arag",
+    "units": "",
+    "realm": ""
+  }
+}

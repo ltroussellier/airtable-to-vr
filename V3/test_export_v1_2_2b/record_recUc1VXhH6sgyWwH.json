@@ -1,0 +1,79 @@
+{
+  "record_id": "recUc1VXhH6sgyWwH",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.hus850",
+    "Min Rank": "507",
+    "Physical Parameter": [
+      "rec8APqJBpmuk1Htx"
+    ],
+    "CF Standard Name (from MIP Variables)": "specific_humidity",
+    "Title": "Specific Humidity",
+    "Description": "Specific Humidity\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rec0oHWKuaWfyEHMJ"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where air,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n",
+    "Provenance": "PMIP [PMIP-day-02]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "PMIP"
+    ],
+    "Rank by File Count": "523",
+    "Rank by Volume": "507",
+    "Rank by Submissions": "622",
+    "UID": "6f6c4072-9acb-11e6-b7ee-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recx3QbWfJVyctTCG"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos...day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "air_pressure"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, p850",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "specific_humidity",
+    "variable_root_name": "hus850",
+    "units": "",
+    "realm": ""
+  }
+}

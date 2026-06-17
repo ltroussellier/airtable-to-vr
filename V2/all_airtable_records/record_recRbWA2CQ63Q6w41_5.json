@@ -1,0 +1,111 @@
+{
+  "record_id": "recRbWA2CQ63Q6w41",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.epc1000",
+    "Physical Parameter": [
+      "rec3eaGJ4zWl0xpUM"
+    ],
+    "Title": "Downward Flux of Particulate Organic Carbon at 1000m",
+    "Description": "The phrase 'expressed\\_as' is used in the construction A\\_expressed\\_as\\_B, where B is a chemical constituent of A. It means that the quantity indicated by the standard name is calculated solely with respect to the B contained in A, neglecting all other chemical constituents of A. In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.   'Sinking' is the gravitational settling of particulate matter suspended in a liquid. A sinking flux is positive downwards and is calculated relative to the movement of the surrounding fluid.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recaRbVxKqBaYQvGQ"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec5Eo8BRAXjC6iUG"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "83bbfb5a-7f07-11ef-9308-b1dd71e64bec",
+    "Processing Note": "see Omon.epc100 \n",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recMww97ieDt3ijoy"
+    ],
+    "Cell Measures": [
+      "recVD8eaJk1NMmiLg"
+    ],
+    "CMIP7 Variable Groups": [
+      "recTuc573ZYqqtMWH"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "CF Standard Name (from Coordinates)": [
+      "depth"
+    ],
+    "Modelling Realm - Primary": [
+      "recAS8GRkDrJGfHGs"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recbRoqiBlahxG5uY"
+    ],
+    "Physical Parameter Status": [
+      "New"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recE0UFFXbQEY9qII",
+      "recVmxECIzI6ndWrN"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi",
+      "recdtiHPIhxaj2vNi",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recEMuumSu3TA2hCo"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.mon.epc_tavg-u-hxy-sea",
+    "Branded Variable Name": "epc_tavg-u-hxy-sea",
+    "Dimensions": "longitude, latitude, time, depth1000m"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recbRoqiBlahxG5uY",
+    "variable_root_name": "epc1000",
+    "units": "",
+    "realm": "ocnbgchem",
+    "cell_methods": "area: mean where sea time: mean",
+    "cell_measures": "area: areacello"
+  }
+}

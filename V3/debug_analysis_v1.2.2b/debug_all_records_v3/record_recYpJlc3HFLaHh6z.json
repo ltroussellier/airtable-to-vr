@@ -1,0 +1,72 @@
+{
+  "record_id": "recYpJlc3HFLaHh6z",
+  "status": "invalid",
+  "validation_issues": [
+    "missing_cf_standard_name"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.albl",
+    "CF Standard Name (from MIP Variables)": "surface_albedo",
+    "Title": "Surface Albedo of Land without Snow",
+    "Description": "albedo of the portion of land that is not covered by ice, potentially considering sub-gridscale inhomogeneity of ice cover\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recmaxGK1DRVqxbF6"
+    ],
+    "Theme": [
+      "Earth System",
+      "Land & land-ice"
+    ],
+    "Earth system author team review": "In progress",
+    "Land & land-ice author team review": "In progress",
+    "Ocean & sea-ice author team review": "Reject",
+    "Cross-thematic group review comment": "Need more clarity about whether this is ice-free, snow-free, or both.",
+    "CMIP7 Variable Groups": "paleo_cryosphere",
+    "UID": "83bbfba5-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-12T13:53:49.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "land...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Junk"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "",
+    "variable_root_name": "albl",
+    "units": "",
+    "realm": ""
+  }
+}

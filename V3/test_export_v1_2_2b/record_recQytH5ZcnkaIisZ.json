@@ -1,0 +1,70 @@
+{
+  "record_id": "recQytH5ZcnkaIisZ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "SIday.sino3",
+    "Physical Parameter": [
+      "recjAMq0Huj2o7F2L"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_ice_mole_content_of_nitrate",
+    "Title": "Dissolved Nitrate Amount in Sea Ice",
+    "Description": "Vertically-integrated amount of nitrate in ice algae, expressed in moles of nitrogen per square meter of sea ice.\n\n",
+    "Spatial Shape": [
+      "reckvHBTLxjE66EtW"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recmKqZKCyHHuUjCh"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "Note that SIMIP requests the area-weighted average for all intensive variables (i.e., variables that are not proportional to area fraction such as albedo, temperature, or heat flux). Hence, all time samples with non-zero sea-ice fraction are first multiplied by area fraction, then summed, and then divided by the sum of the area fractions. See Appendix C of Notz et al. (2016) for more detail.\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec6WpCn4CHN7jaHK"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "In progress",
+    "CMIP7 Variable Groups": "seaice_bgc_daily",
+    "UID": "83bbfb30-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-13T18:16:10.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "mol m-2"
+    ],
+    "Modeling Realm - Secondary": [
+      "recLgOItHueLmo9Qh"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.sino3..day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "sino3"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_ice_mole_content_of_nitrate",
+    "variable_root_name": "sino3",
+    "units": "",
+    "realm": ""
+  }
+}

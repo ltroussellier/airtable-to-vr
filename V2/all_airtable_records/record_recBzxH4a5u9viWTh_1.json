@@ -1,0 +1,99 @@
+{
+  "record_id": "recBzxH4a5u9viWTh",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recBaOsPZuaVq3DYO'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.tntscp",
+    "Link to Ranking": [
+      "recM6tEoHI4ZwZE4y"
+    ],
+    "Physical Parameter": [
+      "recJifm8xvu3e7oi2"
+    ],
+    "Title": "Tendency of Air Temperature Due to Stratiform Clouds and Precipitation",
+    "Description": "The phrase \"tendency\\_of\\_X\" means derivative of X with respect to time. Air temperature is the bulk temperature of the air, not the surface (skin) temperature. The specification of a physical process by the phrase \"due\\_to\\_\" process means that the quantity named is a single term in a sum of terms which together compose the general quantity named by omitting the phrase. A variable with the standard name tendency\\_of\\_air\\_temperature\\_due\\_to\\_stratiform\\_cloud\\_and\\_precipitation should contain net latent heating effects of all processes which convert stratiform clouds and precipitation between water vapour, liquid or ice phases. In an atmosphere model, stratiform cloud is that produced by large-scale convergence (not the convection schemes).\n",
+    "Spatial Shape": [
+      "rec7t0p4F9Q03ikzG"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recwlLyYxrvL2PPM4"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "8b89c970-4a5b-11e6-9cd2-ac72891c3257",
+    "Provenance": "CFMIP [CFmon_3dstd_new]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recQhcoK91aZcaSv3"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 492.47999999999996,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      534
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recBaOsPZuaVq3DYO"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.mon.tntscp_tavg-l-hxy-u",
+    "Branded Variable Name": "tntscp_tavg-l-hxy-u",
+    "Dimensions": "longitude, latitude, alevel, time"
+  },
+  "resolved_data": {}
+}

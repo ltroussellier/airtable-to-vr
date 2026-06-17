@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_fires": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "fFireAll": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "From all sources,  Including natural, anthropogenic and Land-use change. Only total fire emissions can be compared to observations.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where land time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "land"
+            }
+          }
+        }
+      }
+    }
+  }
+}

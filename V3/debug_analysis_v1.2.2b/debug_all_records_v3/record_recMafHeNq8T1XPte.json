@@ -1,0 +1,77 @@
+{
+  "record_id": "recMafHeNq8T1XPte",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "IyrAnt.iareagr",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recoRMEegbI7PyZ8h"
+    ],
+    "CF Standard Name (from MIP Variables)": "grounded_ice_sheet_area",
+    "Title": "Area Covered by Grounded Ice Sheet",
+    "Description": "Antarctica\n",
+    "Spatial Shape": [
+      "recoDb6p8Qjm7VaLZ"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec5hM5nmOwUTOQdi"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recbX4YYDsSNyJuBb"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recLkCHAP4sz4DjdD"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean where grounded_ice_sheet (comment: mask=sfgrlf) CMIP7:area: sum where ice\\_sheet time: mean,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean where grounded_ice_sheet (comment: mask=sfgrlf) CMIP7:area: sum time: mean where grounded_ice_sheet (comment: mask=sfgrlf),\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean where grounded_ice_sheet (comment: mask=sfgrlf) CMIP7:area: sum where grounded_ice_sheet (comment: mask=sfgrlf) time: mean,\nCHANGE SINCE CMIP6 in Modeling Realm - CMIP6:landIce CMIP7:ocean,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean where grounded_ice_sheet (comment: mask=sfgrlf) CMIP7:area: sum where grounded_ice_sheet (mask=sfgrlf) time: mean,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m2 CMIP7:null,\n",
+    "Provenance": "ISMIP6 [IyrAnt]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recVv5VYZAmqyLkIo"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "ISMIP6"
+    ],
+    "CMIP7 Variable Groups": "landice_antarctica_allfreq",
+    "UID": "d5b49a34-c78d-11e6-9b25-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "recNtNeH552UUltA9"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 9.999999999999999e-06,
+    "Units (from Physical Parameter)": [
+      "m2"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "landIce.iareagr.tavg-u-hm-fis.yr.ATA",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "1",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Ice sheet mass loss, contributions to sea level rise and freshwater flux input to the climate system\"",
+    "Experiment Groups (from Opportunity)": "scenarios, historical, picontrol, ismip7-scenario-extensions",
+    "List of Experiments": "scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, esm-scen7-hc-ext, scen7-vlloc-ext, esm-scen7-vlloc-ext, scen7-hc-ext-os, esm-scen7-hc-ext-os, scen7-mlc-ext, esm-scen7-mlc-ext, scen7-mc-ext, esm-scen7-mc-ext",
+    "Dimensions": "time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "iareagr_tavg-u-hm-fis",
+    "Region": "ATA",
+    "variableRootDD (from Physical Parameter)": "iareagr"
+  },
+  "resolved_data": {
+    "cf_standard_name": "grounded_ice_sheet_area",
+    "variable_root_name": "iareagr",
+    "units": "",
+    "realm": ""
+  }
+}

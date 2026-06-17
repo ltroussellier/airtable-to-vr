@@ -1,0 +1,98 @@
+{
+  "standard_name": {
+    "water_evapotranspiration_flux": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "esn": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "The flux due to conversion of liquid or solid water into vapor at the surface where there is snow on land\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where snow (on land only) time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "land"
+            }
+          }
+        },
+        "evspsbl": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "Evaporation at surface (also known as evapotranspiration): flux of water into the atmosphere due to conversion of both liquid and solid phases to vapor (from underlying surface and vegetation)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where land time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "atmos"
+            }
+          }
+        },
+        "sidmassevapsubl": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-si": {
+              "brand_description": "Rate of change of sea-ice mass change through evaporation and sublimation divided by grid-cell area. If a model does not differentiate between the sublimation of snow and sea ice, we recommend to report sidmassevapsubl as zero as long as the ice is snow covered, and to report any sublimation within the variable sisndmasssubl.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sea_ice over all_area_types",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "si",
+              "realm": "seaice"
+            }
+          }
+        },
+        "evs": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-ifs": {
+              "brand_description": "computed as the total mass of water vapor evaporating from the ice-free portion of the ocean  divided by the area of the ocean portion of the grid cell.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where ice_free_sea over sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "ifs",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

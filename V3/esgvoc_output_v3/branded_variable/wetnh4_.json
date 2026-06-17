@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "wetnh4_",
+  "type": "branded_variable",
+  "drs_name": "wetnh4_",
+  "cf_standard_name": "minus_tendency_of_atmosphere_mass_content_of_ammonium_dry_aerosol_particles_due_to_wet_deposition",
+  "cf_units": "kg m-2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "wetnh4",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "3-hourly Wet Deposition Rate of NH4\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recikI5axFizPaxLg",
+  "cell_measures": "rec5XdFZJqmV9cmq8",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "3hr.wetnh4",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

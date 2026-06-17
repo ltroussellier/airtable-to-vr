@@ -1,0 +1,71 @@
+{
+  "record_id": "recxt8GB8pCo5D3Z6",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.dtes",
+    "Min Rank": "1151",
+    "Physical Parameter": [
+      "recjZl5OLIiZg6g5r"
+    ],
+    "CF Standard Name (from MIP Variables)": "change_over_time_in_thermal_energy_content_of_vegetation_and_litter_and_soil",
+    "Title": "Change in Surface Heat Storage",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:J m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LS3MIP [LEday]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LS3MIP"
+    ],
+    "Rank by File Count": "1663",
+    "Rank by Volume": "1151",
+    "Rank by Submissions": "1599",
+    "UID": "d227aa3e-4a9f-11e6-b84e-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "reczDTeAF8RChXJyd"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "J m-2"
+    ],
+    "CMIP7 Compound Name": "land...day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "change_over_time_in_thermal_energy_content_of_vegetation_and_litter_and_soil",
+    "variable_root_name": "dtes",
+    "units": "",
+    "realm": ""
+  }
+}

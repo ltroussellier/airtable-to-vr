@@ -1,0 +1,99 @@
+{
+  "record_id": "recg5Aqr8iUVLyfEE",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.co3200",
+    "Physical Parameter": [
+      "recYGeW7tTCL91rmA"
+    ],
+    "Title": "Carbonate Ion Concentration",
+    "Description": "Mole concentration (number of moles per unit volume: molarity) of the carbonate anion (CO3).\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recpM4M90b8H0Rsda"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "reclFLYv4wiKL6b4l"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "83bbfb92-7f07-11ef-9308-b1dd71e64bec",
+    "Processing Note": "The variable at the depth of 200 meters is requested. \n",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recVD8eaJk1NMmiLg"
+    ],
+    "CMIP7 Variable Groups": [
+      "recFcTGKr8HoWULCb"
+    ],
+    "Disambiguation": "200",
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 249.66,
+    "CF Standard Name (from Coordinates)": [
+      "sea_water_pressure_due_to_sea_water"
+    ],
+    "Modelling Realm - Primary": [
+      "recAS8GRkDrJGfHGs"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recNxIr3lvNv6Fihh"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recn1rC6sW5Csbs2I"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recNMLreoG32AhWBZ",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWuMKsEfq0KB5LR",
+      "recfeVhcZ8FlYopdO"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "List of Experiments": [
+      "recDcKFju6I6iEzcf",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recIrv9AWfTc8FAfy",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "reco8hRl7ZPMzUx14",
+      "rec9b2LirbXsE0FOT",
+      "recP7YWtQUBr4KNze",
+      "recNpgT1Xs4RKNRhp",
+      "recqMfKUXIzEFqEkn"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.day.co3_tavg-u-hxy-sea",
+    "Branded Variable Name": "co3_tavg-u-hxy-sea",
+    "Dimensions": "longitude, latitude, time, op20bar"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recNxIr3lvNv6Fihh",
+    "variable_root_name": "co3200",
+    "units": "",
+    "realm": "recas8grkdrjgfhgs"
+  }
+}

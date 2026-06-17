@@ -1,0 +1,85 @@
+{
+  "record_id": "recjHdcA6Hyes0LyI",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Esubhr.reffclis",
+    "Link to Ranking": [
+      "recXkFwRnnAJjoFdX"
+    ],
+    "Physical Parameter": [
+      "recomlfTWcrcZ3lp7"
+    ],
+    "Title": "Hydrometeor Effective Radius of Stratiform Cloud Ice",
+    "Description": "alevel site time1\n",
+    "Spatial Shape": [
+      "recSrPQTZScwbjfvk"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec6FdpYnGqGsBCVX"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recXYrYENz7pmWqdT"
+    ],
+    "UID": "8b8a2492-4a5b-11e6-9cd2-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:subhrPt CMIP7:subhr,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: point time: point CMIP7:area: mean where stratiform\\_cloud time: point,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: point time: point CMIP7:area: mean where stratiform\\_cloud time: point,\n",
+    "Provenance": "CFMIP [CFsubhr_new]",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "rec4bhffXTtzhCFAb"
+    ],
+    "CMIP7 Variable Groups": [
+      "recsvDzOfmc6oJGuh"
+    ],
+    "Temporal Sampling Rate": 262800,
+    "Horizontal Mesh": 120,
+    "Vertical Dimension": 60,
+    "Size": 1892.1599999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1553
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "rechKva9t0jTcWtyU"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "rec3UNkvGZdYy4uHP"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.subhr.reffclis_tpt-l-hxys-scl",
+    "Branded Variable Name": "reffclis_tpt-l-hxys-scl",
+    "Dimensions": "alevel, site, time1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "rechKva9t0jTcWtyU",
+    "variable_root_name": "reffclis",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

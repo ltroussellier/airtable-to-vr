@@ -1,0 +1,93 @@
+{
+  "record_id": "recJDONAPaYJW7jMz",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "LImon.pflw",
+    "Min Rank": "1765",
+    "Physical Parameter": [
+      "recRsxZSNmeEkpWtd"
+    ],
+    "CF Standard Name (from MIP Variables)": "liquid_water_content_of_permafrost_layer",
+    "Title": "Liquid Water Content of Permafrost Layer",
+    "Description": "\"where land over land\", i.e., this is the total mass of liquid water contained within the permafrost layer within the land portion of a grid cell divided by the area of the land portion of the cell.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec5hM5nmOwUTOQdi"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reca2ULUFOcd0UCIU"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Modeling Realm - CMIP6:land, landIce CMIP7:land, ocean,\nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:landIce, land CMIP7:landIce, CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n",
+    "Provenance": "LImon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CMIP5"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "VIACSAB"
+    ],
+    "CMIP7 Variable Groups": "FireMIP_monthly",
+    "Rank by File Count": "1848",
+    "Rank by Volume": "1848",
+    "Rank by Submissions": "1765",
+    "UID": "bab323d2-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec6jQ1BSzIbZEvEH"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modeling Realm - Secondary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP7 Compound Name": "landIce.pflw.tavg-u-hxy-lnd.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Role of fire in the Earth system",
+    "Experiment Groups (from Opportunity)": "picontrol, historical, scenarios, firemip_deck_subset, firemip_fast-track_subset, firemip-nonfasttrack",
+    "List of Experiments": "esm-piControl, piControl, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-4xCO2, piClim-anthro, piClim-control, piControl, dcppB-forecast-cmip6, land-hist, hist-nat, hist-aer, hist-GHG, historical, esm-hist, hist-noFire, esm-s7h-noFireChange",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "pflw_tavg-u-hxy-lnd",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "pflw"
+  },
+  "resolved_data": {
+    "cf_standard_name": "liquid_water_content_of_permafrost_layer",
+    "variable_root_name": "pflw",
+    "units": "",
+    "realm": ""
+  }
+}

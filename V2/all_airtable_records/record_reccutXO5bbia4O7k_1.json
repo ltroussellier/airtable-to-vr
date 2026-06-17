@@ -1,0 +1,155 @@
+{
+  "record_id": "reccutXO5bbia4O7k",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recLsW4X86bvuKAjY'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "AERmon.tntrs",
+    "Link to Ranking": [
+      "recPZAAaiAzvWd1aa"
+    ],
+    "Physical Parameter": [
+      "rec55igXUzq74mdyB"
+    ],
+    "Title": "Tendency of Air Temperature Due to Shortwave Radiative Heating",
+    "Description": "shortwave heating rates\n",
+    "Spatial Shape": [
+      "rec7t0p4F9Q03ikzG"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recV16skWyC9yjIcF"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "01d3ff0c-c792-11e6-aa58-5404a60d96b5",
+    "Table Section (CMIP6)": "AERmon-3d",
+    "Provenance": "AERmon ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recTJggidBcydzDT3",
+      "recQhcoK91aZcaSv3",
+      "recojiPuAdpx3WiK7"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 492.47999999999996,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      264
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recLsW4X86bvuKAjY"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recfnBdnHCtjUDqSg",
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW",
+      "recYaNAHiulrErmds"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recoO9MyZyOPk3vT8",
+      "rec2bttx8QyJR1bOC",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v",
+      "rec5rAW3WG7TiUlRi",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "recyhfY0ZGSQAyn31",
+      "recjrzMehzdymLm48",
+      "rec1fDORUcK28AlND"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "List of Experiments": [
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rechPHt28EovWSZ1A",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recixNj3P46BURPuZ",
+      "recneeglnOfEBbcEx",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recm5z2AQBFUz3KGb",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "recX1h4cJFpESOUYk",
+      "rec5t5Ltu53ikzSK5",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recbdb8eObdaUhd7i",
+      "rec52AA5TGjkONwsH",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.mon.tntrs_tavg-l-hxy-u",
+    "Branded Variable Name": "tntrs_tavg-l-hxy-u",
+    "Dimensions": "longitude, latitude, alevel, time"
+  },
+  "resolved_data": {}
+}

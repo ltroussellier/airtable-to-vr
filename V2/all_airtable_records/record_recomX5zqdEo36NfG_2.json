@@ -1,0 +1,89 @@
+{
+  "record_id": "recomX5zqdEo36NfG",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recDzzrX3GB9O4yQz'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.phycalc",
+    "Physical Parameter": [
+      "reccrolbqFg5KHLFy"
+    ],
+    "Title": "Mole Concentration of Calcareous Phytoplankton Expressed as Carbon in Sea Water",
+    "Description": "Mole Concentration of Calcareous Phytoplankton Expressed as Carbon in Sea Water\n",
+    "Spatial Shape": [
+      "recObJ1uoCQRkTzeP"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "reclFLYv4wiKL6b4l"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "527f5cca-8c97-11ef-944e-41a8eb05f654",
+    "Processing Note": "\"Tracer\" concentrations should be reported even if they are diagnosed rather than prognostically calculated.\n",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recMww97ieDt3ijoy"
+    ],
+    "Cell Measures": [
+      "rect8r7Q7cnflaof7"
+    ],
+    "CMIP7 Variable Groups": [
+      "recBaiEYi5dpYVvjw"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 50,
+    "Size": 12483,
+    "Modelling Realm - Primary": [
+      "recAS8GRkDrJGfHGs"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recDzzrX3GB9O4yQz"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recVmxECIzI6ndWrN"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.day.phycalc_tavg-l-hxy-sea",
+    "Branded Variable Name": "phycalc_tavg-l-hxy-sea",
+    "Dimensions": "longitude, latitude, olevel, time"
+  },
+  "resolved_data": {}
+}

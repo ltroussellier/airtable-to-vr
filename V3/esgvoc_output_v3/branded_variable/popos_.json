@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "popos_",
+  "type": "branded_variable",
+  "drs_name": "popos_",
+  "cf_standard_name": "mole_concentration_of_particulate_organic_matter_expressed_as_phosphorus_in_sea_water",
+  "cf_units": "mol m-3",
+  "cf_sn_status": "approved",
+  "variable_root_name": "popos",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "sum of particulate organic phosphorus component concentrations\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Omon.popos",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

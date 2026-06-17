@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "fahLut_",
+  "type": "branded_variable",
+  "drs_name": "fahLut_",
+  "cf_standard_name": "surface_upward_heat_flux_due_to_anthropogenic_energy_consumption",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "fahLut",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Anthropogenic heat flux generated from non-renewable human primary energy consumption, including energy use by vehicles, commercial and residential buildings, industry, and power plants.  Primary energy refers to energy in natural resources, fossil and nonfossil, before conversion into other forms, such as electricity.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "landUse",
+    "time"
+  ],
+  "cell_methods": "rec21IG54SX56WBv8",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.fahLut",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

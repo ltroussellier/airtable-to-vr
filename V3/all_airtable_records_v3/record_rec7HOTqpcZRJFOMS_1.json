@@ -1,0 +1,74 @@
+{
+  "record_id": "rec7HOTqpcZRJFOMS",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.prlsprof",
+    "Min Rank": "388",
+    "Physical Parameter": [
+      "recfF6kqKQNc2k72R"
+    ],
+    "CF Standard Name (from MIP Variables)": "stratiform_rainfall_flux",
+    "Title": "Stratiform Rainfall Flux",
+    "Description": "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.  Stratiform precipitation, whether liquid or frozen, is precipitation that formed in stratiform cloud.\n",
+    "Spatial Shape": [
+      "recgfBKgP5fAzAPDO"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckCAe99sVsEpuTK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "report on model half-levels\n\nCHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CF3hr ((isd.003))",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "cfmip_3hr",
+    "Rank by File Count": "1311",
+    "Rank by Volume": "388",
+    "Rank by Submissions": "1295",
+    "UID": "bab41530-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recmDWC3MPHf0uVuw"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 119836.79999999999,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "atmos...3hr.",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevhalf, time1",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "stratiform_rainfall_flux",
+    "variable_root_name": "prlsprof",
+    "units": "",
+    "realm": ""
+  }
+}

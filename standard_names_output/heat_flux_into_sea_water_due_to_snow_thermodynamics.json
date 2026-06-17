@@ -1,0 +1,55 @@
+{
+  "standard_name": {
+    "heat_flux_into_sea_water_due_to_snow_thermodynamics": {
+      "units": "W m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "hfsnthermds": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.  The specification of a physical process by the phrase due\\_to\\_process means that the quantity named is a  single term in a sum of terms which together compose the general quantity  named by omitting the phrase.  \"Snow thermodynamics\" refers to the addition or subtraction of mass due to surface and basal fluxes, i.e., due to melting, sublimation and fusion.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "hfsnthermds2d": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.  The specification of a physical process by the phrase due\\_to\\_process means that the quantity named is a  single term in a sum of terms which together compose the general quantity  named by omitting the phrase.  \"Snow thermodynamics\" refers to the addition or subtraction of mass due to surface and basal fluxes, i.e., due to melting, sublimation and fusion.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

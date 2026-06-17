@@ -1,0 +1,77 @@
+{
+  "record_id": "recSIdlXJv8KlY8sD",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.raVgt",
+    "Physical Parameter": [
+      "recBqCwJrpuJZB9mB"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration",
+    "Title": "Autotrophic Respiration on Vegetation type as Carbon Mass Flux [kgC m-2 s-1]",
+    "Description": "Carbon mass flux per unit area into atmosphere due to autotrophic respiration on land (respiration by producers) [see rh for heterotrophic production]. Calculated on vegetation type.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "recf3tauKUzsQYYIy"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec21IG54SX56WBv8"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Land & land-ice"
+    ],
+    "Land & land-ice author team review": "In progress",
+    "CMIP7 Variable Groups": "Vegetation_type, plant_phenology_medium",
+    "UID": "83bbfba8-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-06T13:13:33.000Z",
+    "Size": 1747.62,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "land.raVgt.tavg-u-hxy-lnd.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Plant Phenology",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, lmip",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, land-hist",
+    "Dimensions": "longitude, latitude, vegtype, time",
+    "Status": "New",
+    "Branded Variable Name": "raVgt_tavg-u-hxy-lnd",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "raVgt"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration",
+    "variable_root_name": "raVgt",
+    "units": "",
+    "realm": ""
+  }
+}

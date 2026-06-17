@@ -1,0 +1,84 @@
+{
+  "record_id": "rectR1QQTCV7QxjNY",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recHDIY6vtdALLrR8'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFday.hus",
+    "Link to Ranking": [
+      "recWohVzZ6bP8day5"
+    ],
+    "Physical Parameter": [
+      "rec8czxWzUO5iA5DK"
+    ],
+    "Title": "Specific Humidity",
+    "Description": "Specific humidity is the mass fraction of water vapor in (moist) air.\n",
+    "Spatial Shape": [
+      "rec7t0p4F9Q03ikzG"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recfne8Igf9dMzRgk"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "bab00d50-e5dd-11e5-8482-ac72891c3257",
+    "Table Section (CMIP6)": "CFday_3d",
+    "Provenance": "CFday ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rectvkedOSMM5ZHgG"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 14979.599999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      29
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recHDIY6vtdALLrR8"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.day.hus_tavg-l-hxy-u",
+    "Branded Variable Name": "hus_tavg-l-hxy-u",
+    "Dimensions": "longitude, latitude, alevel, time"
+  },
+  "resolved_data": {}
+}

@@ -1,0 +1,58 @@
+{
+    "data_request_version": "v1.2.2.4",
+    "compared_against": "v1.2.2.3",
+    "branded_variables": {
+        "to_add": [
+            "bigthetao_tavg-u-hm-sea",
+            "fco2all_tavg-u-hxy-u",
+            "netAtmosLandCO2Flux_tavg-u-hxy-lnd",
+            "so_tavg-u-hm-sea",
+            "thetao_tavg-u-hm-sea"
+        ],
+        "to_remove": [
+            "bigthetao_tavg-ol-hm-sea",
+            "so_tavg-ol-hm-sea",
+            "thetao_tavg-ol-hm-sea"
+        ]
+    },
+    "variable_roots": {
+        "new_roots": [
+            "fco2all",
+            "netAtmosLandCO2Flux"
+        ]
+    },
+    "actions": {
+        "CMIP7_CVs": {
+            "branded_variable/to_add": [
+                "bigthetao_tavg-u-hm-sea.json",
+                "fco2all_tavg-u-hxy-u.json",
+                "netAtmosLandCO2Flux_tavg-u-hxy-lnd.json",
+                "so_tavg-u-hm-sea.json",
+                "thetao_tavg-u-hm-sea.json"
+            ],
+            "branded_variable/to_remove": [
+                "bigthetao_tavg-ol-hm-sea.json",
+                "so_tavg-ol-hm-sea.json",
+                "thetao_tavg-ol-hm-sea.json"
+            ]
+        },
+        "WCRP-universe": {
+            "known_branded_variable/to_add": [
+                "bigthetao_tavg-u-hm-sea.json",
+                "fco2all_tavg-u-hxy-u.json",
+                "netAtmosLandCO2Flux_tavg-u-hxy-lnd.json",
+                "so_tavg-u-hm-sea.json",
+                "thetao_tavg-u-hm-sea.json"
+            ],
+            "known_branded_variable/to_remove": [
+                "bigthetao_tavg-ol-hm-sea.json",
+                "so_tavg-ol-hm-sea.json",
+                "thetao_tavg-ol-hm-sea.json"
+            ],
+            "variable/to_add": [
+                "fco2all.json",
+                "netatmoslandco2flux.json"
+            ]
+        }
+    }
+}

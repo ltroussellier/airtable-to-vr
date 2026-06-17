@@ -1,0 +1,116 @@
+{
+  "record_id": "recJIKqz7JttJwavF",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.rsusoni",
+    "Physical Parameter": [
+      "rec4rmQInDhvmhaaW"
+    ],
+    "Title": "Surface Upwelling Shortwave Radiation over Ocean Not Covered by Sea Ice",
+    "Description": "Surface Upwelling Shortwave Radiation over the portion of an ocean grid cell not covered by sea ice. Can be used for computation of surface albedo.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recwlLyYxrvL2PPM4"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "80ab7208-a698-11ef-914a-613c0433d878",
+    "Processing Note": "other than the different rule for spatial averaging, the variable is equivalent to Amon.rsus\n",
+    "Positive Direction": "up",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recVD8eaJk1NMmiLg"
+    ],
+    "CMIP7 Variable Groups": [
+      "recy2vvxW1XudrsSF"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "Modelling Realm - Primary": [
+      "recF0DHd8AWyrVWWr"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recrFPnPOA9HRXQPO"
+    ],
+    "Physical Parameter Status": [
+      "New"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recnv1VejtM2DqnGn"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "recscY3wCB0kBrM5y",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recIo0rGo3G2sfJSM"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recixNj3P46BURPuZ",
+      "reckyttPVobSxEOcv",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recfNAXLDgQjU79NW",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "recOmLZL8jjjrRFHm",
+      "recoH7846lX43Fmac",
+      "recPHGA2AdpcR9hwk",
+      "recf0Y1yypl8cpDwp",
+      "recvmVtoQKim8YTIx",
+      "recv0EY1gJNfmtiVk",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo"
+    ],
+    "CMIP7 Compound Name": "ocean.mon.rsus_tavg-u-hxy-ifs",
+    "Branded Variable Name": "rsus_tavg-u-hxy-ifs",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recrFPnPOA9HRXQPO",
+    "variable_root_name": "rsusoni",
+    "units": "",
+    "realm": "ocean",
+    "cell_methods": "area: time: mean",
+    "cell_measures": "area: areacello"
+  }
+}

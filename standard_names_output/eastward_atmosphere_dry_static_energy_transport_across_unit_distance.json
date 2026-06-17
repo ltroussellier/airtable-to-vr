@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "eastward_atmosphere_dry_static_energy_transport_across_unit_distance": {
+      "units": "MJ m-1 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "intuadse": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-u": {
+              "brand_description": "Vertically integrated eastward dry static energy transport (cp.T +zg).v (Mass\\_weighted\\_vertical integral of the product of eastward wind by dry static\\_energy per mass unit)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "standard_name": {
+    "upward_ocean_mass_transport": {
+      "units": "kg s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "wmoSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "Upward mass transport from residual mean (resolved plus parameterized) advective transport.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: sum where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "wmo": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "Upward mass transport from residual mean (resolved plus parameterized) advective transport.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: sum where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

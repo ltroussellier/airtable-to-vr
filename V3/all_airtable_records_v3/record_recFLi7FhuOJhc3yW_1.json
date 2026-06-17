@@ -1,0 +1,83 @@
+{
+  "record_id": "recFLi7FhuOJhc3yW",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFday.cl",
+    "Min Rank": "69",
+    "Physical Parameter": [
+      "recp4AjIjZxV6wcXQ"
+    ],
+    "CF Standard Name (from MIP Variables)": "cloud_area_fraction_in_atmosphere_layer",
+    "Title": "Percentage Cloud Cover",
+    "Description": "Percentage cloud cover, including both large-scale and convective cloud.\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recOo8PgsrU39GpXO"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFday ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "CMIP7 Variable Groups": "cfmip_daily, clouds_basic_average, CHELSA_land_daily, biodiv_land_daily, CFMIP_daily_3D",
+    "Rank by File Count": "434",
+    "Rank by Volume": "69",
+    "Rank by Submissions": "351",
+    "UID": "baaa4a8c-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recCMQR8Gsgjxjq8y"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 14979.599999999999,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "CMIP7 Compound Name": "atmos.cl.tavg-l-hxy-u.day.GLB",
+    "Table Section (CMIP6)": "CFday_3d",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, radiation & precipitation\", Bias-adjustment for impacts modeling and analysis, Terrestrial Biodiversity, \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, historical, damip_experiment_group, deck, scenarios, dcpp, scenarios, historical, picontrol, conc-driven-scenario-extensions, highresmip2-ia, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, 1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, amip-piForcing, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, historical, dcppB-forecast-cmip6, piClim-anthro, piControl, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, dcppB-forecast-cmip6, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, scen7-hc-ext-os, scen7-lc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-vlhoc-ext, scen7-vlloc-ext, hist-1950, highresSST-pxxkpat, highres-future-xxx, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, alevel, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "cl_tavg-l-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "cl"
+  },
+  "resolved_data": {
+    "cf_standard_name": "cloud_area_fraction_in_atmosphere_layer",
+    "variable_root_name": "cl",
+    "units": "",
+    "realm": ""
+  }
+}

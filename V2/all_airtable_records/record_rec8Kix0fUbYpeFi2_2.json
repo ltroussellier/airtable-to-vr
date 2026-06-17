@@ -1,0 +1,108 @@
+{
+  "record_id": "rec8Kix0fUbYpeFi2",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recKtzxk3ZKWMwUX9'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFday.cllcalipso",
+    "Link to Ranking": [
+      "rec37Vm7slEQ22mwK"
+    ],
+    "Physical Parameter": [
+      "rec1VDaLkReTpm0A1"
+    ],
+    "Title": "CALIPSO Low Level Cloud Cover Percentage",
+    "Description": "Percentage cloud cover in layer centred on 840hPa\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recmRUWA5QpF5AIuG"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recfne8Igf9dMzRgk"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "baaab2e2-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where air,\n",
+    "Table Section (CMIP6)": "CFday_2d",
+    "Provenance": "CFday ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec1bnMzagHnrQRNb"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recahBgc8VUp2qpAa"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 249.66,
+    "CF Standard Name (from Coordinates)": [
+      "air_pressure"
+    ],
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      622
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recKtzxk3ZKWMwUX9"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.day.clcalipso_tavg-840hPa-hxy-air",
+    "Branded Variable Name": "clcalipso_tavg-840hPa-hxy-air",
+    "Dimensions": "longitude, latitude, time, p840"
+  },
+  "resolved_data": {}
+}

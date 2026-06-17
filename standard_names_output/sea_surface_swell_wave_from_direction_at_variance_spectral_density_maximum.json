@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "sea_surface_swell_wave_from_direction_at_variance_spectral_density_maximum": {
+      "units": "degree",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "wpdirswell": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hxy-sea": {
+              "brand_description": "Direction of wave propagation (direction from which the wave is coming) derived from the swell component of the wave energy spectrum (i.e., waves that have propagated away from their generation area), by identifying the direction associated with the peak (maximum) energy density. This variable is typically expressed in degrees relative to true north.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+              ],
+              "cell_methods": "area: mean where sea time: point",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

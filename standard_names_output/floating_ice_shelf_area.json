@@ -1,0 +1,30 @@
+{
+  "standard_name": {
+    "floating_ice_shelf_area": {
+      "units": "m2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "iareafl": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hm-fis": {
+              "brand_description": "Greenland\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "time"
+              ],
+              "cell_methods": "area: sum where floating_ice_shelf (mask=sftflf) time: mean",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hm",
+              "area_label": "fis",
+              "realm": "landice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

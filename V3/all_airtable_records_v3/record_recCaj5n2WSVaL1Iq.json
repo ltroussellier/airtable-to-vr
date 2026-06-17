@@ -1,0 +1,80 @@
+{
+  "record_id": "recCaj5n2WSVaL1Iq",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "AERday.zg100",
+    "Min Rank": "653",
+    "Physical Parameter": [
+      "rec2U94eb79Z8tFF4"
+    ],
+    "CF Standard Name (from MIP Variables)": "geopotential_height",
+    "Title": "Geopotential Height at 100hPa",
+    "Description": "Geopotential height on the 100 hPa surface\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recZfCbjS7Y3WyGqb"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recLnHphNQpwrwCkB"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where air, \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m CMIP7:null,\n",
+    "Provenance": "AERday ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "AerChemMIP"
+    ],
+    "Rank by File Count": "1487",
+    "Rank by Volume": "777",
+    "Rank by Submissions": "653",
+    "UID": "19be0332-81b1-11e6-92de-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recnGgD4UuxTbwsMn"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "aerosol...day.",
+    "Table Section (CMIP6)": "AERday",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "air_pressure"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, p100",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "geopotential_height",
+    "variable_root_name": "zg100",
+    "units": "",
+    "realm": ""
+  }
+}

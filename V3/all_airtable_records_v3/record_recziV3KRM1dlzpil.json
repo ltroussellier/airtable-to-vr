@@ -1,0 +1,73 @@
+{
+  "record_id": "recziV3KRM1dlzpil",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.osaltdiff",
+    "Min Rank": "291",
+    "Physical Parameter": [
+      "rec93MPqvHH0aGnVU"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_sea_water_salinity_expressed_as_salt_content_due_to_parameterized_dianeutral_mixing",
+    "Title": "Tendency of Sea Water Salinity Expressed as Salt Content Due to Parameterized Dianeutral Mixing",
+    "Description": "Tendency of salt content for a grid cell from parameterized dianeutral mixing.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "FAFMIP [fafOmonB]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "FAFMIP"
+    ],
+    "Rank by File Count": "1283",
+    "Rank by Volume": "291",
+    "Rank by Submissions": "727",
+    "UID": "8b9e3766-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "reciAjRC394nxGki6"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 410.4,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocean.osaltdiff..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "osaltdiff"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_sea_water_salinity_expressed_as_salt_content_due_to_parameterized_dianeutral_mixing",
+    "variable_root_name": "osaltdiff",
+    "units": "",
+    "realm": ""
+  }
+}

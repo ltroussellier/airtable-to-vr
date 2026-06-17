@@ -1,0 +1,82 @@
+{
+  "record_id": "recQxu8VKY7mYZqsD",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.rzwc",
+    "Min Rank": "785",
+    "Physical Parameter": [
+      "recZg1qv8UVT7WXKN"
+    ],
+    "CF Standard Name (from MIP Variables)": "mass_content_of_water_in_soil_layer_defined_by_root_depth",
+    "Title": "Root Zone Soil Moisture",
+    "Description": "water\\_content\\_of\\_root\\_zone\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LS3MIP [LWday]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LS3MIP"
+    ],
+    "CMIP7 Variable Groups": "AgWaterExt",
+    "Rank by File Count": "785",
+    "Rank by Volume": "968",
+    "Rank by Submissions": "1159",
+    "UID": "d2287f90-4a9f-11e6-b84e-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recDBcVfcLNkvJulu"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "CMIP7 Compound Name": "land.rzwc.tavg-u-hxy-lnd.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Agriculture and Food System Impacts",
+    "Experiment Groups (from Opportunity)": "deck, scenarios, historical, dcpp, irrmip-nonfasttrack, highresmip2-ia",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, hist-noirr, hist-irr, amip-irr, amip-noirr, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "rzwc_tavg-u-hxy-lnd",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "rzwc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mass_content_of_water_in_soil_layer_defined_by_root_depth",
+    "variable_root_name": "rzwc",
+    "units": "",
+    "realm": ""
+  }
+}

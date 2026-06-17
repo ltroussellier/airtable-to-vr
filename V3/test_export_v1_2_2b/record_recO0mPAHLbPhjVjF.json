@@ -1,0 +1,82 @@
+{
+  "record_id": "recO0mPAHLbPhjVjF",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.mrtws",
+    "Min Rank": "1122",
+    "Physical Parameter": [
+      "recKkd685uvhBqya2"
+    ],
+    "CF Standard Name (from MIP Variables)": "land_water_amount",
+    "Title": "Terrestrial Water Storage",
+    "Description": "canopy\\_and\\_surface\\_and\\_subsurface\\_water\\_amount\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LS3MIP [LWday]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LS3MIP"
+    ],
+    "CMIP7 Variable Groups": "hydrology, biodiv_freshwater_daily",
+    "Rank by File Count": "1543",
+    "Rank by Volume": "1122",
+    "Rank by Submissions": "1295",
+    "UID": "d228ad76-4a9f-11e6-b84e-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "rec09cc6cWL1qP2yO"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "CMIP7 Compound Name": "land.mrtws.tavg-u-hxy-lnd.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Assessments for Hydrological Processes, Water Resources, and Freshwater Systems\", Water Security and Freshwater Ecosystem Services",
+    "Experiment Groups (from Opportunity)": "scenarios, historical, dcpp, picontrol, lmip, highresmip2-ia, historical, scenarios, fast-track, dcpp, damip_experiment_group, picontrol, highresmip2-ia",
+    "List of Experiments": "scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, esm-piControl, piControl, land-hist, hist-1950, highresSST-pxxkpat, highres-future-xxx, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, dcppB-forecast-cmip6, 1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, amip-piForcing, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, historical, dcppB-forecast-cmip6, piClim-anthro, piControl, esm-piControl, piControl, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "mrtws_tavg-u-hxy-lnd",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "mrtws"
+  },
+  "resolved_data": {
+    "cf_standard_name": "land_water_amount",
+    "variable_root_name": "mrtws",
+    "units": "",
+    "realm": ""
+  }
+}

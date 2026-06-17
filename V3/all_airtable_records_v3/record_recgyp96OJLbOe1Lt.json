@@ -1,0 +1,73 @@
+{
+  "record_id": "recgyp96OJLbOe1Lt",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.opottemptend",
+    "Min Rank": "222",
+    "Physical Parameter": [
+      "recOx1O2DWEjoXj2H"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_sea_water_potential_temperature_expressed_as_heat_content",
+    "Title": "Tendency of Sea Water Potential Temperature Expressed as Heat Content",
+    "Description": "Tendency of heat content for a grid cell from all processes. Reported only for models that use potential temperature as prognostic field.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "FAFMIP [fafOmonB]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "FAFMIP"
+    ],
+    "Rank by File Count": "1169",
+    "Rank by Volume": "222",
+    "Rank by Submissions": "727",
+    "UID": "8b9de694-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recUBEQWVJvwnI7ru"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 410.4,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "ocean.opottemptend..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "opottemptend"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_sea_water_potential_temperature_expressed_as_heat_content",
+    "variable_root_name": "opottemptend",
+    "units": "",
+    "realm": ""
+  }
+}

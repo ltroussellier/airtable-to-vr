@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "atmosphere_transformed_eulerian_mean_meridional_overturning_mass_streamfunction": {
+      "units": "kg s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "psitem": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p39-hy-air": {
+              "brand_description": "zonal mean; hence YZT\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "latitude",
+                "plev39",
+                "time"
+              ],
+              "cell_methods": "longitude: time: mean where air",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p39",
+              "horizontal_label": "hy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "standard_name": {
+    "tendency_of_atmosphere_mass_content_of_carbon_dioxide_expressed_as_carbon_due_to_anthropogenic_emission": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "fco2antt": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hs-u": {
+              "brand_description": "This is requested only for the emission-driven coupled carbon climate model runs.  Does not include natural fire sources but, includes all anthropogenic sources, including fossil fuel use, cement production, agricultural burning, and sources associated with anthropogenic land use change excluding forest regrowth.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "site",
+                "time1"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

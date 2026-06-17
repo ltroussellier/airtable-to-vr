@@ -1,0 +1,401 @@
+{
+  "standard_name": {
+    "air_temperature": {
+      "units": "K",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "tasmin": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tminavg-h2m-hxy-u": {
+              "brand_description": "monthly mean of the daily-minimum near-surface air temperature.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time4",
+                "height2m"
+              ],
+              "cell_methods": "area: mean time: minimum within days time: mean over days",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tminavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "tas": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-h2m-hs-u": {
+              "brand_description": "near-surface (usually, 2 meter) air temperature\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "site",
+                "time1",
+                "height2m"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "h2m",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "tasIs": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h2m-hxy-is": {
+              "brand_description": "quantity averaged over ice\\_sheet (meaning grounded ice sheet and floating ice shelf) only, to avoid contamination from other surfaces (eg: permafrost)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: time: mean where ice_sheet",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "is",
+              "realm": "landice"
+            }
+          }
+        },
+        "tasmaxSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmaxavg-h2m-hxy-u": {
+              "brand_description": "monthly mean of the daily-maximum near-surface air temperature.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time4",
+                "height2m"
+              ],
+              "cell_methods": "area: mean time: maximum within days time: mean over days",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tmaxavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "taSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "Air Temperature\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "tasminSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tminavg-h2m-hxy-u": {
+              "brand_description": "monthly mean of the daily-minimum near-surface air temperature.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time4",
+                "height2m"
+              ],
+              "cell_methods": "area: mean time: minimum within days time: mean over days",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tminavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "tasmax": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmaxavg-h2m-hxy-u": {
+              "brand_description": "monthly mean of the daily-maximum near-surface air temperature.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time4",
+                "height2m"
+              ],
+              "cell_methods": "area: mean time: maximum within days time: mean over days",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tmaxavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "tasLut": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h2m-hxy-multi": {
+              "brand_description": "Air temperature is the bulk temperature of the air, not the surface (skin) temperature.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "landuse",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: time: mean where sector",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "multi",
+              "realm": "land"
+            }
+          }
+        },
+        "ta": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-al-hxy-u": {
+              "brand_description": "Air Temperature\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+              ],
+              "cell_methods": "area: mean time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "ta7h": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-p7h-hxy-air": {
+              "brand_description": "Extra levels - 925, 700, 600, 300, 50\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev7h",
+                "time1"
+              ],
+              "cell_methods": "area: mean where air time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "p7h",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "ta700": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-700hPa-hxy-air": {
+              "brand_description": "Air temperature at 700hPa\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "p700"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "700hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "tasminCrop": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmin-h2m-hxy-crp": {
+              "brand_description": "minimum near-surface (usually, 2 meter) air temperature (add cell\\_method attribute \"time: min\")\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: mean where crops time: minimum",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tmin",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "crp",
+              "realm": "atmos"
+            }
+          }
+        },
+        "tasmaxCrop": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmax-h2m-hxy-crp": {
+              "brand_description": "maximum near-surface (usually, 2 meter) air temperature (add cell\\_method attribute \"time: max\")\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: mean where crops time: maximum",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tmax",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "crp",
+              "realm": "atmos"
+            }
+          }
+        },
+        "ta850": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-850hPa-hxy-air": {
+              "brand_description": "Air temperature at 850hPa\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "p850"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "850hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "ta6": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-p6-hxy-air": {
+              "brand_description": "Air temperature on 6 pressure levels in the lower troposphere\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev6",
+                "time1"
+              ],
+              "cell_methods": "area: mean where air time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "p6",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "tasSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h2m-hxy-u": {
+              "brand_description": "near-surface (usually, 2 meter) air temperature\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "taUTLS": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-p5u-hxy-u": {
+              "brand_description": "6 hourly instantaneous temperature at 5 pressure levels in the UTLS region (150, 175, 200, 225, and 250 hPa)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev5u",
+                "time1"
+              ],
+              "cell_methods": "area: mean time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "p5u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "record_id": "recuf1sbY4FX3HmvN",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFday.cl",
+    "Link to Ranking": [
+      "recims4w35nK0cNUw"
+    ],
+    "Physical Parameter": [
+      "recd3MVHURQMDzpOH"
+    ],
+    "Title": "Percentage Cloud Cover",
+    "Description": "Percentage cloud cover, including both large-scale and convective cloud.\n",
+    "Spatial Shape": [
+      "rec7t0p4F9Q03ikzG"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recfne8Igf9dMzRgk"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "baaa4a8c-e5dd-11e5-8482-ac72891c3257",
+    "Table Section (CMIP6)": "CFday_3d",
+    "Provenance": "CFday ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recvdvkgDVpCraMJt",
+      "rectvkedOSMM5ZHgG",
+      "recgMyz8BJsvudyB8",
+      "recYyreHCzyHwnUwY"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 14979.599999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      69
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recKtzxk3ZKWMwUX9"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec74iIvswaFrqvGV",
+      "recFUvI0icw1CNhMW",
+      "recbjc7Bx0OClfN3U",
+      "rec6Yl6lvYzv7Nf25"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recmXVcqESe7TzX1m",
+      "recFvMwjcm9rDYMni",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v",
+      "rec35UPGFy5CEzsGK",
+      "rechgwj3pEAEYk2d1",
+      "rec2bttx8QyJR1bOC",
+      "reckpVQitN1RJq1vO",
+      "recNMLreoG32AhWBZ",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "reckyttPVobSxEOcv",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recCOFxrigPKNw6IH",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "reckZOdi51pd8FMH3",
+      "recg41XRjGaoRQong",
+      "recVsh4gFfGY3iJDV",
+      "recHso8lpZBXxxce5",
+      "recrHmwJ1SrFxtBbc",
+      "recOmLZL8jjjrRFHm",
+      "rec7VEmDR78WOLlhL",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "recPHGA2AdpcR9hwk",
+      "recoH7846lX43Fmac",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.day.cl_tavg-l-hxy-u",
+    "Branded Variable Name": "cl_tavg-l-hxy-u",
+    "Dimensions": "longitude, latitude, alevel, time"
+  },
+  "resolved_data": {}
+}

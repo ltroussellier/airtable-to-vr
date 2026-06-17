@@ -1,0 +1,85 @@
+{
+  "record_id": "recdsGDFQMMvfPI8U",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "fx.lon",
+    "Link to Ranking": [
+      "recXI1ypdScG7ZS77"
+    ],
+    "Physical Parameter": [
+      "recNkpKw9JGSXspCd"
+    ],
+    "Title": "Longitude",
+    "Description": "Longitude is positive eastward; its units of degree\\_east (or equivalent) indicate this explicitly. In a latitude-longitude system defined with respect to a rotated North Pole, the standard name of grid\\_longitude should be used instead of longitude. Grid longitude is positive in the grid-eastward direction, but its units should be plain degree.\n",
+    "Spatial Shape": [
+      "recyiV7tiyj2EcZKR"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recnpLEmmqbB0RgFN"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec5pHnNrXEA58Vzb"
+    ],
+    "UID": "a95605f6-817c-11e6-a4e2-5404a60d96b5",
+    "Processing Note": "Note that the CF convention and CMOR2 require that this field will be included in each file that contains a variable that is a function of the \"site\" dimension, so there is no need to save this field by itself.  It is included here simply to indicate that longitudes should be stored for the site grid in each file written.\nCHANGE SINCE CMIP6: compound name,\n",
+    "Provenance": "CFsubhr ((isd.003))",
+    "Temporal Shape": [
+      "recXIpg8AwTuHdcDh"
+    ],
+    "Cell Methods": [
+      "recuKkYm9ElaaVyCF"
+    ],
+    "CMIP7 Variable Groups": [
+      "recsvDzOfmc6oJGuh"
+    ],
+    "Temporal Sampling Rate": 1,
+    "Horizontal Mesh": 120,
+    "Vertical Dimension": 1,
+    "Size": 0.00011999999999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recPsSUHFWzEAzJvy"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recvRILFMdURuv40D"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "degrees_east"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.fx.lon_ti-u-hxys-u",
+    "Branded Variable Name": "lon_ti-u-hxys-u",
+    "Dimensions": "site"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recPsSUHFWzEAzJvy",
+    "variable_root_name": "lon",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

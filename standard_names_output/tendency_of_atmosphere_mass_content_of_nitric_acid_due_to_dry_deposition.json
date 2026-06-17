@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "tendency_of_atmosphere_mass_content_of_nitric_acid_due_to_dry_deposition": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "dryhno3": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-u": {
+              "brand_description": "This is the loss of nitric acid (HNO3) from the atmosphere due to dry deposition\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmoschem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

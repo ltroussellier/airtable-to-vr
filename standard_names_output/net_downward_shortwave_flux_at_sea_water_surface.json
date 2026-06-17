@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "net_downward_shortwave_flux_at_sea_water_surface": {
+      "units": "W m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "rsntds": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "The radiative flux into the surface of liquid sea water only. This excludes shortwave flux absorbed by sea ice, but includes any light that passes through the ice and is absorbed by the ocean.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

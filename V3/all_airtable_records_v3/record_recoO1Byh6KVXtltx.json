@@ -1,0 +1,103 @@
+{
+  "record_id": "recoO1Byh6KVXtltx",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.rsdscsdiff",
+    "Link to Ranking": [
+      "recre087Sa08OMwZk"
+    ],
+    "Physical Parameter": [
+      "reciabYVbEm42E4tf"
+    ],
+    "Title": "Surface Diffuse Downwelling Clear Sky Shortwave Radiation",
+    "Description": "Surface downwelling solar irradiance from diffuse radiation for UV calculations in clear sky conditions\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec47TIBdGAR3Escu"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "7d8c6a76-1ab7-11e7-8dfc-5404a60d96b5",
+    "Positive Direction": "down",
+    "Provenance": "CFMIP [aeroDay_2d]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recJkruvwH5R5gX0F"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 249.66,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      570
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recR9oFaDDkPBgXmq"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.day.rsdscsdiff_tavg-u-hxy-u",
+    "Branded Variable Name": "rsdscsdiff_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recR9oFaDDkPBgXmq",
+    "variable_root_name": "rsdscsdiff",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

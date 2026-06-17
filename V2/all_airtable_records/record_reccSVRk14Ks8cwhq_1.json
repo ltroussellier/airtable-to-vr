@@ -1,0 +1,135 @@
+{
+  "record_id": "reccSVRk14Ks8cwhq",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recnMNiDS8wm5BIGg'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hr.ua100m",
+    "Physical Parameter": [
+      "recFIkpjRv6PsIizK"
+    ],
+    "Title": "Eastward Wind at 100m",
+    "Description": "Zonal wind (positive in a eastward direction) at 100m above the surface\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recQlqLK7lHi9HVSW"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec9elkuDlaV36Zl8"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recsVOs4i4QKm0oAA"
+    ],
+    "UID": "83bbfc7f-7f07-11ef-9308-b1dd71e64bec",
+    "Processing Note": "Instantaneous values\n",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "rece7qIER1NrJWyUp"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recyec3O3IZaZE3wb",
+      "recp5H2hJXK9R3Ahl"
+    ],
+    "Temporal Sampling Rate": 87600,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 5991.84,
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recnMNiDS8wm5BIGg"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "reckp5QBT7xPrbgyx",
+      "recpvYMWvC25lHeFn",
+      "recYVTdTqNmapVVdt"
+    ],
+    "CMIP7 Frequency": [
+      "recVVPeZQAyFN4lox"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec2bttx8QyJR1bOC",
+      "recIo0rGo3G2sfJSM",
+      "recOTlw4AY0J5Fi6P",
+      "reckpVQitN1RJq1vO",
+      "recFvMwjcm9rDYMni",
+      "recOTlw4AY0J5Fi6P",
+      "reckpVQitN1RJq1vO",
+      "recdtiHPIhxaj2vNi",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "List of Experiments": [
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recA9dS373yxJMg73",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recEMuumSu3TA2hCo",
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recCOFxrigPKNw6IH",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recOmLZL8jjjrRFHm",
+      "recoH7846lX43Fmac",
+      "recPHGA2AdpcR9hwk",
+      "recf0Y1yypl8cpDwp",
+      "recvmVtoQKim8YTIx",
+      "recv0EY1gJNfmtiVk",
+      "recgG3k3qumao8oud",
+      "recOsWqiDvsuMYuun"
+    ],
+    "CMIP7 Compound Name": "atmos.1hr.ua_tpt-h100m-hxy-u",
+    "Branded Variable Name": "ua_tpt-h100m-hxy-u",
+    "Dimensions": "longitude, latitude, time1, height100m"
+  },
+  "resolved_data": {}
+}

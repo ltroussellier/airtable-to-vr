@@ -1,0 +1,56 @@
+{
+  "standard_name": {
+    "ocean_mass_x_transport": {
+      "units": "kg s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "umo": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "X-ward mass transport from residual mean (resolved plus parameterized) advective transport.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "umoSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "X-ward mass transport from residual mean (resolved plus parameterized) advective transport.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

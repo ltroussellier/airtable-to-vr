@@ -1,0 +1,55 @@
+{
+  "standard_name": {
+    "mass_fraction_of_dust_dry_aerosol_particles_in_air": {
+      "units": "kg kg-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "mmrdust": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-h2m-hs-u": {
+              "brand_description": "This variable represents the instantaneous near surface Dust Aerosol Mass Mixing Ratio at CF sites, sampled every 3 hours\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "site",
+                "time1",
+                "height2m"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "--MODEL",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "h2m",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        },
+        "mmrdustSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "Dry mass fraction of dust aerosol particles in air.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

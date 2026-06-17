@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "uqint_",
+  "type": "branded_variable",
+  "drs_name": "uqint_",
+  "cf_standard_name": "integral_wrt_height_of_product_of_eastward_wind_and_specific_humidity",
+  "cf_units": "m2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "uqint",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Eastward integrated moisture transport\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recikI5axFizPaxLg",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.uqint",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

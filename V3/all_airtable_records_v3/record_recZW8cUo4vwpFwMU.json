@@ -1,0 +1,70 @@
+{
+  "record_id": "recZW8cUo4vwpFwMU",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.ps",
+    "Min Rank": "640",
+    "Physical Parameter": [
+      "recUxGWdyaCbQgKdU"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_air_pressure",
+    "Title": "Surface Air Pressure",
+    "Description": "Surface Pressure .. needed for vertical coordinates\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "scanDreq.py",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Rank by File Count": "1160",
+    "Rank by Volume": "640",
+    "Rank by Submissions": "1599",
+    "UID": "1d4f24a81e89bf76af2e687be91cd8a02f14ba68",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recCM6EjKbeOYTWUc"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "atmos.ps..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "ps"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_air_pressure",
+    "variable_root_name": "ps",
+    "units": "",
+    "realm": ""
+  }
+}

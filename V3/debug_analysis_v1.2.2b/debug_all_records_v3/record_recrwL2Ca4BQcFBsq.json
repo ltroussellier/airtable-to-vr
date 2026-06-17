@@ -1,0 +1,83 @@
+{
+  "record_id": "recrwL2Ca4BQcFBsq",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFday.phalf",
+    "Min Rank": "117",
+    "Physical Parameter": [
+      "rec9zP0Mj67JiulRW"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_pressure",
+    "Title": "Pressure on Model Half-Levels",
+    "Description": "Air pressure on model half-levels\n",
+    "Spatial Shape": [
+      "recgfBKgP5fAzAPDO"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recOo8PgsrU39GpXO"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "This field is needed only for models in which the pressure cannot be calculated from the vertical coordinate information stored already for each variable.  Thus, the pressures are needed for height or theta-coordinate models, for example, but not sigma- or eta-coordinate models.\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFday ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "CMIP7 Variable Groups": "cfmip_daily, CFMIP_daily_3D",
+    "Rank by File Count": "646",
+    "Rank by Volume": "117",
+    "Rank by Submissions": "548",
+    "UID": "bab33ec6-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "rec9iwwm762NvyF75"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 14979.599999999999,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "atmos.phalf.tavg-l-hxy-u.day.GLB",
+    "Table Section (CMIP6)": "CFday_3d",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, alevhalf, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "phalf_tavg-l-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "phalf"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_pressure",
+    "variable_root_name": "phalf",
+    "units": "",
+    "realm": ""
+  }
+}

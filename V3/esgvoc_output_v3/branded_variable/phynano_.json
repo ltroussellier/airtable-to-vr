@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "phynano_",
+  "type": "branded_variable",
+  "drs_name": "phynano_",
+  "cf_standard_name": "mole_concentration_of_nanophytoplankton_expressed_as_carbon_in_sea_water",
+  "cf_units": "mol m-3",
+  "cf_sn_status": "approved",
+  "variable_root_name": "phynano",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Mole Concentration of Nanophytoplankton only Expressed as Carbon in Sea Water\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevel",
+    "time"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "recxdGFHrfcEVyUXq",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Omon.phynano",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

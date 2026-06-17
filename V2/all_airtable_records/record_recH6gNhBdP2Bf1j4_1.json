@@ -1,0 +1,86 @@
+{
+  "record_id": "recH6gNhBdP2Bf1j4",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recmvOcAJ6hs9ExpZ'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFday.clisccp",
+    "Link to Ranking": [
+      "recCDXYihYIOgxrqe"
+    ],
+    "Physical Parameter": [
+      "recElgRj3LHODzsam"
+    ],
+    "Title": "ISCCP Cloud Area Percentage",
+    "Description": "Percentage cloud cover in optical depth categories.\n",
+    "Spatial Shape": [
+      "recS5KrBKEbUfr3zF"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recfne8Igf9dMzRgk"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "2ab66434-c07e-11e6-8775-5404a60d96b5",
+    "Processing Note": "dimensions. 7 levels x 7 tau. CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where air, \n",
+    "Table Section (CMIP6)": "CFday_3d",
+    "Provenance": "CFday ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec1bnMzagHnrQRNb"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rectvkedOSMM5ZHgG"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 7,
+    "Size": 12233.34,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      273
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recmvOcAJ6hs9ExpZ"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.day.clisccp_tavg-p7c-hxy-air",
+    "Branded Variable Name": "clisccp_tavg-p7c-hxy-air",
+    "Dimensions": "longitude, latitude, plev7c, tau, time"
+  },
+  "resolved_data": {}
+}

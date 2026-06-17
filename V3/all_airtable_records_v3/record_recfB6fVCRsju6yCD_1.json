@@ -1,0 +1,76 @@
+{
+  "record_id": "recfB6fVCRsju6yCD",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.psl",
+    "Min Rank": "313",
+    "Physical Parameter": [
+      "recvLXDQnZ8FRYy2Y"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_pressure_at_mean_sea_level",
+    "Title": "Sea Level Pressure",
+    "Description": "Sea level pressure\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckCAe99sVsEpuTK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "HighResMIP [3hr_extr]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP",
+      "HighResMIP"
+    ],
+    "CMIP7 Variable Groups": "cfmip_3hr",
+    "Rank by File Count": "1003",
+    "Rank by Volume": "313",
+    "Rank by Submissions": "533",
+    "UID": "8bae83b4-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "rec35ryq58UgPhhmQ"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "atmos.psl..3hr.",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "psl"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_pressure_at_mean_sea_level",
+    "variable_root_name": "psl",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "record_id": "recDV7y8QXydrDzCB",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.wo",
+    "Physical Parameter": [
+      "recwbnVgGhuzyxm1i"
+    ],
+    "CF Standard Name (from MIP Variables)": "upward_sea_water_velocity",
+    "Title": "Sea Water Vertical Velocity",
+    "Description": "Prognostic z-ward velocity component resolved by the model.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recRcscycoMRHxCPV"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "Report on native horizontal grid. Online mapping to depth/pressure vertical grid if depth or pressure are not native. Those who wish to record vertical velocities and vertical fluxes on ocean half-levels may do so. If using CMOR3 you will be required to specify artificial bounds (e.g. located at full model levels) to avoid an error exit.\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "CMIP7 Variable Groups": "biodiv_marine_daily",
+    "UID": "527f5cc9-8c97-11ef-944e-41a8eb05f654",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-10-04T13:56:29.000Z",
+    "Size": 12483,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "CMIP7 Compound Name": "ocean.wo.tavg-l-hxy-sea.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Climate impacts on marine biodiversity and ecosystems",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, picontrol",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl",
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "New",
+    "Branded Variable Name": "wo_tavg-l-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "wo"
+  },
+  "resolved_data": {
+    "cf_standard_name": "upward_sea_water_velocity",
+    "variable_root_name": "wo",
+    "units": "",
+    "realm": ""
+  }
+}

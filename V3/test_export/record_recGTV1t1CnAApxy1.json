@@ -1,0 +1,95 @@
+{
+  "record_id": "recGTV1t1CnAApxy1",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlevPt.taUTLS",
+    "Physical Parameter": [
+      "rec44sRBtNoDEcSX2"
+    ],
+    "Title": "6 hourly instantaneous temperature in the UTLS region ",
+    "Description": "6 hourly instantaneous temperature at 5 pressure levels in the UTLS region (150, 175, 200, 225, and 250 hPa)\n",
+    "Spatial Shape": [
+      "recCJ8Qjes8m0q007"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec8MioXmWsmAYlul"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recbl2FxCiHMFH8m2"
+    ],
+    "UID": "83bbfc4d-7f07-11ef-9308-b1dd71e64bec",
+    "Processing Note": "\n",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "recF7TBdxrouFGOLV"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rec3P7QZxtZKDX7NS"
+    ],
+    "Temporal Sampling Rate": 14600,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 5,
+    "Size": 4993.2,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recPYIQ85TuwgVTQJ"
+    ],
+    "Physical Parameter Status": [
+      "New"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recj8RIz1n5Pi4Rvk"
+    ],
+    "CMIP7 Frequency": [
+      "recHDPtKNvCIl29Hn"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recOTlw4AY0J5Fi6P",
+      "reckpVQitN1RJq1vO"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "List of Experiments": [
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recA9dS373yxJMg73",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4"
+    ],
+    "CMIP7 Compound Name": "atmos.6hr.ta_tpt-u-hxy-u",
+    "Branded Variable Name": "ta_tpt-u-hxy-u",
+    "Dimensions": "longitude, latitude, plev5u, time1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recPYIQ85TuwgVTQJ",
+    "variable_root_name": "taUTLS",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

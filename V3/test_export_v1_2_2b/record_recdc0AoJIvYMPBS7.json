@@ -1,0 +1,80 @@
+{
+  "record_id": "recdc0AoJIvYMPBS7",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.prCrop",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recRW9XkHmjyyuQU1"
+    ],
+    "CF Standard Name (from MIP Variables)": "precipitation_flux",
+    "Title": "Precipitation over Crop Tile",
+    "Description": "includes both liquid and solid phases\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean where crops (comment: mask=cropFrac) CMIP7:area: time: mean where crops (mask=cropFrac),\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n",
+    "Provenance": "VIACSAB [viacsabExtra]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "reciKnzSdlizSXox0"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "CMIP7 Variable Groups": "AgTile",
+    "UID": "2eb1b640-b64e-11e6-b9ee-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recX7FT8U7yDgyfm7"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.prCrop.tavg-u-hxy-crp.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Agriculture and Food System Impacts",
+    "Experiment Groups (from Opportunity)": "deck, scenarios, historical, dcpp, irrmip-nonfasttrack, highresmip2-ia",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, hist-noirr, hist-irr, amip-irr, amip-noirr, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "prCrop_tavg-u-hxy-crp",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "prCrop"
+  },
+  "resolved_data": {
+    "cf_standard_name": "precipitation_flux",
+    "variable_root_name": "prCrop",
+    "units": "",
+    "realm": ""
+  }
+}

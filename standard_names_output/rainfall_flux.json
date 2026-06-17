@@ -1,0 +1,98 @@
+{
+  "standard_name": {
+    "rainfall_flux": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "prra": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-is": {
+              "brand_description": "over Land Ice//quantity averaged over ice sheet (grounded ice sheet and floating ice shelf) only. Needed to analyse the impact of downscaling methods\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where ice_sheet",
+              "cell_measures": "area: areacellg",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "is",
+              "realm": "atmos"
+            }
+          }
+        },
+        "sipr": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-si": {
+              "brand_description": "Mass of liquid precipitation falling onto sea ice divided by grid-cell area. If the rain is directly put into the ocean, it should not be counted towards sipr. Always positive or zero.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sea_ice (mask=siconc)",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "si",
+              "realm": "seaice"
+            }
+          }
+        },
+        "prraSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-u": {
+              "brand_description": "Rainfall rate at surface: Includes precipitation of all forms of water in the liquid phase\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "prraIs": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-is": {
+              "brand_description": "quantity averaged over ice\\_sheet (meaning grounded ice sheet and floating ice shelf) only, to avoid contamination from other surfaces (eg: permafrost)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where ice_sheet",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "is",
+              "realm": "landice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

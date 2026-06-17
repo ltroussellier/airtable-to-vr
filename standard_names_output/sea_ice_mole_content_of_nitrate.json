@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "sea_ice_mole_content_of_nitrate": {
+      "units": "mol m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "sino3": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-si": {
+              "brand_description": "Vertically-integrated amount of nitrate in ice algae, expressed in moles of nitrogen per square meter of sea ice.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea_ice (mask=siconc) depth: sum where sea_ice time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "si",
+              "realm": "ocnbgchem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

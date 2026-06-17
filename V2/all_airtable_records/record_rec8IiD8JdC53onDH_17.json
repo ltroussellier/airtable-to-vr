@@ -1,0 +1,107 @@
+{
+  "record_id": "rec8IiD8JdC53onDH",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.ccb",
+    "Link to Ranking": [
+      "recBGnKP1GmSaydEP"
+    ],
+    "Physical Parameter": [
+      "rec7z4eN2sIc2UXOR"
+    ],
+    "Title": "Air Pressure at Convective Cloud Base",
+    "Description": "Where convective cloud is present in the grid cell, the instantaneous cloud base altitude should be that of the bottom of the lowest level containing convective cloud. Missing data should be reported in the absence of convective cloud. The time mean should be calculated from these quantities averaging over occasions when convective cloud is present only, and should contain missing data for occasions when no convective cloud is present during the meaning period.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rechG68ZcbaFKg2xH"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "baa92652-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where convective\\_cloud (weighted by total convective cloud area),\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where convective\\_cloud (weighted by total convective cloud area), area: time: mean where s (weighted by total convective cloud area) copy,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where convective_cloud (weighted by total convective cloud area), area: time: mean where stratiform_cloud (weighted by total convective cloud area),\n",
+    "Table Section (CMIP6)": "Amon_2d",
+    "Provenance": "Amon ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recdZWVMBJVlUXMWn"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recKiqsvydRyg1BkW"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      184
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recirMeLn0ek1DUBA"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.mon.ccb_tavg-u-hxy-ccl",
+    "Branded Variable Name": "ccb_tavg-u-hxy-ccl",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recirMeLn0ek1DUBA",
+    "variable_root_name": "ccb",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: time: mean where convective_cloud (weighted by total convective cloud area)",
+    "cell_measures": "area: areacella"
+  }
+}

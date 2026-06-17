@@ -1,0 +1,83 @@
+{
+  "record_id": "recvOHksc3hXa6uFw",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.clcalipsoice",
+    "Min Rank": "956",
+    "Physical Parameter": [
+      "recrrdXeMzSEVHMaO"
+    ],
+    "CF Standard Name (from MIP Variables)": "ice_cloud_area_fraction_in_atmosphere_layer",
+    "Title": "CALIPSO Ice Cloud Percentage",
+    "Description": "CALIPSO Ice Cloud Fraction\n",
+    "Spatial Shape": [
+      "rec7IZ96iKsfUAoc6"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:time: mean CMIP7:area: time: mean where air,\n",
+    "Provenance": "CFMIP [CFmonExtra]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "CFMIP_cosp_extra",
+    "Rank by File Count": "1616",
+    "Rank by Volume": "1145",
+    "Rank by Submissions": "956",
+    "UID": "b7c6dbe6-7c00-11e6-bcdf-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recWFPBoisQNLoYNJ"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 328.32,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.clcalipsoice.tavg-h40-hxy-air.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "40",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, alt40, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "clcalipsoice_tavg-h40-hxy-air",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "clcalipsoice"
+  },
+  "resolved_data": {
+    "cf_standard_name": "ice_cloud_area_fraction_in_atmosphere_layer",
+    "variable_root_name": "clcalipsoice",
+    "units": "",
+    "realm": ""
+  }
+}

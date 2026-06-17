@@ -1,0 +1,116 @@
+{
+  "record_id": "reczElZo5v9Q6g8G8",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.pr17O",
+    "Link to Ranking": [
+      "recMEvjE7750UJ1S4"
+    ],
+    "Physical Parameter": [
+      "recQ4TyzehRyGcHZx"
+    ],
+    "Title": "Precipitation Flux of Water Containing Oxygen-17 (H2 17O)",
+    "Description": "Precipitation mass flux of water molecules that contain the oxygen-17 isotope (H2 17O), including solid and liquid phases.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recwlLyYxrvL2PPM4"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "6f68bc22-9acb-11e6-b7ee-ac72891c3257",
+    "Provenance": "PMIP [PMIP-Amon-02]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rec9yf9liOz2r8mAA"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recaGCL5KyvSyz8FG"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recnv1VejtM2DqnGn"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "recscY3wCB0kBrM5y",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recIo0rGo3G2sfJSM"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recixNj3P46BURPuZ",
+      "reckyttPVobSxEOcv",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recfNAXLDgQjU79NW",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "recOmLZL8jjjrRFHm",
+      "recoH7846lX43Fmac",
+      "recPHGA2AdpcR9hwk",
+      "recf0Y1yypl8cpDwp",
+      "recvmVtoQKim8YTIx",
+      "recv0EY1gJNfmtiVk",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo"
+    ],
+    "CMIP7 Compound Name": "atmos.mon.pr17O_tavg-u-hxy-u",
+    "Branded Variable Name": "pr17O_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {}
+}

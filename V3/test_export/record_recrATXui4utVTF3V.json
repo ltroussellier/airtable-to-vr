@@ -1,0 +1,150 @@
+{
+  "record_id": "recrATXui4utVTF3V",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.detoc",
+    "Link to Ranking": [
+      "recaa62Z6rQ1tKHIH"
+    ],
+    "Physical Parameter": [
+      "reccnBM0xFsMsuOPh"
+    ],
+    "Title": "Detrital Organic Carbon Concentration",
+    "Description": "sum of detrital organic carbon component concentrations\n",
+    "Spatial Shape": [
+      "recObJ1uoCQRkTzeP"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec5Eo8BRAXjC6iUG"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "ba9f6018-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "Concentrations of all 3D tracers in the uppermost ocean layer. See first table in Oyr for a complete list of these tracers.  \"Tracer\"  concentations should be reported even if they are diagnosed rather than prognostically calculated.\n",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recMww97ieDt3ijoy"
+    ],
+    "Cell Measures": [
+      "rect8r7Q7cnflaof7"
+    ],
+    "CMIP7 Variable Groups": [
+      "recTuc573ZYqqtMWH",
+      "recbC0sv4QAKQZbUk"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 50,
+    "Size": 410.4,
+    "Modelling Realm - Primary": [
+      "recAS8GRkDrJGfHGs"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      129
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recr3I33DMxLrEHlZ"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recE0UFFXbQEY9qII",
+      "recVmxECIzI6ndWrN",
+      "reczkFqTAoJK9EfwB",
+      "recuFQYsjQ8pL2BXn"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi",
+      "recdtiHPIhxaj2vNi",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recEMuumSu3TA2hCo",
+      "recixNj3P46BURPuZ",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recA9dS373yxJMg73",
+      "rechPHt28EovWSZ1A",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rec5t5Ltu53ikzSK5",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.mon.detoc_tavg-l-hxy-sea",
+    "Branded Variable Name": "detoc_tavg-l-hxy-sea",
+    "Dimensions": "longitude, latitude, olevel, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recr3I33DMxLrEHlZ",
+    "variable_root_name": "detoc",
+    "units": "",
+    "realm": "recas8grkdrjgfhgs"
+  }
+}

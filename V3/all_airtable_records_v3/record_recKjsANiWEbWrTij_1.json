@@ -1,0 +1,81 @@
+{
+  "record_id": "recKjsANiWEbWrTij",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.epc1000",
+    "Physical Parameter": [
+      "recrGq9J5JRq71ahh"
+    ],
+    "CF Standard Name (from MIP Variables)": "sinking_mole_flux_of_particulate_organic_matter_expressed_as_carbon_in_sea_water",
+    "Title": "Downward Flux of Particulate Organic Carbon at 1000m",
+    "Description": "The phrase 'expressed\\_as' is used in the construction A\\_expressed\\_as\\_B, where B is a chemical constituent of A. It means that the quantity indicated by the standard name is calculated solely with respect to the B contained in A, neglecting all other chemical constituents of A. In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.   'Sinking' is the gravitational settling of particulate matter suspended in a liquid. A sinking flux is positive downwards and is calculated relative to the movement of the surrounding fluid.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rec4BwQHOeVUf0Oqh"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "see Omon.epc100 \n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Earth System"
+    ],
+    "Earth system author team review": "In progress",
+    "CMIP7 Variable Groups": "marine_bgc_baseline",
+    "UID": "83bbfb5a-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-12T22:06:08.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.epc.tavg-u-hxy-sea.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "depth"
+    ],
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Changes in marine biogeochemical cycles and ecosystem processes, Climate impacts on marine biodiversity and ecosystems",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, picontrol, scenarios_extensions-low-medium-high, historical, scenarios, picontrol",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, scen7-hc-ext, scen7-mc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-lc-ext, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl",
+    "Dimensions": "longitude, latitude, time, depth1000m",
+    "Status": "New",
+    "Branded Variable Name": "epc_tavg-u-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "epc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sinking_mole_flux_of_particulate_organic_matter_expressed_as_carbon_in_sea_water",
+    "variable_root_name": "epc1000",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "miscellaneous_living_matter_mass_content_of_carbon": {
+      "units": "kg m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "cOther": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "E.g. fruits, seeds, etc.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where land time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "land"
+            }
+          }
+        }
+      }
+    }
+  }
+}

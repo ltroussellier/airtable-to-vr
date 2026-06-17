@@ -1,0 +1,73 @@
+{
+  "record_id": "recbWGAk9fpNyowvh",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.rsdoabsorb",
+    "Min Rank": "362",
+    "Physical Parameter": [
+      "recTUT6TgLuT0gLVj"
+    ],
+    "CF Standard Name (from MIP Variables)": "net_rate_of_absorption_of_shortwave_energy_in_ocean_layer",
+    "Title": "Net Rate of Absorption of Shortwave Energy in Ocean Layer",
+    "Description": "\"shortwave\" means shortwave radiation. \"Layer\" means any layer with upper and lower boundaries that have constant values in some vertical coordinate. There must be a vertical coordinate variable indicating the extent of the layer(s). If the layers are model layers, the vertical coordinate can be model\\_level\\_number, but it is recommended to specify a physical coordinate (in a scalar or auxiliary coordinate variable) as well. Net absorbed radiation is the difference between absorbed and emitted radiation.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "FAFMIP [fafOmonB]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "FAFMIP"
+    ],
+    "Rank by File Count": "1096",
+    "Rank by Volume": "362",
+    "Rank by Submissions": "788",
+    "UID": "8b9e3c2a-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec7HtjTqCzmKqUym"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 410.4,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "ocean.rsdoabsorb..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "rsdoabsorb"
+  },
+  "resolved_data": {
+    "cf_standard_name": "net_rate_of_absorption_of_shortwave_energy_in_ocean_layer",
+    "variable_root_name": "rsdoabsorb",
+    "units": "",
+    "realm": ""
+  }
+}

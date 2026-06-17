@@ -1,0 +1,76 @@
+{
+  "record_id": "rec0Qq8dV0mIluzew",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "IfxAnt.areacellg",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "reczwvVTGfPB2trnS"
+    ],
+    "CF Standard Name (from MIP Variables)": "cell_area",
+    "Title": "Grid-Cell Area for Ice Sheet Variables",
+    "Description": "Cell areas any grid used to report ice sheet variables. These cell areas should be defined to enable exact calculation of area integrals (e.g., of vertical fluxes of energy at the surface and top of the atmosphere)\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recnfrONjacZ6ASLf"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recI0zNLshg0PYm41"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "ISMIP6 [IfxAnt]",
+    "Temporal Shape": [
+      "recWkMQsqHF3CzF86"
+    ],
+    "Cell Methods": [
+      "recNTuPqAXJg4ERhX"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "ISMIP6"
+    ],
+    "CMIP7 Variable Groups": "landice_antarctica_allfreq",
+    "UID": "d5b3804a-c78d-11e6-9b25-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recUFLshlImy2iWmL"
+    ],
+    "Link to Ranking": [
+      "recLGoX1gVd0z4YIJ"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.0684,
+    "Units (from Physical Parameter)": [
+      "m2"
+    ],
+    "CMIP7 Compound Name": "land.areacellg.ti-u-hxy-u.fx.ATA",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Ice sheet mass loss, contributions to sea level rise and freshwater flux input to the climate system\"",
+    "Experiment Groups (from Opportunity)": "scenarios, historical, picontrol, ismip7-scenario-extensions",
+    "List of Experiments": "scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, esm-scen7-hc-ext, scen7-vlloc-ext, esm-scen7-vlloc-ext, scen7-hc-ext-os, esm-scen7-hc-ext-os, scen7-mlc-ext, esm-scen7-mlc-ext, scen7-mc-ext, esm-scen7-mc-ext",
+    "Dimensions": "longitude, latitude",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "areacellg_ti-u-hxy-u",
+    "Region": "ATA",
+    "variableRootDD (from Physical Parameter)": "areacellg"
+  },
+  "resolved_data": {
+    "cf_standard_name": "cell_area",
+    "variable_root_name": "areacellg",
+    "units": "",
+    "realm": ""
+  }
+}

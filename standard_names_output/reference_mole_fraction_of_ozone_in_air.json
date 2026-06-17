@@ -1,0 +1,55 @@
+{
+  "standard_name": {
+    "reference_mole_fraction_of_ozone_in_air": {
+      "units": "mol mol-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "o3ref": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-al-hxy-u": {
+              "brand_description": "This is the ozone mole fraction that is used in a diagnostic call to the model's radiation scheme. It is only applicable when an ozone double call is active in the model.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel"
+              ],
+              "cell_methods": "area: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmoschem"
+            }
+          }
+        },
+        "o3refClim": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tclm-al-hxy-u": {
+              "brand_description": "This is the ozone mole fraction that is used in a diagnostic call to the model's radiation scheme. It is only applicable when an ozone double call is active in the model.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time2"
+              ],
+              "cell_methods": "area: mean time: mean within years time: mean over years",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tclm",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmoschem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

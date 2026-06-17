@@ -1,0 +1,67 @@
+{
+  "record_id": "recT1EEZL9oYpMGiq",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.sfy2D",
+    "Physical Parameter": [
+      "recFYPQ4E145Egtuo"
+    ],
+    "CF Standard Name (from MIP Variables)": "ocean_salt_y_transport",
+    "Title": "2D Ocean Salt Y Transport",
+    "Description": "Contains all contributions to 'y-ward' salt transport from resolved and parameterized processes.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Only produce if 3D variable Omon.sfy is unavailable or not preferred. Report on native horizontal grid.\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec7GGssqyuofwgXh"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "UID": "80ab72ac-a698-11ef-914a-613c0433d878",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2025-01-14T04:28:52.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "kg s-1"
+    ],
+    "CMIP7 Compound Name": "ocean.sfy..mon.",
+    "Conditional": true,
+    "Disambiguation": "2D",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "sfy"
+  },
+  "resolved_data": {
+    "cf_standard_name": "ocean_salt_y_transport",
+    "variable_root_name": "sfy2D",
+    "units": "",
+    "realm": ""
+  }
+}

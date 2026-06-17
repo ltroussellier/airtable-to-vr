@@ -1,0 +1,95 @@
+{
+  "record_id": "recPV0CaFrTgT1Ggh",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.spco2",
+    "Min Rank": "247",
+    "Physical Parameter": [
+      "recqb40D4GRbhDau8"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_partial_pressure_of_carbon_dioxide_in_sea_water",
+    "Title": "Surface Aqueous Partial Pressure of CO2",
+    "Description": "The surface called \"surface\" means the lower boundary of the atmosphere. The partial pressure of a dissolved gas in sea water is the partial pressure in air with which it would be in equilibrium. The partial pressure of a gaseous constituent of air is the pressure which it alone would exert with unchanged temperature and number of moles per unit volume. The chemical formula for carbon dioxide is CO2.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rece3ISIXdShIMuSy"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time depth0m CMIP7:longitude latitude time  depth0m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "DAMIP",
+      "DCPP"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "CMIP5",
+      "VIACSAB"
+    ],
+    "CMIP7 Variable Groups": "SO_BGC-cloud_BGC_monthly, DCPP_Wider, FireMIP_monthly, marine_bgc_baseline, dynamical_downscaling_ocean_air_sea_biogeochemistry_forcing, ocean_carbon_cycle_tier1",
+    "Rank by File Count": "247",
+    "Rank by Volume": "490",
+    "Rank by Submissions": "332",
+    "UID": "baa0c7a0-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recaB7P2ihwC2KI5f"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.spco2.tavg-u-hxy-sea.mon.GLB",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "depth"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Southern Ocean Biogeochemistry to Clouds, Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes, Role of fire in the Earth system, Changes in marine biogeochemical cycles and ecosystem processes, Climate impacts on marine biodiversity and ecosystems, Dynamical Downscaling , Constructing a Global Carbon Budget, Benchmarking and Attributing Changes to Global Carbon and other Biogeochemical Cycles",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, fast-track, picontrol, deck, dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps, picontrol, historical, scenarios, firemip_deck_subset, firemip_fast-track_subset, firemip-nonfasttrack, historical, scenarios, picontrol, scenarios_extensions-low-medium-high, historical, scenarios, picontrol, fast-track, scenarios, historical, fast-track, historical, scenarios, fast-track, historical, scenarios",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, esm-piControl, piControl, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim, esm-piControl, piControl, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-4xCO2, piClim-anthro, piClim-control, piControl, dcppB-forecast-cmip6, land-hist, hist-nat, hist-aer, hist-GHG, historical, esm-hist, hist-noFire, esm-s7h-noFireChange, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, scen7-hc-ext, scen7-mc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-lc-ext, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, time, depth0m",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "spco2_tavg-u-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "spco2"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_partial_pressure_of_carbon_dioxide_in_sea_water",
+    "variable_root_name": "spco2",
+    "units": "",
+    "realm": ""
+  }
+}

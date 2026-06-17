@@ -1,0 +1,80 @@
+{
+  "record_id": "rec1s3g9juAJPvICK",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "EmonZ.tntogw",
+    "Min Rank": "788",
+    "Physical Parameter": [
+      "rec5SS4nUei7Bs6ex"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_air_temperature_due_to_dissipation_of_orographic_gravity_waves",
+    "Title": "Temperature Tendency Due to Orographic Gravity Wave Dissipation",
+    "Description": "zonal mean; hence YZT\n",
+    "Spatial Shape": [
+      "rec3ANEmWx0SvZauH"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recWFuDgNrl93qktQ"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: mean time: mean CMIP7:longitude: time: mean where air,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:K s-1 CMIP7:null,\n",
+    "Provenance": "DynVarMIP [DYVR_monthly_b]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec0LZ3kztZluVFST"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "DynVarMIP"
+    ],
+    "CMIP7 Variable Groups": "dynvar_advanced",
+    "Rank by File Count": "1215",
+    "Rank by Volume": "1551",
+    "Rank by Submissions": "788",
+    "UID": "8b978588-4a5b-11e6-9cd2-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recGTYXgM4BNSJtSF"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.8423999999999999,
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.tntogw.tavg-p39-hy-air.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "180",
+    "Vertical Dimension": "39",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Atmospheric dynamics and variability ",
+    "Experiment Groups (from Opportunity)": "dynvar",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, scen7-hc, historical, scen7-mc, g7-1p5K-sai, piControl, esm-hist, esm-piControl, esm-scen7-hc, esm-scen7-mc, scen7-lc, scen7-mlc, esm-scen7-lc, esm-scen7-mlc, scen7-hc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext",
+    "Dimensions": "latitude, plev39, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "tntogw_tavg-p39-hy-air",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tntogw"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_air_temperature_due_to_dissipation_of_orographic_gravity_waves",
+    "variable_root_name": "tntogw",
+    "units": "",
+    "realm": ""
+  }
+}

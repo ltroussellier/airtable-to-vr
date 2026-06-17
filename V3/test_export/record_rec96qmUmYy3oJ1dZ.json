@@ -1,0 +1,103 @@
+{
+  "record_id": "rec96qmUmYy3oJ1dZ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "fx.zfull",
+    "Link to Ranking": [
+      "recLZ41n00Ngv0rQV"
+    ],
+    "Physical Parameter": [
+      "recUXx9yFmYsWjA8S"
+    ],
+    "Title": "Altitude of Model Full-Levels",
+    "Description": "Provide only if altitude of full model levels is fixed\n",
+    "Spatial Shape": [
+      "rec7t0p4F9Q03ikzG"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recnpLEmmqbB0RgFN"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec5pHnNrXEA58Vzb"
+    ],
+    "UID": "0ea7a738776ef049ed7bef9c701a819c8c9ca036",
+    "Processing Note": "\n",
+    "Provenance": "scanDreq.py",
+    "Temporal Shape": [
+      "recXIpg8AwTuHdcDh"
+    ],
+    "Cell Methods": [
+      "rec6Jq4DH9laveVjY"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "reckXHBHKpgPyspTX"
+    ],
+    "Temporal Sampling Rate": 1,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 4.104,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      751
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recZFxGxYzwNStF0u"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recvRILFMdURuv40D"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.fx.zfull_ti-l-hxy-u",
+    "Branded Variable Name": "zfull_ti-l-hxy-u",
+    "Dimensions": "longitude, latitude, alevel"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recZFxGxYzwNStF0u",
+    "variable_root_name": "zfull",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

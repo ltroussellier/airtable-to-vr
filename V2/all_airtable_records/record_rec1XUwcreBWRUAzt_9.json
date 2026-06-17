@@ -1,0 +1,148 @@
+{
+  "record_id": "rec1XUwcreBWRUAzt",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: [Errno 32] Broken pipe"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.pfscint",
+    "Physical Parameter": [
+      "reck701PK6YDdjJdX"
+    ],
+    "Title": "Integral wrt depth of seawater preformed salinity expressed as salt mass content",
+    "Description": "This is a fundamental aspect of the changes in the hydrological cycle and their impact on the oceans, and due to new numerical schemes and vertical discretizations, it is important to calculate it consistently with the model formulation.\u00a0\n\n",
+    "Spatial Shape": [
+      "rec7sJBNp2X9UCtWF"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec5Eo8BRAXjC6iUG"
+    ],
+    "UID": "80ab72a4-a698-11ef-914a-613c0433d878",
+    "Processing Note": "CHANGE: This is a new variable, which aids in understanding hydrological change.\u00a0It is preferable to calculate it online, due to difficulties with vertical discretizations.\u00a0It is calculated as an integral over hydrostatic pressure ranges, which makes it directly comparable with observations.\n\n",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recVvMtZ1z5Qror2f"
+    ],
+    "Cell Measures": [
+      "recVD8eaJk1NMmiLg"
+    ],
+    "CMIP7 Variable Groups": [
+      "recAJAX3X8dctld50"
+    ],
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 4,
+    "Size": 0,
+    "Modelling Realm - Primary": [
+      "recF0DHd8AWyrVWWr"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recDr7Fmm0aiKenUE"
+    ],
+    "Physical Parameter Status": [
+      "New"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recdlCPedzu3Z6ndF",
+      "recueGoiUPXen5viq",
+      "recLmu4p4QpV6c3wx"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recAjyBPR1iWjWRVN",
+      "rec2bttx8QyJR1bOC",
+      "rec2ZdtcLrT5CqSeX",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "recIo0rGo3G2sfJSM",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recixNj3P46BURPuZ",
+      "recneeglnOfEBbcEx",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recm5z2AQBFUz3KGb",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "rechPHt28EovWSZ1A",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "recX1h4cJFpESOUYk",
+      "rec5t5Ltu53ikzSK5",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "recrHmwJ1SrFxtBbc",
+      "recOmLZL8jjjrRFHm",
+      "recoH7846lX43Fmac",
+      "recPHGA2AdpcR9hwk",
+      "recf0Y1yypl8cpDwp",
+      "recvmVtoQKim8YTIx",
+      "recv0EY1gJNfmtiVk",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "ocean.mon.pfscint_tavg-u-hxy-u",
+    "Branded Variable Name": "pfscint_tavg-u-hxy-u",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/67, https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/69",
+    "Dimensions": "longitude, latitude, oplayer4, time"
+  },
+  "resolved_data": {}
+}

@@ -1,0 +1,83 @@
+{
+  "record_id": "recP5SXUFK5WXwWjQ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.fbddtalk",
+    "Min Rank": "568",
+    "Physical Parameter": [
+      "reccAqY5ISKcd9XcX"
+    ],
+    "CF Standard Name (from MIP Variables)": "integral_wrt_depth_of_tendency_of_sea_water_alkalinity_expressed_as_mole_equivalent_due_to_biological_processes",
+    "Title": "Rate of Change of Biological Alkalinity Due to Biological Activity",
+    "Description": "vertical integral of net biological terms in time rate of change of alkalinity\n",
+    "Spatial Shape": [
+      "reckvHBTLxjE66EtW"
+    ],
+    "Coordinates": [
+      "recfCOdh3SoJrTxsA"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "integral over upper 100 m only.\nCHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time olayer100m CMIP7:longitude latitude time  olayer100m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recKzuX76gEb2JnHA"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Comments": [
+      "recCxlzsKIkUQlUpI"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "C4MIP",
+      "CMIP5"
+    ],
+    "Rank by File Count": "568",
+    "Rank by Volume": "760",
+    "Rank by Submissions": "788",
+    "UID": "baa1522e-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recCJNMdGyKL6HSbP"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem...mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "depth"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, olayer100m",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "integral_wrt_depth_of_tendency_of_sea_water_alkalinity_expressed_as_mole_equivalent_due_to_biological_processes",
+    "variable_root_name": "fbddtalk",
+    "units": "",
+    "realm": ""
+  }
+}

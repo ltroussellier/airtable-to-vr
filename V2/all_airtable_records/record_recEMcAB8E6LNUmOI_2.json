@@ -1,0 +1,152 @@
+{
+  "record_id": "recEMcAB8E6LNUmOI",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recnN64dzWv5gP1pm'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.mrro",
+    "Link to Ranking": [
+      "recxt0zP1BfJ1pdVv"
+    ],
+    "Physical Parameter": [
+      "recjdvhHWEUhI9jCC"
+    ],
+    "Title": "Total Runoff",
+    "Description": "the total runoff (including \"drainage\" through the base of the soil model) leaving the land portion of the grid cell divided by the land area in the grid cell, averaged over the 3-hour interval.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recmwlUaA6JQhottA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recmaw0DVJIkehMe6"
+    ],
+    "UID": "bab177b2-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "\n",
+    "Provenance": "3hr ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec4nLyaEUpcNukJq"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recShNqywjCW7qq93",
+      "rec63fxJjP0twIUgK"
+    ],
+    "Temporal Sampling Rate": 29200,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 1997.28,
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      172
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recnN64dzWv5gP1pm"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rech22ehBs1tN67u4",
+      "rech22ehBs1tN67u4",
+      "rec1u5Gi4iblz5DsQ"
+    ],
+    "CMIP7 Frequency": [
+      "recnBLEvRzVlg0ZzR"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "recNMLreoG32AhWBZ",
+      "rec5rAW3WG7TiUlRi",
+      "rec8NqodsUftAuRbk",
+      "recFvMwjcm9rDYMni",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "recNMLreoG32AhWBZ",
+      "rec5rAW3WG7TiUlRi",
+      "rec8NqodsUftAuRbk",
+      "recFvMwjcm9rDYMni",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec2ZdtcLrT5CqSeX",
+      "recNMLreoG32AhWBZ",
+      "rechgwj3pEAEYk2d1",
+      "rec5rAW3WG7TiUlRi",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recixNj3P46BURPuZ",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recA9dS373yxJMg73",
+      "rechPHt28EovWSZ1A",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rec5t5Ltu53ikzSK5",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recCOFxrigPKNw6IH",
+      "reckZOdi51pd8FMH3",
+      "recg41XRjGaoRQong",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O"
+    ],
+    "CMIP7 Compound Name": "land.3hr.mrro_tavg-u-hxy-lnd",
+    "Branded Variable Name": "mrro_tavg-u-hxy-lnd",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {}
+}

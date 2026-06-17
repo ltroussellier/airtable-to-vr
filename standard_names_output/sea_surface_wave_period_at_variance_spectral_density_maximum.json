@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "sea_surface_wave_period_at_variance_spectral_density_maximum": {
+      "units": "s",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "wpp": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "Wave period associated with the most energetic waves in total wave spectrum, incorporating both wind-sea and swell waves.\u00a0In spectral wind wave models,\u00a0this represents the spectral peak\u00a0across the entire two-dimensional wave spectrum, incorporating both wind-sea and swell waves.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

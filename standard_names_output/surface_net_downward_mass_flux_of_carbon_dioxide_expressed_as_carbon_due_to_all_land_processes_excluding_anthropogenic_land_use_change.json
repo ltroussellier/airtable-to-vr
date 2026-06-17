@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "surface_net_downward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_all_land_processes_excluding_anthropogenic_land_use_change": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "nep": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "Net Ecosystem Exchange\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where land time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "land"
+            }
+          }
+        }
+      }
+    }
+  }
+}

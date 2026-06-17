@@ -1,0 +1,30 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "jpdftaureliqmodis_",
+  "type": "branded_variable",
+  "drs_name": "jpdftaureliqmodis_",
+  "cf_standard_name": "modis_cloud_area_fraction",
+  "cf_units": "%",
+  "cf_sn_status": "approved",
+  "variable_root_name": "jpdftaureliqmodis",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "MODIS Optical Thickness-Particle Size joint  distribution, liquid\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "effectRadLi",
+    "tau",
+    "time1"
+  ],
+  "cell_methods": "recLPFxYCEJjiqxpU",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "E3hrPt.jpdftaureliqmodis",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

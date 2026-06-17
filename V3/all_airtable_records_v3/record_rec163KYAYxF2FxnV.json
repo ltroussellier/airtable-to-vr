@@ -1,0 +1,73 @@
+{
+  "record_id": "rec163KYAYxF2FxnV",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.clcalipso2",
+    "Min Rank": "1401",
+    "Physical Parameter": [
+      "rec9iT1l1bCTYvRl8"
+    ],
+    "CF Standard Name (from MIP Variables)": "cloud_area_fraction_in_atmosphere_layer",
+    "Title": "CALIPSO Cloud Cover Percentage Undetected by CloudSat (as Percentage of Area Covered)",
+    "Description": "CALIPSO Cloud Fraction Undetected by CloudSat\n",
+    "Spatial Shape": [
+      "rec7IZ96iKsfUAoc6"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where air time: point,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n",
+    "Provenance": "CFMIP [CF3hr_sim_new]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recgyKgOmMbUgk4Ce"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "Rank by File Count": "1750",
+    "Rank by Volume": "1486",
+    "Rank by Submissions": "1401",
+    "UID": "b7c6f9d2-7c00-11e6-bcdf-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "rec1oD3HkJjgtrXKW"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 79891.2,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos...3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "40",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alt40, time1",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "cloud_area_fraction_in_atmosphere_layer",
+    "variable_root_name": "clcalipso2",
+    "units": "",
+    "realm": ""
+  }
+}

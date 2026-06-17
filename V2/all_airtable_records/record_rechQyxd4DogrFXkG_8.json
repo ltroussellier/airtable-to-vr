@@ -1,0 +1,152 @@
+{
+  "record_id": "rechQyxd4DogrFXkG",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.mc",
+    "Link to Ranking": [
+      "recxT1ANEXWBavwVX"
+    ],
+    "Physical Parameter": [
+      "rec6V4S1XNnWj3ZYP"
+    ],
+    "Title": "Convective Mass Flux",
+    "Description": "The net mass flux should represent the difference between the updraft and downdraft components.  The flux is computed as the mass divided by the area of the grid cell.\n",
+    "Spatial Shape": [
+      "recOieih8cPZEjBPo"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rechG68ZcbaFKg2xH"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "bab117b8-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "Report on model half-levels (i.e., model layer bounds and not standard pressures).\n",
+    "Table Section (CMIP6)": "Amon_oth",
+    "Positive Direction": "up",
+    "Provenance": "Amon ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recTJggidBcydzDT3",
+      "recKiqsvydRyg1BkW"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 492.47999999999996,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      191
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recOj31nsZKERxSf3"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recfnBdnHCtjUDqSg",
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recoO9MyZyOPk3vT8",
+      "rec2bttx8QyJR1bOC",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "List of Experiments": [
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rechPHt28EovWSZ1A",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recixNj3P46BURPuZ",
+      "recneeglnOfEBbcEx",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recm5z2AQBFUz3KGb",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "recX1h4cJFpESOUYk",
+      "rec5t5Ltu53ikzSK5",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.mon.mc_tavg-l-hxy-u",
+    "Branded Variable Name": "mc_tavg-l-hxy-u",
+    "Dimensions": "longitude, latitude, alevhalf, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recOj31nsZKERxSf3",
+    "variable_root_name": "mc",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: time: mean",
+    "cell_measures": "area: areacella"
+  }
+}

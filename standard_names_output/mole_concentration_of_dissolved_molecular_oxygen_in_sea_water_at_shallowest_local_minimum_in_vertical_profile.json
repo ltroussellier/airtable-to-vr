@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "mole_concentration_of_dissolved_molecular_oxygen_in_sea_water_at_shallowest_local_minimum_in_vertical_profile": {
+      "units": "mol m-3",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "o2min": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "mole concentration of oxygen at the local minimum in the concentration profile that occurs closest to the sea surface.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

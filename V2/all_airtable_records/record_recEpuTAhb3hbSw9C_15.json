@@ -1,0 +1,117 @@
+{
+  "record_id": "recEpuTAhb3hbSw9C",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.va100m",
+    "Physical Parameter": [
+      "recmgnGzfGw9DbXZB"
+    ],
+    "Title": "3-hourly v-wind at 100m",
+    "Description": "Meridional wind (positive in a northward direction) at 100m\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recQlqLK7lHi9HVSW"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recmwlUaA6JQhottA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recmaw0DVJIkehMe6"
+    ],
+    "UID": "83bbfc81-7f07-11ef-9308-b1dd71e64bec",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recDhZVBDJQ3iqOJq"
+    ],
+    "Temporal Sampling Rate": 29200,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 1997.28,
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recKxAu6oe4uwQsVp"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recbjc7Bx0OClfN3U"
+    ],
+    "CMIP7 Frequency": [
+      "recnBLEvRzVlg0ZzR"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "rechgwj3pEAEYk2d1",
+      "rec2bttx8QyJR1bOC",
+      "reckpVQitN1RJq1vO",
+      "recNMLreoG32AhWBZ"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "reckyttPVobSxEOcv",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recCOFxrigPKNw6IH",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "reckZOdi51pd8FMH3",
+      "recg41XRjGaoRQong",
+      "recVsh4gFfGY3iJDV",
+      "recHso8lpZBXxxce5",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4"
+    ],
+    "CMIP7 Compound Name": "atmos.3hr.va_tavg-h100m-hxy-u",
+    "Branded Variable Name": "va_tavg-h100m-hxy-u",
+    "Dimensions": "longitude, latitude, time, height100m"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recKxAu6oe4uwQsVp",
+    "variable_root_name": "va100m",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: time: mean",
+    "cell_measures": "area: areacella"
+  }
+}

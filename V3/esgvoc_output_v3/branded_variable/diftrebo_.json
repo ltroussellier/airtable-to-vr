@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "diftrebo_",
+  "type": "branded_variable",
+  "drs_name": "diftrebo_",
+  "cf_standard_name": "ocean_tracer_epineutral_biharmonic_diffusivity",
+  "cf_units": "m4 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "diftrebo",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Epineutral diffusivity means a lateral diffusivity along a either a neutral or isopycnal density surface due to motion which is not resolved on the grid scale of an ocean model. The type of density surface is dependent on the model formulation. \n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevel",
+    "time2"
+  ],
+  "cell_methods": "recnSauaAzN5AcbyB",
+  "cell_measures": "recxdGFHrfcEVyUXq",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Oclim.diftrebo",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

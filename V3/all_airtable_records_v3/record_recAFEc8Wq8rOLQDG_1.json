@@ -1,0 +1,70 @@
+{
+  "record_id": "recAFEc8Wq8rOLQDG",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlevPt.snowmxrat",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recdJ805pki5Hcwbu"
+    ],
+    "CF Standard Name (from MIP Variables)": "mass_fraction_of_snow_in_air",
+    "Title": "Mass Fraction of Snow in Air",
+    "Description": "Snow mixing ratio\n",
+    "Spatial Shape": [
+      "recEA2Ck7lYZ9vsDg"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recXhFyLStem4QvlA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rechKRUz4jAswJ6Vd"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6: compound name,\n",
+    "Provenance": "HighResMIP [6hrPlev_intense]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recgyKgOmMbUgk4Ce"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "HighResMIP"
+    ],
+    "UID": "f2cb0dee-26b8-11e7-8344-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Link to Ranking": [
+      "rechVV1pNSkskBmAg"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 26963.28,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos...6hr.",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "27",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev27, time1",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mass_fraction_of_snow_in_air",
+    "variable_root_name": "snowmxrat",
+    "units": "",
+    "realm": ""
+  }
+}

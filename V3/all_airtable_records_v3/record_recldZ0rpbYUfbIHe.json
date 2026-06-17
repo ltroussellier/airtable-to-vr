@@ -1,0 +1,88 @@
+{
+  "record_id": "recldZ0rpbYUfbIHe",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.hcfc22global",
+    "Min Rank": "1605",
+    "Physical Parameter": [
+      "recBrEpIRDmBA7nmp"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_fraction_of_hcfc22_in_air",
+    "Title": "Global Mean Mole Fraction of HCFC22",
+    "Description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.  A chemical species denoted by X may be described by a single term such as 'nitrogen' or a phrase such as 'nox\\_expressed\\_as\\_nitrogen'. The chemical formula for HCFC22 is CHClF2.  The IUPAC name for HCFC22 is chloro-difluoro-methane.\n",
+    "Spatial Shape": [
+      "recoDb6p8Qjm7VaLZ"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recHwMqwlLHC0aSSU"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec2ZlMmpB0BNZT2U"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:height: sum (through atmospheric column) area: sum time: mean,\nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:atmos, atmosChem CMIP7:atmosChem, CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:height: area: time: mean (with all samples weighted by the number of moles of air in the sample),\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1E-12 CMIP7:null,\n",
+    "Provenance": "Amon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recHPGp1dp3zQLoyO"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CFMIP",
+      "CMIP5"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP"
+    ],
+    "CMIP7 Variable Groups": "REJECTED-CFMIP_baseline, CFMIP-monthly, dynamical_downscaling_core",
+    "Rank by File Count": "1605",
+    "Rank by Volume": "1832",
+    "Rank by Submissions": "1765",
+    "UID": "baaeaf1e-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recwFEa6wyOti7qJ8"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.00011999999999999999,
+    "Units (from Physical Parameter)": [
+      "1E-12"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmosChem.hcfc22.tavg-u-hm-u.mon.GLB",
+    "Table Section (CMIP6)": "Amon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "1",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\", Dynamical Downscaling ",
+    "Experiment Groups (from Opportunity)": "deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack, fast-track, scenarios, historical",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical",
+    "Dimensions": "time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "hcfc22_tavg-u-hm-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "hcfc22"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_fraction_of_hcfc22_in_air",
+    "variable_root_name": "hcfc22global",
+    "units": "",
+    "realm": ""
+  }
+}

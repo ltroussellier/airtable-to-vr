@@ -1,0 +1,79 @@
+{
+  "standard_name": {
+    "mole_concentration_of_dissolved_iron_in_sea_water": {
+      "units": "mol m-3",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "dfeosSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ols-hxy-sea": {
+              "brand_description": "dissolved iron in sea water is meant to include both Fe2+ and Fe3+ ions (but not, e.g., particulate detrital iron)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "osurf"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ols",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        },
+        "dfe": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "dissolved iron in sea water is meant to include both Fe2+ and Fe3+ ions (but not, e.g., particulate detrital iron)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        },
+        "dfeos": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ols-hxy-sea": {
+              "brand_description": "dissolved iron in sea water is meant to include both Fe2+ and Fe3+ ions (but not, e.g., particulate detrital iron)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "osurf"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ols",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

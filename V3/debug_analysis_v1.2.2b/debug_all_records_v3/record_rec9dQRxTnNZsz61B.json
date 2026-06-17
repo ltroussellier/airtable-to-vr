@@ -1,0 +1,82 @@
+{
+  "record_id": "rec9dQRxTnNZsz61B",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hr.sfcWind",
+    "Physical Parameter": [
+      "recPclqThSb3BCTVS"
+    ],
+    "CF Standard Name (from MIP Variables)": "wind_speed",
+    "Title": "Hourly surface wind speed",
+    "Description": "Hourly near-surface wind speed at 10m above the ground\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recefo0wPwPsMZbLN"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recgaMbMOhCao3mR3"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec69t92SVfwHuF4X"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Impacts & adaptation"
+    ],
+    "Impacts & adaptation author team review": "In progress",
+    "Cross-thematic group review comment": "JA; CA: What is the cell Measures: ::MODEL. Contacted Alesx and cell measure can be changed to area:areacella [CA]",
+    "CMIP7 Variable Groups": "AgModelHourly, impacts_climserv_hourly_expanded, biodiv_microclim_hourly",
+    "UID": "83bbfbc0-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "reciPhcxeakNVntJ9"
+    ],
+    "Created": "2024-09-13T20:20:51.000Z",
+    "Size": 5991.84,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.sfcWind.tavg-h10m-hxy-u.1hr.GLB",
+    "Conditional": true,
+    "Temporal Sampling Rate": "87600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Agriculture and Food System Impacts, Core Climate Services, Energy System Impacts, Terrestrial Biodiversity",
+    "Experiment Groups (from Opportunity)": "deck, scenarios, historical, dcpp, irrmip-nonfasttrack, highresmip2-ia, impact_climserv_core_expt, scenarios, highresmip2-ia, impact_climserv_core_expt, scenarios, scenarios_extensions-low-medium-high, highresmip2-ia, scenarios, historical, picontrol, conc-driven-scenario-extensions, highresmip2-ia",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, hist-noirr, hist-irr, amip-irr, amip-noirr, hist-1950, highresSST-pxxkpat, highres-future-xxx, hist-aer, hist-GHG, hist-nat, dcppB-forecast-cmip6, land-hist, g7-1p5K-sai, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, hist-1950, highresSST-pxxkpat, highres-future-xxx, hist-aer, hist-GHG, hist-nat, dcppB-forecast-cmip6, land-hist, g7-1p5K-sai, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, scen7-hc-ext, scen7-mc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-lc-ext, hist-1950, highresSST-pxxkpat, highres-future-xxx, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, scen7-hc-ext-os, scen7-lc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-vlhoc-ext, scen7-vlloc-ext, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time, height10m",
+    "Status": "New",
+    "Branded Variable Name": "sfcWind_tavg-h10m-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "sfcWind"
+  },
+  "resolved_data": {
+    "cf_standard_name": "wind_speed",
+    "variable_root_name": "sfcWind",
+    "units": "",
+    "realm": ""
+  }
+}

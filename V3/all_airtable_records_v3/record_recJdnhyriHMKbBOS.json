@@ -1,0 +1,74 @@
+{
+  "record_id": "recJdnhyriHMKbBOS",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.wap",
+    "Min Rank": "104",
+    "Physical Parameter": [
+      "rech7VscQrqCcl0cW"
+    ],
+    "CF Standard Name (from MIP Variables)": "lagrangian_tendency_of_air_pressure",
+    "Title": "Omega (=dp/dt)",
+    "Description": "wap is a lower priority request (level 2, not level 1)\n",
+    "Spatial Shape": [
+      "recAJTPKQTjvOpsr8"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "DynVarMIP [DYVR_daily_d]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "reczxK3SCSq1vFJiH"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DynVarMIP"
+    ],
+    "Rank by File Count": "439",
+    "Rank by Volume": "104",
+    "Rank by Submissions": "332",
+    "UID": "8b982c22-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recwEGAQSlF74Le5V"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 4743.54,
+    "Units (from Physical Parameter)": [
+      "Pa s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.wap.tavg-p19-hxy-u.day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "19",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev19, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "wap_tavg-p19-hxy-u",
+    "variableRootDD (from Physical Parameter)": "wap"
+  },
+  "resolved_data": {
+    "cf_standard_name": "lagrangian_tendency_of_air_pressure",
+    "variable_root_name": "wap",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "record_id": "recTYXeLwiL0VFCPP",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "day.snc",
+    "Min Rank": "138",
+    "Physical Parameter": [
+      "recoXEURUpQCQSxdl"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_snow_area_fraction",
+    "Title": "Snow Area Percentage",
+    "Description": "Percentage of each grid cell that is occupied by snow that rests on land portion of cell.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec5hM5nmOwUTOQdi"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reccQJrfggwyzyuuF"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Modeling Realm - CMIP6:land, landIce CMIP7:land, ocean,\nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:landIce, land CMIP7:landIce, CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: mean where land time: mean,\n",
+    "Provenance": "day ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "CMIP5",
+      "LS3MIP",
+      "VIACSAB"
+    ],
+    "CMIP7 Variable Groups": "hydrology, REJECTED-CFMIP_baseline, snow_allfreq, CFMIP-daily",
+    "Rank by File Count": "138",
+    "Rank by Volume": "431",
+    "Rank by Submissions": "154",
+    "UID": "bab7c75c-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recBWS96CWHXcfMbE"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modeling Realm - Secondary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP7 Compound Name": "landIce.snc.tavg-u-hxy-lnd.day.GLB",
+    "Table Section (CMIP6)": "day_ss",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Assessments for Hydrological Processes, Water Resources, and Freshwater Systems\", \"Assessments for Hydrological Processes, Water Resources, and Freshwater Systems\", \"Glacier changes, drivers, and impacts\", \"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "scenarios, historical, dcpp, picontrol, lmip, highresmip2-ia, scenarios, historical, dcpp, picontrol, lmip, highresmip2-ia, historical, scenarios, picontrol, deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, esm-piControl, piControl, land-hist, hist-1950, highresSST-pxxkpat, highres-future-xxx, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, esm-piControl, piControl, land-hist, hist-1950, highresSST-pxxkpat, highres-future-xxx, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "snc_tavg-u-hxy-lnd",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "snc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_snow_area_fraction",
+    "variable_root_name": "snc",
+    "units": "",
+    "realm": ""
+  }
+}

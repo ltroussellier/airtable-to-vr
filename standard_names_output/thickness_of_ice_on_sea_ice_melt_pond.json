@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "thickness_of_ice_on_sea_ice_melt_pond": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "simprefrozen": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-simp": {
+              "brand_description": "Volume of refrozen ice on melt ponds divided by melt pond covered area.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sea_ice_melt_pond (mask=simpconc)",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "simp",
+              "realm": "seaice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

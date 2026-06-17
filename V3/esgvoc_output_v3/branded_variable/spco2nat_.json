@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "spco2nat_",
+  "type": "branded_variable",
+  "drs_name": "spco2nat_",
+  "cf_standard_name": "surface_carbon_dioxide_natural_analogue_partial_pressure_difference_between_sea_water_and_air",
+  "cf_units": "Pa",
+  "cf_sn_status": "approved",
+  "variable_root_name": "spco2nat",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "The surface called \"surface\" means the lower boundary of the atmosphere. The chemical formula for carbon dioxide is CO2. In ocean biogeochemistry models, a \"natural analogue\" is used to simulate the effect on a modelled variable of imposing preindustrial atmospheric carbon dioxide concentrations, even when the model as a whole may be subjected to varying forcings. The partial pressure of a gaseous constituent of air is the pressure which it alone would exert with unchanged temperature and number of moles per unit volume. The partial pressure of a dissolved gas in sea water is the partial pressure in air with which it would be in equilibrium. The partial pressure difference between sea water and air is positive when the partial pressure of the dissolved gas in sea water is greater than the partial pressure in air.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "depth0m"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Omon.spco2nat",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

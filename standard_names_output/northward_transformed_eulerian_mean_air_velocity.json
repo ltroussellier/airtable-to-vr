@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "northward_transformed_eulerian_mean_air_velocity": {
+      "units": "m s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "vtem": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p39-hy-air": {
+              "brand_description": "Transformed Eulerian Mean Diagnostics v\\*, meridional component of the residual meridional circulation (v\\*, w\\*) derived from 6 hr or higher frequency data fields (use instantaneous daily fields or 12 hr fields if the 6 hr data are not available).\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "latitude",
+                "plev39",
+                "time"
+              ],
+              "cell_methods": "longitude: time: mean where air",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p39",
+              "horizontal_label": "hy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

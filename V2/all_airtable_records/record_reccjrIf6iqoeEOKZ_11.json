@@ -1,0 +1,92 @@
+{
+  "record_id": "reccjrIf6iqoeEOKZ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFsubhr.uas",
+    "Link to Ranking": [
+      "recYfg5p5MU00z3It"
+    ],
+    "Physical Parameter": [
+      "recT3qVitLTLf0PjK"
+    ],
+    "Title": "Eastward Near-Surface Wind",
+    "Description": "Eastward component of the near-surface (usually, 10 meters)  wind\n",
+    "Spatial Shape": [
+      "recyiV7tiyj2EcZKR"
+    ],
+    "Coordinates": [
+      "reczkjmWbV58P1hQt"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recnRMVQiSGJLUk7U"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recXYrYENz7pmWqdT"
+    ],
+    "UID": "80077a3e-f906-11e6-a176-5404a60d96b5",
+    "Processing Note": "This table includes the 2-D variables listed in the \"Amon\" spreadsheet, omitting, however, the daily maximum and minimum temperatures.  All variables should be reported as synoptic fields, not daily means.\nCHANGE SINCE CMIP6 in Dimensions - CMIP6:site time1 height10m CMIP7:site time1  height10m, Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFsubhr ((isd.003))",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "recGGSOPBeRfyIAxz"
+    ],
+    "CMIP7 Variable Groups": [
+      "recsvDzOfmc6oJGuh"
+    ],
+    "Temporal Sampling Rate": 262800,
+    "Horizontal Mesh": 120,
+    "Vertical Dimension": 1,
+    "Size": 31.535999999999998,
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1069
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recnMNiDS8wm5BIGg"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "rec3UNkvGZdYy4uHP"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.subhr.uas_tpt-h10m-hxys-u",
+    "Branded Variable Name": "uas_tpt-h10m-hxys-u",
+    "Dimensions": "site, time1, height10m"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recnMNiDS8wm5BIGg",
+    "variable_root_name": "uas",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: point time: point",
+    "cell_measures": ""
+  }
+}

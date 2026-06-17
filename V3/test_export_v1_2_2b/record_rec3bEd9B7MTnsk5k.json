@@ -1,0 +1,72 @@
+{
+  "record_id": "rec3bEd9B7MTnsk5k",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrLev.zg",
+    "Physical Parameter": [
+      "recMz4uOAC8skoKzp"
+    ],
+    "CF Standard Name (from MIP Variables)": "geopotential_height",
+    "Title": "Geopotential height",
+    "Description": "Geopotential height\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec6BjQ8U0UndjZMd"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rechKRUz4jAswJ6Vd"
+    ],
+    "Processing Note": "on all model levels\n",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Cross-thematic group review comment": "Looks good. Spatial Shape, Temporal Shape, Cell Methods, Cell Measures match 6hrLev.ta. [JA]",
+    "CMIP7 Variable Groups": "dynamical_downscaling_core",
+    "UID": "80ab720f-a698-11ef-914a-613c0433d878",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Created": "2024-11-19T15:58:12.000Z",
+    "Size": 59918.399999999994,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "CMIP7 Compound Name": "atmos.zg.tpt-l-hxy-u.6hr.GLB",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Dynamical Downscaling ",
+    "Experiment Groups (from Opportunity)": "fast-track, scenarios, historical",
+    "List of Experiments": "abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical",
+    "Dimensions": "longitude, latitude, alevel, time1",
+    "Status": "New",
+    "Branded Variable Name": "zg_tpt-l-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "zg"
+  },
+  "resolved_data": {
+    "cf_standard_name": "geopotential_height",
+    "variable_root_name": "zg",
+    "units": "",
+    "realm": ""
+  }
+}

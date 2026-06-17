@@ -1,0 +1,67 @@
+{
+  "record_id": "recZZl24z3iYYagwQ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Efx.ps",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recUxGWdyaCbQgKdU"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_air_pressure",
+    "Title": "Surface Air Pressure",
+    "Description": "Surface Pressure .. needed for vertical coordinates\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recmykmEOcWZ9rPLp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recI0zNLshg0PYm41"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "scanDreq.py",
+    "Temporal Shape": [
+      "recWkMQsqHF3CzF86"
+    ],
+    "Cell Methods": [
+      "recppqC575nzhrnXJ"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "UID": "b5eb92978a5ba87b82db9b70b12c65c65c151442",
+    "CMIP7 Frequency": [
+      "recUFLshlImy2iWmL"
+    ],
+    "Link to Ranking": [
+      "recPjRpMlKeEMSNEE"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.0684,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "atmos.ps..fx.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "ps"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_air_pressure",
+    "variable_root_name": "ps",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "atmosphere_optical_thickness_due_to_secondary_particulate_organic_matter_ambient_aerosol_particles": {
+      "units": "1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "od550soa": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-u": {
+              "brand_description": "total organic aerosol AOD due to secondary aerosol formation\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "lambda550nm"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

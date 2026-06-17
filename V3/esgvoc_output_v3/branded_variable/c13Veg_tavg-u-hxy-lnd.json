@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "c13Veg_tavg-u-hxy-lnd",
+  "type": "branded_variable",
+  "drs_name": "c13Veg_tavg-u-hxy-lnd",
+  "cf_standard_name": "vegetation_mass_content_of_13C",
+  "cf_units": "kg m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "c13Veg",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-u-hxy-lnd",
+  "description": "Carbon-13 mass content per unit area in vegetation (any living plants e.g. trees, shrubs, grass).\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recK5h5qF1LqdRUw4",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.c13Veg",
+  "temporal_label": "tavg",
+  "vertical_label": "u",
+  "horizontal_label": "hxy",
+  "area_label": "lnd",
+  "bn_status": "accepted"
+}

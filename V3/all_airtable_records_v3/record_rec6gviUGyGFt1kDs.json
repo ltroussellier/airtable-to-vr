@@ -1,0 +1,73 @@
+{
+  "record_id": "rec6gviUGyGFt1kDs",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.phnatos",
+    "Min Rank": "1022",
+    "Physical Parameter": [
+      "recgDVFUEeq8Ia46r"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_water_ph_natural_analogue_reported_on_total_scale",
+    "Title": "Surface Natural pH",
+    "Description": "negative log10 of hydrogen ion concentration with the concentration expressed as mol H kg-1.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5"
+    ],
+    "Rank by File Count": "1210",
+    "Rank by Volume": "1022",
+    "Rank by Submissions": "1159",
+    "UID": "c918d278-c5e8-11e6-84e6-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recYghGlEjzaaMjbs"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem...mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_water_ph_natural_analogue_reported_on_total_scale",
+    "variable_root_name": "phnatos",
+    "units": "",
+    "realm": ""
+  }
+}

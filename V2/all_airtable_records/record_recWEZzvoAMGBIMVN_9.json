@@ -1,0 +1,106 @@
+{
+  "record_id": "recWEZzvoAMGBIMVN",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.ch4globalClim",
+    "Link to Ranking": [
+      "recqLdYkzt2QePAsn"
+    ],
+    "Physical Parameter": [
+      "recbWSZVuFOFTCMbA"
+    ],
+    "Title": "Global Mean Mole Fraction of CH4",
+    "Description": "Global Mean Mole Fraction of CH4\n",
+    "Spatial Shape": [
+      "rec1URvYOSxkjW2Vy"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rechG68ZcbaFKg2xH"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recK05YA5DHiMbB5u"
+    ],
+    "UID": "a92e3b16-817c-11e6-a4e2-5404a60d96b5",
+    "Processing Note": "Report only for simulations (e.g., prescribed concentration pi-control run), in which the CH4 does not vary from one year to the next. Report 12 monthly values, starting with January, even if the values do not vary seasonally.  When calling CMOR, identify this variable as ch4globalClim, not ch4global.  If CH4 is spatially nonuniform, omit this field, but report Global Mean Mole Fraction of CH4 (see the table entry before the previous one).   Are these the preferred units or should it be a unitless fraction?  Should this field be reported instead on model levels?  Or should we also require either the vertically integrated mole fraction (or mass?) of this species or the vertically integrated globally averaged mole fraction (or mass?)?\n\nCHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:monC CMIP7:mon, CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1.00E-09 CMIP7:mol mol-1, CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: mean within years time: mean over years CMIP7:height: sum (through atmospheric column) area: sum time: mean within years time: mean over years,\nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:atmos, atmosChem CMIP7:atmosChem, CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: mean within years time: mean over years CMIP7:height: area: mean time: mean within years time: mean over years (with all samples weighted by the number of moles of air in the sample),\n",
+    "Table Section (CMIP6)": "Amon_oth",
+    "Provenance": "Amon ((isd.003))",
+    "Temporal Shape": [
+      "recSCJKcum2FMH5CY"
+    ],
+    "Cell Methods": [
+      "recsfxE36QaMscBP8"
+    ],
+    "CMIP7 Variable Groups": [
+      "recKiqsvydRyg1BkW"
+    ],
+    "Disambiguation": "globalClim",
+    "Temporal Sampling Rate": 12,
+    "Horizontal Mesh": 1,
+    "Vertical Dimension": 1,
+    "Size": 1.2e-05,
+    "Conditional": true,
+    "Modelling Realm - Primary": [
+      "rec19ZQWCIOrAKcWY"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recXFcZVkaUikLwTI"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "mol mol-1"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmosChem.mon.ch4_tclm-u-hm-u",
+    "Branded Variable Name": "ch4_tclm-u-hm-u",
+    "Dimensions": "time2"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recXFcZVkaUikLwTI",
+    "variable_root_name": "ch4globalClim",
+    "units": "",
+    "realm": "atmoschem",
+    "cell_methods": "height: area: mean time: mean within years time: mean over years (with all samples weighted by the number of moles of air in the sample)",
+    "cell_measures": ""
+  }
+}

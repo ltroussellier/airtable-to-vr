@@ -1,0 +1,76 @@
+{
+  "record_id": "recMMSwx8mXlagQrj",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.cnc",
+    "Min Rank": "1170",
+    "Physical Parameter": [
+      "recRqAqtRdkfXDwwD"
+    ],
+    "CF Standard Name (from MIP Variables)": "vegetation_area_fraction",
+    "Title": "Canopy Covered Area Percentage",
+    "Description": "Canopy covered fraction\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LS3MIP [LEday]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "rec7b8qotbJQDf9PU"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LS3MIP"
+    ],
+    "Rank by File Count": "1511",
+    "Rank by Volume": "1170",
+    "Rank by Submissions": "1295",
+    "UID": "d227dc66-4a9f-11e6-b84e-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recGO4rHJVww29w72"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "CMIP7 Compound Name": "land.cnc..day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "cnc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "vegetation_area_fraction",
+    "variable_root_name": "cnc",
+    "units": "",
+    "realm": ""
+  }
+}

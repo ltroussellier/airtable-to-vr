@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "depth_below_geoid": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "zfullo": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "Depth below geoid\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

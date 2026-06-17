@@ -1,0 +1,114 @@
+{
+  "record_id": "recVw9enhd9nqJ1MD",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hr.rsdsdiff",
+    "Physical Parameter": [
+      "recdBXEvEZiUiLFWB"
+    ],
+    "Title": "Surface Diffuse Downwelling Shortwave Radiation\n",
+    "Description": "Surface Diffuse Downwelling Shortwave Radiation\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recwJwhBKjeVkP3cz"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec9elkuDlaV36Zl8"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recsVOs4i4QKm0oAA"
+    ],
+    "UID": "83bbfc77-7f07-11ef-9308-b1dd71e64bec",
+    "Processing Note": "This is a 3-hour mean flux.\n",
+    "Positive Direction": "down",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "reciDjrR0GqzCTS5K"
+    ],
+    "Temporal Sampling Rate": 87600,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 5991.84,
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recqWdjF6KTOOwc46"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recpvYMWvC25lHeFn",
+      "recYVTdTqNmapVVdt"
+    ],
+    "CMIP7 Frequency": [
+      "recVVPeZQAyFN4lox"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recOTlw4AY0J5Fi6P",
+      "reckpVQitN1RJq1vO",
+      "recFvMwjcm9rDYMni",
+      "recOTlw4AY0J5Fi6P",
+      "reckpVQitN1RJq1vO",
+      "recdtiHPIhxaj2vNi",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "List of Experiments": [
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recA9dS373yxJMg73",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recEMuumSu3TA2hCo"
+    ],
+    "CMIP7 Compound Name": "atmos.1hr.rsdsdiff_tavg-u-hxy-u",
+    "Branded Variable Name": "rsdsdiff_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, time, height2m"
+  },
+  "resolved_data": {}
+}

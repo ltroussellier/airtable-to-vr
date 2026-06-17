@@ -1,0 +1,54 @@
+{
+  "standard_name": {
+    "cloud_albedo": {
+      "units": "1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "albisccpSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-cl": {
+              "brand_description": "Time-means are weighted by the ISCCP Total Cloud Fraction - see  <https://www.cfmip.org/tools-and-data/cosp>. Values will be missing where there are no clouds or no sunlight. \n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where cloud (weighted by ISCCP total cloud area)",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "cl",
+              "realm": "atmos"
+            }
+          }
+        },
+        "albisccp": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-cl": {
+              "brand_description": "Time-means are weighted by the ISCCP Total Cloud Fraction - see  <https://www.cfmip.org/tools-and-data/cosp>. Values will be missing where there are no clouds or no sunlight. \n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where cloud (weighted by ISCCP total cloud area)",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "cl",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

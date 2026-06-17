@@ -1,0 +1,22 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "ta_tpt-p19-hxy-air",
+  "type": "branded_variable",
+  "drs_name": "ta_tpt-p19-hxy-air",
+  "cf_standard_name": "air_temperature",
+  "variable_root_name": "ta",
+  "branding_suffix_name": "tpt-p19-hxy-air",
+  "description": "Air temperature point values on 19 pressure levels",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "plev19",
+    "time"
+  ],
+  "cell_methods": "",
+  "temporal_label_id": "tpt",
+  "vertical_label_id": "p19",
+  "horizontal_label_id": "hxy",
+  "area_label_id": "air",
+  "realm": "atmos"
+}

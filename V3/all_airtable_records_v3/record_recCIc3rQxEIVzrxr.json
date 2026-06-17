@@ -1,0 +1,79 @@
+{
+  "record_id": "recCIc3rQxEIVzrxr",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.va",
+    "Min Rank": "54",
+    "Physical Parameter": [
+      "recaSUZAogXdmRNbv"
+    ],
+    "CF Standard Name (from MIP Variables)": "northward_wind",
+    "Title": "Northward Wind",
+    "Description": "Meridional wind (positive in a northward direction).\n",
+    "Spatial Shape": [
+      "recAJTPKQTjvOpsr8"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m s-1 CMIP7:null,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:time: mean CMIP7:area: time: mean where air,\n",
+    "Provenance": "DynVarMIP [DYVR_daily_d]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DynVarMIP",
+      "HighResMIP"
+    ],
+    "Rank by File Count": "264",
+    "Rank by Volume": "54",
+    "Rank by Submissions": "248",
+    "UID": "8bae05ec-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recqHsPqRPCACDUNN"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 4743.54,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.va.tavg-p19-hxy-air.day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "19",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev19, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "va_tavg-p19-hxy-air",
+    "ESM-BCV 1.4": [
+      "recEp0cNI5e2FWt4K"
+    ],
+    "variableRootDD (from Physical Parameter)": "va"
+  },
+  "resolved_data": {
+    "cf_standard_name": "northward_wind",
+    "variable_root_name": "va",
+    "units": "",
+    "realm": ""
+  }
+}

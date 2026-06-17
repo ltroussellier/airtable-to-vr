@@ -1,0 +1,140 @@
+{
+  "record_id": "reckn8J9YyBWNS1yA",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: [Errno 32] Broken pipe"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.vegHeightTree",
+    "Link to Ranking": [
+      "recFJKH9vEa5hDlTl"
+    ],
+    "Physical Parameter": [
+      "recbB8pkEfJDMBQan"
+    ],
+    "Title": "Height of Trees",
+    "Description": "Vegetation height averaged over the tree fraction of a grid cell.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recwlLyYxrvL2PPM4"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "6f6ab46e-9acb-11e6-b7ee-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean where trees (comment: mask=treeFrac) CMIP7:area: time: mean where trees (mask=treeFrac),\n",
+    "Provenance": "PMIP [PMIP-Lmon-02]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recM6mUpUBnJPqDAs"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recojiPuAdpx3WiK7",
+      "recgwWVRgNy9UxUQP"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1233
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recUjwbvpv89yai3S"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recYaNAHiulrErmds",
+      "reczkFqTAoJK9EfwB"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec5rAW3WG7TiUlRi",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "recyhfY0ZGSQAyn31",
+      "recjrzMehzdymLm48",
+      "rec1fDORUcK28AlND",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "List of Experiments": [
+      "recixNj3P46BURPuZ",
+      "recneeglnOfEBbcEx",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recm5z2AQBFUz3KGb",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "rechPHt28EovWSZ1A",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "recX1h4cJFpESOUYk",
+      "rec5t5Ltu53ikzSK5",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recbdb8eObdaUhd7i",
+      "rec52AA5TGjkONwsH"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "land.mon.vegHeight_tavg-u-hxy-tree",
+    "Branded Variable Name": "vegHeight_tavg-u-hxy-tree",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {}
+}

@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "frozen_water_content_of_soil_layer": {
+      "units": "kg m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "mrsfl": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-sl-hxy-lnd": {
+              "brand_description": "in each soil layer, the mass of water in ice phase.  Reported as \"missing\" for grid cells occupied entirely by \"sea\"\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "sdepth",
+                "time"
+              ],
+              "cell_methods": "area: mean where land time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "sl",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "land"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "record_id": "rec6OssvBXLCBGydw",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.tauupbl",
+    "Min Rank": "509",
+    "Physical Parameter": [
+      "rec6RK1V2zjHykiKr"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_downward_eastward_stress_due_to_boundary_layer_mixing",
+    "Title": "Eastward Surface Stress from Planetary Boundary Layer Scheme",
+    "Description": "surface\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "DynVarMIP [DYVR_daily_c]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DynVarMIP"
+    ],
+    "CMIP7 Variable Groups": "dynvar_advanced",
+    "Rank by File Count": "918",
+    "Rank by Volume": "509",
+    "Rank by Submissions": "1230",
+    "UID": "8b98040e-4a5b-11e6-9cd2-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "reciccwcR8w6KkQp8"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "atmos.tauupbl.tavg-u-hxy-u.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Atmospheric dynamics and variability ",
+    "Experiment Groups (from Opportunity)": "dynvar",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, scen7-hc, historical, scen7-mc, g7-1p5K-sai, piControl, esm-hist, esm-piControl, esm-scen7-hc, esm-scen7-mc, scen7-lc, scen7-mlc, esm-scen7-lc, esm-scen7-mlc, scen7-hc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "tauupbl_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tauupbl"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_downward_eastward_stress_due_to_boundary_layer_mixing",
+    "variable_root_name": "tauupbl",
+    "units": "",
+    "realm": ""
+  }
+}

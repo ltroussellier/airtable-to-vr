@@ -1,0 +1,70 @@
+{
+  "record_id": "recDLC7JOVPIYRymT",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "EmonZ.oxloss",
+    "Min Rank": "1488",
+    "Physical Parameter": [
+      "recANCvnJiklqzbjj"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_mole_concentration_of_ox_in_air_due_to_chemical_destruction",
+    "Title": "Total Odd Oxygen (Ox) Loss Rate",
+    "Description": "zonal mean; hence YZT\n",
+    "Spatial Shape": [
+      "rec3ANEmWx0SvZauH"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recHwMqwlLHC0aSSU"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recWFuDgNrl93qktQ"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: mean time: mean CMIP7:longitude: time: mean where air,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-3 s-1 CMIP7:null,\n",
+    "Provenance": "DAMIP [DAMIP_Amon_new]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec0LZ3kztZluVFST"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DAMIP"
+    ],
+    "Rank by File Count": "1488",
+    "Rank by Volume": "1644",
+    "Rank by Submissions": "1599",
+    "UID": "8b8f08d6-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recdLZ8t1XE0YOM7i"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.8423999999999999,
+    "Units (from Physical Parameter)": [
+      "mol m-3 s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmosChem...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "180",
+    "Vertical Dimension": "39",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "latitude, plev39, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_mole_concentration_of_ox_in_air_due_to_chemical_destruction",
+    "variable_root_name": "oxloss",
+    "units": "",
+    "realm": ""
+  }
+}

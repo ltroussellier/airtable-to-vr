@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "ocean_vertical_heat_diffusivity": {
+      "units": "m2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "difvho": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "Vertical/dianeutral diffusivity applied to prognostic temperature field.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

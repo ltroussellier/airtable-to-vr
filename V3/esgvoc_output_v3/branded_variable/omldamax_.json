@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "omldamax_",
+  "type": "branded_variable",
+  "drs_name": "omldamax_",
+  "cf_standard_name": "ocean_mixed_layer_thickness_defined_by_mixing_scheme",
+  "cf_units": "m",
+  "cf_sn_status": "approved",
+  "variable_root_name": "omldamax",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "The ocean mixed layer is the upper part of the ocean, regarded as being well-mixed. The base of the mixed layer defined by the mixing scheme is a diagnostic of ocean models. \"Thickness\" means the vertical extent of a layer.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "rechhy6KHmOcnIBFU",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Oday.omldamax",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

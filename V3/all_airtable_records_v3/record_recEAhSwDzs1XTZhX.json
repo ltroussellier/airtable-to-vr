@@ -1,0 +1,156 @@
+{
+  "record_id": "recEAhSwDzs1XTZhX",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Lmon.fFire",
+    "Link to Ranking": [
+      "recyz7Wy5w6c3o6Qa"
+    ],
+    "Physical Parameter": [
+      "recMzslV58jrTf4mu"
+    ],
+    "Title": "Carbon Mass Flux into Atmosphere Due to CO2 Emission from Fire Excluding Land-Use Change [kgC m-2 s-1]",
+    "Description": "CO2 emissions (expressed as a carbon mass flux) from natural fires + human ignition fires as calculated by the fire module of the DGVM, but excluding any CO2 flux from fire included in fLuc, defined below (CO2 Flux to Atmosphere from Land Use Change).\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recbD9JuMmTzGlxFu"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "baad7f22-e5dd-11e5-8482-ac72891c3257",
+    "Positive Direction": "up",
+    "Provenance": "Lmon ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec4nLyaEUpcNukJq"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recQS90yGIyokMjXm",
+      "recojiPuAdpx3WiK7",
+      "recDupp9Ly5F9uHp8"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      151
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recvZbk4GBUerLGui"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recfnBdnHCtjUDqSg",
+      "recYaNAHiulrErmds",
+      "reczkFqTAoJK9EfwB",
+      "recuFQYsjQ8pL2BXn"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recoO9MyZyOPk3vT8",
+      "rec2bttx8QyJR1bOC",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "recyhfY0ZGSQAyn31",
+      "recjrzMehzdymLm48",
+      "rec1fDORUcK28AlND",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "List of Experiments": [
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rechPHt28EovWSZ1A",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recixNj3P46BURPuZ",
+      "recneeglnOfEBbcEx",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recm5z2AQBFUz3KGb",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "recX1h4cJFpESOUYk",
+      "rec5t5Ltu53ikzSK5",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recbdb8eObdaUhd7i",
+      "rec52AA5TGjkONwsH"
+    ],
+    "CMIP7 Compound Name": "land.mon.fFire_tavg-u-hxy-lnd",
+    "Branded Variable Name": "fFire_tavg-u-hxy-lnd",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recvZbk4GBUerLGui",
+    "variable_root_name": "fFire",
+    "units": "",
+    "realm": "recoltosnidfww9js"
+  }
+}

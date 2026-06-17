@@ -1,0 +1,79 @@
+{
+  "record_id": "recjW7pISZOUaBFRr",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlev.ua100m",
+    "Min Rank": "1765",
+    "Physical Parameter": [
+      "rec82WrrW9SGG1yWi"
+    ],
+    "CF Standard Name (from MIP Variables)": "eastward_wind",
+    "Title": "Eastward Wind at 100m",
+    "Description": "Zonal wind at 100m\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recLYxngBJaMnImws"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recpsnDjJLTeInpni"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectxxiQQwBXUszgx"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time height100m CMIP7:longitude latitude time  height100m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "VIACSAB [viacsabExtra]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1843",
+    "Rank by Volume": "1776",
+    "Rank by Submissions": "1765",
+    "UID": "917b79b6-267c-11e7-8933-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Link to Ranking": [
+      "recn5VK3E0Vrumiat"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 998.64,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.ua..6hr.",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, height100m",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "ua"
+  },
+  "resolved_data": {
+    "cf_standard_name": "eastward_wind",
+    "variable_root_name": "ua100m",
+    "units": "",
+    "realm": ""
+  }
+}

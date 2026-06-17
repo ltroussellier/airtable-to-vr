@@ -1,0 +1,98 @@
+{
+  "record_id": "recW3M2hgxASvwabZ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.rsds",
+    "Link to Ranking": [
+      "recMvy6TycsLI52hD"
+    ],
+    "Physical Parameter": [
+      "recnBvCekhhlvywF9"
+    ],
+    "Title": "Surface Downwelling Shortwave Radiation",
+    "Description": "Surface solar irradiance for UV calculations.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "reczRg0GIJ2zY0Aqr"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "reckgSJhfHIu1cI92"
+    ],
+    "UID": "e0ab60be-4b7f-11e7-903f-5404a60d96b5",
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Positive Direction": "down",
+    "Provenance": "CFMIP (CMIP5)",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "rece7qIER1NrJWyUp"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recCxLt3uhPVptTfA"
+    ],
+    "Temporal Sampling Rate": 29200,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 1997.28,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1295
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "rec5LECccflMek7QB"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec6Yl6lvYzv7Nf25"
+    ],
+    "CMIP7 Frequency": [
+      "recnBLEvRzVlg0ZzR"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4"
+    ],
+    "CMIP7 Compound Name": "atmos.3hr.rsds_tpt-u-hxy-u",
+    "Branded Variable Name": "rsds_tpt-u-hxy-u",
+    "Dimensions": "longitude, latitude, time1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "rec5LECccflMek7QB",
+    "variable_root_name": "rsds",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

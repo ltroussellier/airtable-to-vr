@@ -1,0 +1,195 @@
+{
+  "record_id": "rec4p1rDlDJEWt5E4",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "day.rlus",
+    "Link to Ranking": [
+      "rec4P6WZf8WeE11J0"
+    ],
+    "Physical Parameter": [
+      "recG6fjWiNFB3l6tW"
+    ],
+    "Title": "Surface Upwelling Longwave Radiation",
+    "Description": "The surface called \"surface\" means the lower boundary of the atmosphere. \"longwave\" means longwave radiation. Upwelling radiation is radiation from below. It does not mean \"net upward\". When thought of as being incident on a surface, a radiative flux is sometimes called \"irradiance\". In addition, it is identical with the quantity measured by a cosine-collector light-meter and sometimes called \"vector irradiance\". In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recNrrHrihGS38Mrl"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "bab57f92-e5dd-11e5-8482-ac72891c3257",
+    "Table Section (CMIP6)": "day_ss",
+    "Positive Direction": "up",
+    "Provenance": "day ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recAltsQLorx0agWX",
+      "recwo1mdmzct9jj2c",
+      "recahBgc8VUp2qpAa",
+      "recVP6dGuro65KCCM",
+      "rec5wFZvpCZaaruYU",
+      "recv9bz514cP1pwH3"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 249.66,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      58
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recvkqnzBTyNCT0Yo"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recfnBdnHCtjUDqSg",
+      "recNRYtuJMXlIsT4U",
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW",
+      "recalM5bbhPtOTfFg",
+      "recLppIKWTBE2Ilc1",
+      "rec4fWIi2PNi7VK9k"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recoO9MyZyOPk3vT8",
+      "rec2bttx8QyJR1bOC",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec2bttx8QyJR1bOC",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "recNMLreoG32AhWBZ",
+      "recj442sQIQCHd7mn",
+      "recFvMwjcm9rDYMni",
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi",
+      "rec2bttx8QyJR1bOC",
+      "reckpVQitN1RJq1vO",
+      "recIo0rGo3G2sfJSM",
+      "recSbTrycfZ0QPWSk",
+      "reckpVQitN1RJq1vO",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recYIKwPXy28RI0Sm",
+      "recDcKFju6I6iEzcf",
+      "recA9dS373yxJMg73",
+      "recg41XRjGaoRQong",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rechPHt28EovWSZ1A",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recixNj3P46BURPuZ",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recOeF3Ac3jOkdt3S",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "rec5t5Ltu53ikzSK5",
+      "recrhHOBltvyaRftK",
+      "rec70e9wFSgpTjTNZ",
+      "recnidgSM1zZkjBEd",
+      "recs2ygXVeAyQV91r",
+      "recrHmwJ1SrFxtBbc",
+      "recOmLZL8jjjrRFHm",
+      "recoH7846lX43Fmac",
+      "recPHGA2AdpcR9hwk",
+      "recf0Y1yypl8cpDwp",
+      "recvmVtoQKim8YTIx",
+      "recv0EY1gJNfmtiVk",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.day.rlus_tavg-u-hxy-u",
+    "Branded Variable Name": "rlus_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recvkqnzBTyNCT0Yo",
+    "variable_root_name": "rlus",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: time: mean",
+    "cell_measures": "area: areacella"
+  }
+}

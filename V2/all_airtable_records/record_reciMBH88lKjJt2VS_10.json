@@ -1,0 +1,106 @@
+{
+  "record_id": "reciMBH88lKjJt2VS",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlevPt.ua200",
+    "Physical Parameter": [
+      "rect4ohk4cCTYBhwg"
+    ],
+    "Title": "ua200",
+    "Description": "Zonal wind (positive in a eastward direction) at 200 hPa, 6hourly instantaneous\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "rec0IiXUcGc6QshjS"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec8MioXmWsmAYlul"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recbl2FxCiHMFH8m2"
+    ],
+    "UID": "83bbfc4b-7f07-11ef-9308-b1dd71e64bec",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "rece7qIER1NrJWyUp"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "reclmq28sZvFRnnFk"
+    ],
+    "Temporal Sampling Rate": 14600,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 998.64,
+    "CF Standard Name (from Coordinates)": [
+      "air_pressure"
+    ],
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recnMNiDS8wm5BIGg"
+    ],
+    "Physical Parameter Status": [
+      "New"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recMgWZYjXoY3dr6F"
+    ],
+    "CMIP7 Frequency": [
+      "recHDPtKNvCIl29Hn"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recdGuJyUVlieIT3U",
+      "reckpVQitN1RJq1vO"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recYIKwPXy28RI0Sm",
+      "recA9dS373yxJMg73",
+      "recg41XRjGaoRQong",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4"
+    ],
+    "CMIP7 Compound Name": "atmos.6hr.ua_tpt-u-hxy-u",
+    "Branded Variable Name": "ua_tpt-u-hxy-u",
+    "Dimensions": "longitude, latitude, time1, p200"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recnMNiDS8wm5BIGg",
+    "variable_root_name": "ua200",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: mean time: point",
+    "cell_measures": "area: areacella"
+  }
+}

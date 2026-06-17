@@ -1,0 +1,129 @@
+{
+  "record_id": "rec14A8l61kNYwDed",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.chlos",
+    "Link to Ranking": [
+      "recoo4abzX8mPqnln"
+    ],
+    "Physical Parameter": [
+      "recht1q7jQrt9oaeb"
+    ],
+    "Title": "Surface Mass Concentration of Total Phytoplankton Expressed as Chlorophyll in Sea Water",
+    "Description": "sum of chlorophyll from all phytoplankton group concentrations at the sea surface.  In most models this is equal to chldiat+chlmisc, that is the sum of \"Diatom Chlorophyll Mass Concentration\" plus \"Other Phytoplankton Chlorophyll Mass Concentration\"\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "rec87OtHyAH4PerIw"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "reclFLYv4wiKL6b4l"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "baa161ba-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time CMIP7:longitude latitude time depth0m,\n",
+    "Provenance": "Oday ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recMww97ieDt3ijoy"
+    ],
+    "Cell Measures": [
+      "recVD8eaJk1NMmiLg"
+    ],
+    "CMIP7 Variable Groups": [
+      "recTuc573ZYqqtMWH",
+      "recFcTGKr8HoWULCb"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 249.66,
+    "CF Standard Name (from Coordinates)": [
+      "depth"
+    ],
+    "Modelling Realm - Primary": [
+      "recAS8GRkDrJGfHGs"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      257
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "rec8q9NsXpumG2cgx"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recE0UFFXbQEY9qII",
+      "recVmxECIzI6ndWrN",
+      "recn1rC6sW5Csbs2I"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi",
+      "recdtiHPIhxaj2vNi",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi",
+      "recNMLreoG32AhWBZ",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWuMKsEfq0KB5LR",
+      "recfeVhcZ8FlYopdO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-3"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recEMuumSu3TA2hCo",
+      "recDcKFju6I6iEzcf",
+      "recIrv9AWfTc8FAfy",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recP7YWtQUBr4KNze",
+      "recNpgT1Xs4RKNRhp",
+      "recqMfKUXIzEFqEkn"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocnBgchem.day.chl_tavg-u-hxy-sea",
+    "Branded Variable Name": "chl_tavg-u-hxy-sea",
+    "Dimensions": "longitude, latitude, time, depth0m"
+  },
+  "resolved_data": {}
+}

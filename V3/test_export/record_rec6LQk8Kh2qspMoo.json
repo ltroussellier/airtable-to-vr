@@ -1,0 +1,131 @@
+{
+  "record_id": "rec6LQk8Kh2qspMoo",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "day.wbgt2mmax",
+    "Physical Parameter": [
+      "recUX0E9YWXTOG2zK"
+    ],
+    "Title": "maximum 2m daily wet bulb globe temperature",
+    "Description": "max 2m daily wet bulb globe temperature (WGBT): \nWet Bulb Globe Temperature (WBGT) is a particularly effective indicator of heat stress for active populations such as outdoor workers and athletes.\nThe calculation should be done with: \nWBGT = 0.567 \\* T\\_C + 0.393 \\* e/100 + 3.94, where T\\_C is temperature in degrees C, and e = huss \\* p \\* M\\_air / M\\_H2O, where \"huss=specific humidity in kg/kg\", M\\_H2O = 18.01528/1000\u00a0# kg/mol, M\\_air = 28.964/1000\u00a0# kg/mol for dry air and \"P = surface pressure in Pa\"\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recwJwhBKjeVkP3cz"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recNrrHrihGS38Mrl"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "83bbfbcc-7f07-11ef-9308-b1dd71e64bec",
+    "Processing Note": "The calculation should be done with: \nWBGT = 0.567 \\* T\\_C + 0.393 \\* e/100 + 3.94, \nwhere T\\_C is temperature in degrees C, \nand e = huss \\* p \\* M\\_air / M\\_H2O, \nwhere \"huss=specific humidity in kg/kg\", \nM\\_H2O = 18.01528/1000\u00a0# kg/mol, \nM\\_air = 28.964/1000\u00a0# kg/mol for dry air,\nand \"P = surface pressure in Pa\"\n",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recknVAGvzbuFBt0i"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 249.66,
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recDvQ5k7aAQWib7u"
+    ],
+    "Physical Parameter Status": [
+      "New"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rechmU1dLlfZSXfQ3"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rechgwj3pEAEYk2d1",
+      "recNMLreoG32AhWBZ",
+      "recoO9MyZyOPk3vT8",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "degC"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rechPHt28EovWSZ1A",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O"
+    ],
+    "CMIP7 Compound Name": "atmos.day.tawbmax_tstat-h2m-hxy-u",
+    "Branded Variable Name": "tawbmax_tstat-h2m-hxy-u",
+    "Dimensions": "longitude, latitude, time, height2m"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recDvQ5k7aAQWib7u",
+    "variable_root_name": "wbgt2mmax",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

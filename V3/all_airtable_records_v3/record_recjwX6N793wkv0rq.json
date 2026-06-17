@@ -1,0 +1,79 @@
+{
+  "record_id": "recjwX6N793wkv0rq",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlev.wsgmax10m",
+    "Min Rank": "493",
+    "Physical Parameter": [
+      "recEVc5FWqGVcMPSd"
+    ],
+    "CF Standard Name (from MIP Variables)": "wind_speed_of_gust",
+    "Title": "Maximum Wind Speed of Gust at 10m",
+    "Description": "Wind speed gust maximum at 10m above surface\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recefo0wPwPsMZbLN"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recpsnDjJLTeInpni"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectxxiQQwBXUszgx"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time height10m CMIP7:longitude latitude time  height10m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "VIACSAB [viacsabExtra]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rechhy6KHmOcnIBFU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "Rank by File Count": "857",
+    "Rank by Volume": "493",
+    "Rank by Submissions": "1765",
+    "UID": "ef05c7e6-34cb-11e7-8257-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Link to Ranking": [
+      "recEmEczoY8sXphTo"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 998.64,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.wsgmax..6hr.",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, height10m",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "wsgmax"
+  },
+  "resolved_data": {
+    "cf_standard_name": "wind_speed_of_gust",
+    "variable_root_name": "wsgmax10m",
+    "units": "",
+    "realm": ""
+  }
+}

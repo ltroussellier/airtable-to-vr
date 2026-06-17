@@ -1,0 +1,79 @@
+{
+  "record_id": "recYbIO5OcW8VrxQ8",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.zo2min",
+    "Min Rank": "507",
+    "Physical Parameter": [
+      "recZ7UC8nRwIk1i4z"
+    ],
+    "CF Standard Name (from MIP Variables)": "depth_at_shallowest_local_minimum_in_vertical_profile_of_mole_concentration_of_dissolved_molecular_oxygen_in_sea_water",
+    "Title": "Depth of Oxygen Minimum Concentration",
+    "Description": "Depth of vertical minimum concentration of dissolved oxygen gas (if two, then the shallower)\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CMIP5"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "Rank by File Count": "507",
+    "Rank by Volume": "809",
+    "Rank by Submissions": "653",
+    "UID": "baa11764-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recmEW2Y2Zgx1dehr"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem...mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "depth_at_shallowest_local_minimum_in_vertical_profile_of_mole_concentration_of_dissolved_molecular_oxygen_in_sea_water",
+    "variable_root_name": "zo2min",
+    "units": "",
+    "realm": ""
+  }
+}

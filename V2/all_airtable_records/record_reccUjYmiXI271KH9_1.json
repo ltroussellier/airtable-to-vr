@@ -1,0 +1,144 @@
+{
+  "record_id": "reccUjYmiXI271KH9",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recj2OQv1HhL0mYdz'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "AERmonZ.meanage",
+    "Link to Ranking": [
+      "reciUlYpPAvhw3TdM"
+    ],
+    "Physical Parameter": [
+      "recvnbtuFcgPf0yna"
+    ],
+    "Title": "Mean Age of Stratospheric Air",
+    "Description": "The mean age of air is defined as the mean time that a stratospheric air mass has been out of contact with the well-mixed troposphere.\n",
+    "Spatial Shape": [
+      "recfH2nZZ0YU1uYGV"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recoZsVSYMBjtXJwL"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "3a049b80-9c3a-11e6-8d5d-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: mean time: mean CMIP7:longitude: time: mean where air,\n",
+    "Table Section (CMIP6)": "aerzonal-vert",
+    "Provenance": "AERmonZ ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recNbFBsQpWnoQus8"
+    ],
+    "CMIP7 Variable Groups": [
+      "recmKrkY9VLnej3A7",
+      "rec1DPmxjBGEN2YJS"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 180,
+    "Vertical Dimension": 39,
+    "Size": 0.8423999999999999,
+    "Modelling Realm - Primary": [
+      "recGgxfgkwvaQoyro"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1230
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recj2OQv1HhL0mYdz"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recfnBdnHCtjUDqSg",
+      "reck8ztzUawHQbDYk"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recoO9MyZyOPk3vT8",
+      "rec2bttx8QyJR1bOC",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "recFK0Tvw8OHhMJxi"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "yr"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recm5z2AQBFUz3KGb",
+      "recYIKwPXy28RI0Sm",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "recg41XRjGaoRQong",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recX1h4cJFpESOUYk",
+      "recBl38sIXE3wAI3M",
+      "recAWXufdKC343bDO",
+      "recKla8fYlWsDnBJP",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rechPHt28EovWSZ1A",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recixNj3P46BURPuZ",
+      "recneeglnOfEBbcEx",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recYdW8WxvA4tuWLQ",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "rec5t5Ltu53ikzSK5",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "aerosol.mon.meanage_tavg-p39-hy-air",
+    "Branded Variable Name": "meanage_tavg-p39-hy-air",
+    "Dimensions": "latitude, plev39, time"
+  },
+  "resolved_data": {}
+}

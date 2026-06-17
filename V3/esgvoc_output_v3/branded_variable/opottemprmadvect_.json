@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "opottemprmadvect_",
+  "type": "branded_variable",
+  "drs_name": "opottemprmadvect_",
+  "cf_standard_name": "tendency_of_sea_water_potential_temperature_expressed_as_heat_content_due_to_residual_mean_advection",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "opottemprmadvect",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "The phrase \"residual mean advection\" refers to the sum of the model's resolved advective transport plus any parameterized advective transport. Parameterized advective transport includes processes such as parameterized mesoscale and submesoscale transport, as well as any other advectively parameterized transport. When the parameterized advective transport is represented in the model as a skew-diffusion rather than an advection, then the parameterized skew diffusion should be included in this diagnostic, since the convergence of skew-fluxes are identical (in the continuous formulation) to the convergence of advective fluxes.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevel",
+    "time"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "recxdGFHrfcEVyUXq",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.opottemprmadvect",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

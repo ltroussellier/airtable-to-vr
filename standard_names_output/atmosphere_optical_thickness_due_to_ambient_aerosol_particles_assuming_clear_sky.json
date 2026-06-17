@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "atmosphere_optical_thickness_due_to_ambient_aerosol_particles_assuming_clear_sky": {
+      "units": "1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "od550csaer": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-u": {
+              "brand_description": "AOD from the ambient aerosols in clear skies if od550aer is for all-sky (i.e., includes aerosol water).  Does not include AOD from stratospheric aerosols if these are prescribed but includes other possible background aerosol types. Needs a comment attribute \"wavelength: 550 nm\"\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "lambda550nm"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

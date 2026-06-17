@@ -1,0 +1,74 @@
+{
+  "record_id": "rec88FK9qpx8dvxMI",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.dpco2nat",
+    "Min Rank": "986",
+    "Physical Parameter": [
+      "recR9pNMJBSAuoudv"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_carbon_dioxide_natural_analogue_partial_pressure_difference_between_sea_water_and_air",
+    "Title": "Natural Delta CO2 Partial Pressure ",
+    "Description": "Difference in partial pressure of natural-analogue carbon dioxide between sea water and air.  The partial pressure of a dissolved gas in sea water is the partial pressure in air with which it would be in equilibrium.  A natural analogue is used to simulate the effect on a modelled variable of imposing preindustrial atmospheric carbon dioxide concentrations, even when the model as a whole may be subjected to varying forcings. \n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Difference between atmospheric and oceanic partial pressure of CO2 (positive meaning ocean > atmosphere) - natural component\nCHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time depth0m CMIP7:longitude latitude time  depth0m,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CMIP5"
+    ],
+    "Rank by File Count": "1214",
+    "Rank by Volume": "986",
+    "Rank by Submissions": "1295",
+    "UID": "c91e9f50-c5e8-11e6-84e6-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recFaBkJmYCaXM28m"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocnBgchem...mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_carbon_dioxide_natural_analogue_partial_pressure_difference_between_sea_water_and_air",
+    "variable_root_name": "dpco2nat",
+    "units": "",
+    "realm": ""
+  }
+}

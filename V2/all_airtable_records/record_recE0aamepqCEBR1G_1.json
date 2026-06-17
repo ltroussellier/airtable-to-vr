@@ -1,0 +1,143 @@
+{
+  "record_id": "recE0aamepqCEBR1G",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recHDIY6vtdALLrR8'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlevPt.hus7h",
+    "Link to Ranking": [
+      "recXKH48V7jZs6veM"
+    ],
+    "Physical Parameter": [
+      "rec8czxWzUO5iA5DK"
+    ],
+    "Title": "Specific Humidity",
+    "Description": "Extra levels - 925, 700, 600, 300, 50\n",
+    "Spatial Shape": [
+      "recSwzprEORQJzvpW"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec8MioXmWsmAYlul"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recbl2FxCiHMFH8m2"
+    ],
+    "UID": "71174f52-faa7-11e6-bfb7-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where air time: point,\n",
+    "Provenance": "HighResMIP [6hrPlev_extr]",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "rec2SYY09ilAxWssI"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recvRyxEXSWOYu30o",
+      "recS8xDbOo8QrNh9P",
+      "recoCPF96odSq2Zs8"
+    ],
+    "Disambiguation": "7h",
+    "Temporal Sampling Rate": 14600,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 7,
+    "Size": 6990.48,
+    "Priority 1 (CMIP6)": "CORDEX, HighResMIP",
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recHDIY6vtdALLrR8"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec5CN28MCrbLx9DO",
+      "recMgWZYjXoY3dr6F",
+      "rec5CN28MCrbLx9DO"
+    ],
+    "CMIP7 Frequency": [
+      "recHDPtKNvCIl29Hn"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec2ZdtcLrT5CqSeX",
+      "recNMLreoG32AhWBZ",
+      "recdGuJyUVlieIT3U",
+      "reckpVQitN1RJq1vO",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec2ZdtcLrT5CqSeX",
+      "recNMLreoG32AhWBZ"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recYIKwPXy28RI0Sm",
+      "recA9dS373yxJMg73",
+      "recg41XRjGaoRQong",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recixNj3P46BURPuZ",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "rechPHt28EovWSZ1A",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rec5t5Ltu53ikzSK5",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.6hr.hus_tpt-p7h-hxy-air",
+    "Branded Variable Name": "hus_tpt-p7h-hxy-air",
+    "Dimensions": "longitude, latitude, plev7h, time1"
+  },
+  "resolved_data": {}
+}

@@ -1,0 +1,69 @@
+{
+  "record_id": "rec8dpbi3z8gIsrqY",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.fshtrans",
+    "Physical Parameter": [
+      "rec9WZMbiENq6OAyH"
+    ],
+    "CF Standard Name (from MIP Variables)": "ocean_heat_transport_across_line",
+    "Title": "Florida Strait Heat Transport",
+    "Description": "The heat transport through the Florida Straits, from the coast of Florida to the Bahamas at 26.7N.\n",
+    "Spatial Shape": [
+      "recVqSrjNkJ9AnYd2"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recRcscycoMRHxCPV"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "ISSUE: missing CF name\nIntegrated depth and longitude section of temperature multiplied by velocity at 25.7N from the Florida coast (~80.5W) to the Bahamas (~77.4W), If the east coast isn't resolved go up to ~77.4W.\n",
+    "Temporal Shape": [
+      "recWkMQsqHF3CzF86"
+    ],
+    "Cell Methods": [
+      "recppqC575nzhrnXJ"
+    ],
+    "Cell Measures": [
+      "rec5XdFZJqmV9cmq8"
+    ],
+    "Comments": [
+      "recYKs6dsYu3PYrRv"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "In progress",
+    "UID": "83bbfb8c-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-05T11:24:15.000Z",
+    "Size": 0.0365,
+    "Units (from Physical Parameter)": [
+      "W"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "ocean...day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "10",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Dimensions": "oline",
+    "Status": "New"
+  },
+  "resolved_data": {
+    "cf_standard_name": "ocean_heat_transport_across_line",
+    "variable_root_name": "fshtrans",
+    "units": "",
+    "realm": ""
+  }
+}

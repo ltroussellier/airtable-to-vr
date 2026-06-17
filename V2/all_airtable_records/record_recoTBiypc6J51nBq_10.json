@@ -1,0 +1,168 @@
+{
+  "record_id": "recoTBiypc6J51nBq",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.si",
+    "Link to Ranking": [
+      "recqB4XLHDbINO3hm"
+    ],
+    "Physical Parameter": [
+      "recsBMdwPNWXRBXsk"
+    ],
+    "Title": "Total Dissolved Inorganic Silicon Concentration",
+    "Description": "Mole concentration means number of moles per unit volume, also called \"molarity\", and is used in the construction \"mole\\_concentration\\_of\\_X\\_in\\_Y\", where X is a material constituent of Y. A chemical or biological species denoted by X may be described by a single term such as \"nitrogen\" or a phrase such as \"nox\\_expressed\\_as\\_nitrogen\". \"Dissolved inorganic silicon\" means the sum of all inorganic silicon in solution (including silicic acid and its first dissociated anion SiO(OH)3-).\n",
+    "Spatial Shape": [
+      "recObJ1uoCQRkTzeP"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec5Eo8BRAXjC6iUG"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "ba9fb338-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "Concentrations of all 3D tracers in the uppermost ocean layer. See first table in Oyr for a complete list of these tracers.  \"Tracer\"  concentations should be reported even if they are diagnosed rather than prognostically calculated.\n",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recMww97ieDt3ijoy"
+    ],
+    "Cell Measures": [
+      "rect8r7Q7cnflaof7"
+    ],
+    "CMIP7 Variable Groups": [
+      "reclPk7TKCKkAKuWK",
+      "recTuc573ZYqqtMWH",
+      "recbC0sv4QAKQZbUk",
+      "recFcTGKr8HoWULCb"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 50,
+    "Size": 410.4,
+    "Modelling Realm - Primary": [
+      "recAS8GRkDrJGfHGs"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      71
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recJCpVTg3eVGqqDb"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recLU7XodWnZzGAAf",
+      "recE0UFFXbQEY9qII",
+      "recVmxECIzI6ndWrN",
+      "reczkFqTAoJK9EfwB",
+      "recuFQYsjQ8pL2BXn",
+      "recn1rC6sW5Csbs2I"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2ZdtcLrT5CqSeX",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi",
+      "recdtiHPIhxaj2vNi",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "recNMLreoG32AhWBZ",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWuMKsEfq0KB5LR",
+      "recfeVhcZ8FlYopdO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recEMuumSu3TA2hCo",
+      "recDcKFju6I6iEzcf",
+      "recIrv9AWfTc8FAfy",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recP7YWtQUBr4KNze",
+      "recNpgT1Xs4RKNRhp",
+      "recqMfKUXIzEFqEkn",
+      "recixNj3P46BURPuZ",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recOeF3Ac3jOkdt3S",
+      "recA9dS373yxJMg73",
+      "rechPHt28EovWSZ1A",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rec5t5Ltu53ikzSK5",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.mon.si_tavg-l-hxy-sea",
+    "Branded Variable Name": "si_tavg-l-hxy-sea",
+    "Dimensions": "longitude, latitude, olevel, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recJCpVTg3eVGqqDb",
+    "variable_root_name": "si",
+    "units": "",
+    "realm": "ocnbgchem",
+    "cell_methods": "area: mean where sea time: mean",
+    "cell_measures": "area: areacello volume: volcello"
+  }
+}

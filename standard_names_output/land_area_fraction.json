@@ -1,0 +1,31 @@
+{
+  "standard_name": {
+    "land_area_fraction": {
+      "units": "%",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "sftlf": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-u-hxy-u": {
+              "brand_description": "Percentage of horizontal area occupied by land.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude"
+              ],
+              "cell_methods": "area: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

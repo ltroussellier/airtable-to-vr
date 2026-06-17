@@ -1,0 +1,77 @@
+{
+  "record_id": "recW8UaQ0ciSXd8Bx",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.cfadDbze94",
+    "Min Rank": "1401",
+    "Physical Parameter": [
+      "recDD6F4Exf9A0udo"
+    ],
+    "CF Standard Name (from MIP Variables)": "histogram_of_equivalent_reflectivity_factor_over_height_above_reference_ellipsoid",
+    "Title": "CloudSat Radar Reflectivity CFAD",
+    "Description": "CloudSat Radar Reflectivity CFAD\n",
+    "Spatial Shape": [
+      "rec7IZ96iKsfUAoc6"
+    ],
+    "Extra Dimensions": [
+      "rec1g020RMCRJ3UFd"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where air time: point, \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n",
+    "Provenance": "CFMIP [CF3hr_sim_new]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recgyKgOmMbUgk4Ce"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "Rank by File Count": "1793",
+    "Rank by Volume": "1503",
+    "Rank by Submissions": "1401",
+    "UID": "8b8aaa70-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recEzUlU1ltjq20NV"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1198368,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.cfadDbze94..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "40",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alt40, dbze, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "cfadDbze94"
+  },
+  "resolved_data": {
+    "cf_standard_name": "histogram_of_equivalent_reflectivity_factor_over_height_above_reference_ellipsoid",
+    "variable_root_name": "cfadDbze94",
+    "units": "",
+    "realm": ""
+  }
+}

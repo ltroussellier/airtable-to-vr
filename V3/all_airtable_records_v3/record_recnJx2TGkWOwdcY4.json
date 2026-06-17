@@ -1,0 +1,167 @@
+{
+  "record_id": "recnJx2TGkWOwdcY4",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.ph200",
+    "Physical Parameter": [
+      "recHcul0Y68hYpwiY"
+    ],
+    "Title": "pH",
+    "Description": "negative log10 of hydrogen ion concentration with the concentration expressed as mol H kg-1.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recpM4M90b8H0Rsda"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "reclFLYv4wiKL6b4l"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "83bbfb7c-7f07-11ef-9308-b1dd71e64bec",
+    "Processing Note": "The variable at the depth of 200 meters is requested. \n",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recVD8eaJk1NMmiLg"
+    ],
+    "CMIP7 Variable Groups": [
+      "recBaiEYi5dpYVvjw",
+      "recFcTGKr8HoWULCb",
+      "reclAvW419BdJi0St"
+    ],
+    "Disambiguation": "200",
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 249.66,
+    "CF Standard Name (from Coordinates)": [
+      "sea_water_pressure_due_to_sea_water"
+    ],
+    "Modelling Realm - Primary": [
+      "recAS8GRkDrJGfHGs"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "reclVziuEKlc0oSIy"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recVmxECIzI6ndWrN",
+      "recn1rC6sW5Csbs2I",
+      "recuGqoC1B8Yb0Uip"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi",
+      "recNMLreoG32AhWBZ",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWuMKsEfq0KB5LR",
+      "recfeVhcZ8FlYopdO",
+      "rec2bttx8QyJR1bOC",
+      "rec35UPGFy5CEzsGK",
+      "recNMLreoG32AhWBZ",
+      "reckpVQitN1RJq1vO",
+      "rec2ZdtcLrT5CqSeX",
+      "recIo0rGo3G2sfJSM"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "List of Experiments": [
+      "recDcKFju6I6iEzcf",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recIrv9AWfTc8FAfy",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "reco8hRl7ZPMzUx14",
+      "rec9b2LirbXsE0FOT",
+      "recP7YWtQUBr4KNze",
+      "recNpgT1Xs4RKNRhp",
+      "recqMfKUXIzEFqEkn",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recixNj3P46BURPuZ",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recOeF3Ac3jOkdt3S",
+      "recA9dS373yxJMg73",
+      "rechPHt28EovWSZ1A",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rec5t5Ltu53ikzSK5",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "recrHmwJ1SrFxtBbc",
+      "recOmLZL8jjjrRFHm",
+      "recoH7846lX43Fmac",
+      "recPHGA2AdpcR9hwk",
+      "recf0Y1yypl8cpDwp",
+      "recvmVtoQKim8YTIx",
+      "recv0EY1gJNfmtiVk",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.day.ph_tavg-u-hxy-sea",
+    "Branded Variable Name": "ph_tavg-u-hxy-sea",
+    "Dimensions": "longitude, latitude, time, op20bar"
+  },
+  "resolved_data": {
+    "cf_standard_name": "reclVziuEKlc0oSIy",
+    "variable_root_name": "ph200",
+    "units": "",
+    "realm": "recas8grkdrjgfhgs"
+  }
+}

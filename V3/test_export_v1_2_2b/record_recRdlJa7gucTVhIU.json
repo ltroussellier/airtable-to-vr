@@ -1,0 +1,102 @@
+{
+  "record_id": "recRdlJa7gucTVhIU",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "day.hurs",
+    "Min Rank": "38",
+    "Physical Parameter": [
+      "rece8NCMHeYJ0Gf86"
+    ],
+    "CF Standard Name (from MIP Variables)": "relative_humidity",
+    "Title": "Near-Surface Relative Humidity",
+    "Description": "This is the relative humidity with respect to liquid water for T> 0 C, and with respect to ice for T<0 C.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rec7wqN9JO80dJLik"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reccQJrfggwyzyuuF"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "normally report this at 2 meters above the surface\nCHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time height2m CMIP7:longitude latitude time  height2m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "day ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "CMIP5",
+      "CORDEX",
+      "LS3MIP",
+      "PMIP",
+      "VIACSAB"
+    ],
+    "CMIP7 Variable Groups": "baseline_daily, temperature_variability_daily_lowpriority, synoptic_systems_high_priority, DAMIP_daily, aerchemmip_2d_daily, AgModelExpandedDaily, HeatHealthExpandedDaily, CHELSA_land_daily, biodiv_land_daily, ISIMIPMinimalAtmos, REJECTED-CFMIP_baseline, global_emulators, CFMIP-daily",
+    "Rank by File Count": "38",
+    "Rank by Volume": "39",
+    "Rank by Submissions": "102",
+    "Priority 2 (CMIP6)": "VIACSAB",
+    "Priority 1 (CMIP6)": "CFMIP, CMIP, CORDEX, DAMIP, GMMIP, HighResMIP, LS3MIP, PMIP, VIACSAB, VolMIP",
+    "UID": "5a070350-c77d-11e6-8a33-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "rec4qHErqxMJS5pFx"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "CMIP7 Compound Name": "atmos.hurs.tavg-h2m-hxy-u.day.GLB",
+    "Table Section (CMIP6)": "day_oth",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Baseline Climate Variables for Earth System Modelling, Effects and Feedbacks of Wind-Driven Ocean Surface Waves Coupled Within Earth System Models, Earth's Energy Budget, \"Advancing Wind Wave Climate Modelling for Coastal Zone Dynamics, Impacts, and Risk Assessment\", Causality of Polar Amplification , \"Glacier changes, drivers, and impacts\", \"Assessments for Hydrological Processes, Water Resources, and Freshwater Systems\", Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes, Diagnosing temperature variability and extremes, Synoptic systems, Detection and Attribution, Understanding the role of atmospheric composition for air quality and climate change, Agriculture and Food System Impacts, Health Impacts, Bias-adjustment for impacts modeling and analysis, Terrestrial Biodiversity, Bias-adjustment for impacts modeling and analysis, Empirical Statistical Downscaling and Emulators , \"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "deck, fast-track, scenarios, historical, all-non-fasttrack, deck, scenarios, historical, fast-track, scenarios_extensions, scenarios, historical, picontrol, deck_idealized_co2_experiments, historical, scenarios, deck, scenarios_extensions, deck, scenarios, scenarios_extensions, historical, scenarios, picontrol, scenarios, historical, dcpp, picontrol, lmip, highresmip2-ia, dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps, temperature_variability_opportunity, scenarios, highresmip2-ia, synoptic_systems_and_impacts, scenarios, damip_experiment_group, aerchemmip, deck, fast-track, historical, scenarios, deck, scenarios, historical, dcpp, irrmip-nonfasttrack, highresmip2-ia, deck, historical, scenarios, damip_experiment_group, dcpp, aerchemmip, highresmip2-ia, historical, damip_experiment_group, deck, scenarios, dcpp, scenarios, historical, picontrol, conc-driven-scenario-extensions, highresmip2-ia, historical, damip_experiment_group, deck, scenarios, dcpp, scenarios, historical, fast-track, dcpp, deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, dcppA-assim, dcppA-hindcast, dcppB-forecast, esm-s7h-noFireChange, hist-noFire, highres-future-xxx, highresSST-pxxkpat, hist-1950, amip-irr, amip-noirr, hist-irr, hist-noirr, esm-scen7-hc-ext, esm-scen7-hc-ext-os, esm-scen7-lc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-vlhoc-ext, esm-scen7-vlloc-ext, scen7-hc-ext, scen7-hc-ext-os, scen7-lc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-vlhoc-ext, scen7-vlloc-ext, esm-up2p0, esm-up2p0-gwl1p5, esm-up2p0-gwl2p0, esm-up2p0-gwl2p0-50y-dn2p0, esm-up2p0-gwl3p0, esm-up2p0-gwl4p0, esm-up2p0-gwl4p0-50y-dn2p0, esm-up2p0-gwl4p0-50y-dn2p0-gwl2p0, esm-up2p0-gwl5p0, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, scen7-hc-ext, scen7-hc-ext-os, scen7-vlloc-ext, scen7-vlhoc-ext, esm-scen7-hc-ext-os, esm-scen7-vlloc-ext, esm-scen7-vlhoc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, esm-piControl, piControl, 1pctCO2, abrupt-4xCO2, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-hc-ext, scen7-hc-ext-os, scen7-vlloc-ext, scen7-vlhoc-ext, esm-scen7-hc-ext-os, esm-scen7-vlloc-ext, esm-scen7-vlhoc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, scen7-hc-ext, scen7-hc-ext-os, scen7-vlloc-ext, scen7-vlhoc-ext, esm-scen7-hc-ext-os, esm-scen7-vlloc-ext, esm-scen7-vlhoc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, esm-piControl, piControl, land-hist, hist-1950, highresSST-pxxkpat, highres-future-xxx, dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim, 1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, historical, dcppB-forecast-cmip6, g7-1p5K-sai, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, hist-1950, highresSST-pxxkpat, highres-future-xxx, 1pctCO2, abrupt-4xCO2, amip, amip-p4k, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, historical, g7-1p5K-sai, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, 1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, amip-piForcing, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, historical, dcppB-forecast-cmip6, piClim-anthro, piControl, hist-piAer, hist-piAQ, piClim-CH4, esm-scen7-vlho-AQ, piClim-aer, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, hist-noirr, hist-irr, amip-irr, amip-noirr, hist-1950, highresSST-pxxkpat, highres-future-xxx, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, 1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, amip-piForcing, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, historical, dcppB-forecast-cmip6, piClim-anthro, piControl, dcppB-forecast-cmip6, hist-piAer, hist-piAQ, piClim-CH4, esm-scen7-vlho-AQ, piClim-aer, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, hist-1950, highresSST-pxxkpat, highres-future-xxx, esm-hist, historical, 1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, amip-piForcing, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, historical, dcppB-forecast-cmip6, piClim-anthro, piControl, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, dcppB-forecast-cmip6, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, scen7-hc-ext-os, scen7-lc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-vlhoc-ext, scen7-vlloc-ext, hist-1950, highresSST-pxxkpat, highres-future-xxx, esm-hist, historical, 1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, amip-piForcing, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, historical, dcppB-forecast-cmip6, piClim-anthro, piControl, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, dcppB-forecast-cmip6, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, dcppB-forecast-cmip6, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, time, height2m",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "hurs_tavg-h2m-hxy-u",
+    "ESM-BCV 1.4": [
+      "recweyAMGV2MTFJnc"
+    ],
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "hurs"
+  },
+  "resolved_data": {
+    "cf_standard_name": "relative_humidity",
+    "variable_root_name": "hurs",
+    "units": "",
+    "realm": ""
+  }
+}

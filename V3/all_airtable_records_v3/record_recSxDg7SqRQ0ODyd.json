@@ -1,0 +1,73 @@
+{
+  "record_id": "recSxDg7SqRQ0ODyd",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eyr.cVeg",
+    "Min Rank": "580",
+    "Physical Parameter": [
+      "recveltqGec1qChvh"
+    ],
+    "CF Standard Name (from MIP Variables)": "vegetation_carbon_content",
+    "Title": "Carbon Mass in Vegetation",
+    "Description": "Carbon mass per unit area in vegetation.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recwNELZxd5JxjLty"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recctMYFPKJT1cwmA"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:yrPt CMIP7:yr,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean where land time: point CMIP7:area: mean where land time: point, area: mean where land time: point copy,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LUMIP [Lyr_Lut]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLrv8P2VHAbQkiO"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LUMIP"
+    ],
+    "Rank by File Count": "580",
+    "Rank by Volume": "1622",
+    "Rank by Submissions": "839",
+    "UID": "d22e3598-4a9f-11e6-b84e-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "rec1ICBh9jRf3hjDU"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.6839999999999999,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "CMIP7 Compound Name": "land.cVeg..yr.",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "cVeg"
+  },
+  "resolved_data": {
+    "cf_standard_name": "vegetation_carbon_content",
+    "variable_root_name": "cVeg",
+    "units": "",
+    "realm": ""
+  }
+}

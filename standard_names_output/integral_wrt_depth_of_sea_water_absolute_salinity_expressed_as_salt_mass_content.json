@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "integral_wrt_depth_of_sea_water_absolute_salinity_expressed_as_salt_mass_content": {
+      "units": "kg m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "absscint": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-op4-hxy-sea": {
+              "brand_description": "This is a fundamental aspect of the changes in the hydrological cycle and their impact on the oceans, and due to new numerical schemes and vertical discretizations, it is important to calculate it consistently with the model formulation.\u00a0\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "oplayer4",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sea",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "op4",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

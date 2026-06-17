@@ -1,0 +1,123 @@
+{
+  "record_id": "recvG0AOVN1lBmGas",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Lmon.c4PftFrac",
+    "Link to Ranking": [
+      "recLXozOpDerXB8oB"
+    ],
+    "Physical Parameter": [
+      "recgekLQLoEVXriCF"
+    ],
+    "Title": "Percentage Cover by C4 Plant Functional Type",
+    "Description": "Percentage of entire grid cell  that is covered by C4 PFTs (including grass and crops).\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "rec2u9Eff7sL1fTFJ"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recbD9JuMmTzGlxFu"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "baa89f8e-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "Note that if this variable is independent of time, it should be stored only for a single time (user choice).\nCHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time typec4pft CMIP7:longitude latitude time  typec4pft,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean where land over all_area_types time: mean CMIP7:area: time: mean,\n",
+    "Provenance": "Lmon ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "reccHSqDKk1oYpsaj"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "CF Standard Name (from Coordinates)": [
+      "area_type"
+    ],
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      290
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "reci5kbc2narxBUWR"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recNRYtuJMXlIsT4U"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "recNMLreoG32AhWBZ",
+      "recj442sQIQCHd7mn",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recDcKFju6I6iEzcf",
+      "recrhHOBltvyaRftK",
+      "rec70e9wFSgpTjTNZ",
+      "recnidgSM1zZkjBEd",
+      "recs2ygXVeAyQV91r",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "land.mon.c4PftFrac_tavg-u-hxy-u",
+    "Branded Variable Name": "c4PftFrac_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, time, typec4pft"
+  },
+  "resolved_data": {
+    "cf_standard_name": "reci5kbc2narxBUWR",
+    "variable_root_name": "c4PftFrac",
+    "units": "",
+    "realm": "recoltosnidfww9js"
+  }
+}

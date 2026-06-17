@@ -1,0 +1,74 @@
+{
+  "record_id": "recMzQ2T79uM8kXeJ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hr.ra",
+    "Min Rank": "623",
+    "Physical Parameter": [
+      "recCEs26IiH7ci2hx"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration",
+    "Title": "Carbon Mass Flux into Atmosphere Due to Autotrophic (Plant) Respiration on Land [kgC m-2 s-1]",
+    "Description": "only requested for DECK HIST, 1980-present\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reca1YbPpvBN2NPqr"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNkVbuX1rp308tb"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "up",
+    "Provenance": "C4MIP [L_3hr]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "C4MIP"
+    ],
+    "Rank by File Count": "1444",
+    "Rank by Volume": "623",
+    "Rank by Submissions": "1159",
+    "UID": "8b7fe482-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recMOw4CgvWO2xeVn"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "land.ra..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "ra"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration",
+    "variable_root_name": "ra",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "record_id": "recrdT2SHiMNj97IF",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hr.utendnogw",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "rec3wBC6cqllmYEnm"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_eastward_wind_due_to_nonorographic_gravity_wave_drag",
+    "Title": "Eastward Acceleration Due to Non-Orographic Gravity Wave Drag",
+    "Description": "lower priority\n",
+    "Spatial Shape": [
+      "recEA2Ck7lYZ9vsDg"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recgaMbMOhCao3mR3"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recubFAMTAWyFMsVB"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6: compound name,\n",
+    "Provenance": "HighResMIP [1hr_strat]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recgyKgOmMbUgk4Ce"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "HighResMIP"
+    ],
+    "UID": "8184b3c2-f906-11e6-a176-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "reciPhcxeakNVntJ9"
+    ],
+    "Link to Ranking": [
+      "recuH6hEeAvDrDjmq"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 161779.68,
+    "Units (from Physical Parameter)": [
+      "m s-2"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.utendnogw..1hr.",
+    "Temporal Sampling Rate": "87600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "27",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev27, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "utendnogw"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_eastward_wind_due_to_nonorographic_gravity_wave_drag",
+    "variable_root_name": "utendnogw",
+    "units": "",
+    "realm": ""
+  }
+}

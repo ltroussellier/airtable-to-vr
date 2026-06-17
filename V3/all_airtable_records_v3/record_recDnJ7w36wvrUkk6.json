@@ -1,0 +1,84 @@
+{
+  "record_id": "recDnJ7w36wvrUkk6",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.reffclws",
+    "Min Rank": "1463",
+    "Physical Parameter": [
+      "rec6QebeNbJXSc7wW"
+    ],
+    "CF Standard Name (from MIP Variables)": "effective_radius_of_stratiform_cloud_liquid_water_particles",
+    "Title": "Stratiform Cloud Liquid Droplet Effective Radius",
+    "Description": "This is defined as the in-cloud ratio of the third moment over the second moment of the particle size distribution (obtained by considering only the cloudy portion of the grid cell).\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckCAe99sVsEpuTK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where stratiform\\_cloud time: point,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where stratiform\\_cloud time: point,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m CMIP7:null, CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where stratiform\\_cloud time: point,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where stratiform\\_cloud time: point,\n",
+    "Provenance": "CF3hr ((isd.003))",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recNob9rGLAHO5v4N"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "cfmip_3hr, clouds_basic_instantaneous",
+    "Rank by File Count": "1834",
+    "Rank by Volume": "1627",
+    "Rank by Submissions": "1463",
+    "UID": "bab4dfc4-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recWCnhdlQl581XHS"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 119836.79999999999,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.reffclws.tpt-l-hxy-scl.3hr.GLB",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, radiation & precipitation\"",
+    "Experiment Groups (from Opportunity)": "historical, scenarios",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, alevel, time1",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "reffclws_tpt-l-hxy-scl",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "reffclws"
+  },
+  "resolved_data": {
+    "cf_standard_name": "effective_radius_of_stratiform_cloud_liquid_water_particles",
+    "variable_root_name": "reffclws",
+    "units": "",
+    "realm": ""
+  }
+}

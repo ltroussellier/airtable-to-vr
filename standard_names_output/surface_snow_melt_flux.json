@@ -1,0 +1,76 @@
+{
+  "standard_name": {
+    "surface_snow_melt_flux": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "snm": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "surface\\_snow\\_and\\_ice\\_melt\\_flux\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where land time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "landice"
+            }
+          }
+        },
+        "snmIs": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-is": {
+              "brand_description": "Loss of snow mass resulting from surface melting. Computed as the surface melt water from snow on the ice sheet portion of the grid cell divided by the ice\\_sheet area in the grid cell; report as 0.0 for snow-free land\\_ice regions; report as missing where the land fraction is 0.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where ice_sheet",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "is",
+              "realm": "landice"
+            }
+          }
+        },
+        "sisndmassmelt": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-si": {
+              "brand_description": "Rate of change of snow mass through melt divided by grid-cell area. Always negative or zero.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sea_ice (mask=siconc)",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "si",
+              "realm": "seaice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

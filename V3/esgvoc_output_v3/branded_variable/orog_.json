@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "orog_",
+  "type": "branded_variable",
+  "drs_name": "orog_",
+  "cf_standard_name": "surface_altitude",
+  "cf_units": "m",
+  "cf_sn_status": "approved",
+  "variable_root_name": "orog",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Monthly mean orography (needed if land ice has time varying altitude)\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recikI5axFizPaxLg",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.orog",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

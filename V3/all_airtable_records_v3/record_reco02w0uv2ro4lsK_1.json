@@ -1,0 +1,74 @@
+{
+  "record_id": "reco02w0uv2ro4lsK",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.zmicro",
+    "Physical Parameter": [
+      "recoTC2szBN2NLWtZ"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_concentration_of_microzooplankton_expressed_as_carbon_in_sea_water",
+    "Title": "Mole Concentration of microzooplankton Expressed as Carbon in Sea Water ",
+    "Description": "carbon\u00a0concentration from the microzooplankton (<20 um) component alone\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recRcscycoMRHxCPV"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "In progress",
+    "CMIP7 Variable Groups": "biodiv_marine_daily",
+    "UID": "83bbfb6b-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-15T17:07:01.000Z",
+    "Size": 12483,
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.zmicro.tavg-l-hxy-sea.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Climate impacts on marine biodiversity and ecosystems",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, picontrol",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl",
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "New",
+    "Branded Variable Name": "zmicro_tavg-l-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "zmicro"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_concentration_of_microzooplankton_expressed_as_carbon_in_sea_water",
+    "variable_root_name": "zmicro",
+    "units": "",
+    "realm": ""
+  }
+}

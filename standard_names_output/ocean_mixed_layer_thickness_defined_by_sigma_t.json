@@ -1,0 +1,102 @@
+{
+  "standard_name": {
+    "ocean_mixed_layer_thickness_defined_by_sigma_t": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "mlotst": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "Sigma T is potential density referenced to ocean surface. Defined by Sigma T of 0.03 kg m-3 wrt to model level closest to 10 m depth.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "deltasigt"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "mlotstmax": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmax-u-hxy-sea": {
+              "brand_description": "Sigma T is potential density referenced to ocean surface. Defined by Sigma T of 0.03 kg m-3 wrt to model level closest to 10 m depth.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "deltasigt"
+              ],
+              "cell_methods": "area: mean where sea time: maximum",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tmax",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "mlotstmin": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmin-u-hxy-sea": {
+              "brand_description": "Sigma T is potential density referenced to ocean surface. Defined by Sigma T of 0.03 kg m-3 wrt to model level closest to 10 m depth.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "deltasigt"
+              ],
+              "cell_methods": "area: mean where sea time: minimum",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tmin",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "mlotstSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "Sigma T is potential density referenced to ocean surface. Defined by Sigma T of 0.03 kg m-3 wrt to model level closest to 10 m depth.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "deltasigt"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

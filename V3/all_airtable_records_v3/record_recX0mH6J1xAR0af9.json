@@ -1,0 +1,71 @@
+{
+  "record_id": "recX0mH6J1xAR0af9",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "AERmon.albsrfc",
+    "Physical Parameter": [
+      "rec1v2V2DTBTFSmKK"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_albedo",
+    "Title": "Band-Averaged Surface Albedo",
+    "Description": "This is a band-average value for the surface albedo\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8PrPg7U6V50s1D"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Atmosphere"
+    ],
+    "Atmosphere author team review": "In progress",
+    "UID": "83bbfc1e-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-06T09:20:32.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Modeling Realm - Secondary": [
+      "rec1FHywIMmMk6vhK",
+      "rec5hM5nmOwUTOQdi",
+      "recLgOItHueLmo9Qh",
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP7 Compound Name": "atmos.albsrfc..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "albsrfc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_albedo",
+    "variable_root_name": "albsrfc",
+    "units": "",
+    "realm": ""
+  }
+}

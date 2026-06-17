@@ -1,0 +1,91 @@
+{
+  "record_id": "recSBMlpJh7FoS5eH",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlev.tas",
+    "Min Rank": "225",
+    "Physical Parameter": [
+      "reccZFphgzh8sN3yC"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_temperature",
+    "Title": "Near-Surface Air Temperature",
+    "Description": "near-surface (usually, 2 meter) air temperature\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rec7wqN9JO80dJLik"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recpsnDjJLTeInpni"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectxxiQQwBXUszgx"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time height2m CMIP7:longitude latitude time  height2m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:K CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "DCPP [DCPP-6hr]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "DCPP"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "CMIP7 Variable Groups": "landice_global_allfreq, DCPP_Wider",
+    "Rank by File Count": "396",
+    "Rank by Volume": "225",
+    "Rank by Submissions": "564",
+    "UID": "91043914-267c-11e7-8933-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Link to Ranking": [
+      "recfLDjWbi48zfNID"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 998.64,
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "CMIP7 Compound Name": "atmos.tas.tavg-h2m-hxy-u.6hr.GLB",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Ice sheet mass loss, contributions to sea level rise and freshwater flux input to the climate system\", Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes",
+    "Experiment Groups (from Opportunity)": "scenarios, historical, picontrol, ismip7-scenario-extensions, dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps",
+    "List of Experiments": "scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, esm-scen7-hc-ext, scen7-vlloc-ext, esm-scen7-vlloc-ext, scen7-hc-ext-os, esm-scen7-hc-ext-os, scen7-mlc-ext, esm-scen7-mlc-ext, scen7-mc-ext, esm-scen7-mc-ext, dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim",
+    "Dimensions": "longitude, latitude, time, height2m",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "tas_tavg-h2m-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tas"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_temperature",
+    "variable_root_name": "tas",
+    "units": "",
+    "realm": ""
+  }
+}

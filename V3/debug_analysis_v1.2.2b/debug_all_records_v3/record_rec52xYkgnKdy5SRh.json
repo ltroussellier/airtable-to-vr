@@ -1,0 +1,81 @@
+{
+  "record_id": "rec52xYkgnKdy5SRh",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.exparagob",
+    "Physical Parameter": [
+      "recftt5JsXVwv3jo7"
+    ],
+    "CF Standard Name (from MIP Variables)": "sinking_mole_flux_of_aragonite_expressed_as_carbon_in_sea_water",
+    "Title": "Sinking Flux of Aragonite Reaching the Ocean Bottom",
+    "Description": "Downward sinking flux of aragonite at seafloor\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Variable value should be reported as the flux exiting the bottom of the deepest ocean layer\n",
+    "Positive Direction": "down",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Comments": [
+      "recjJoe6G3Prlzkqp",
+      "recSeYgSmJA4tS7VN"
+    ],
+    "Theme": [
+      "Earth System"
+    ],
+    "Cross-thematic team review": "Accept",
+    "Cross-thematic group review comment": "Matches pattern of existing Omon variables.",
+    "CMIP7 Variable Groups": "marine_bgc_sediments",
+    "UID": "83bbfb58-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-26T14:13:19.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.exparagob.tavg-u-hxy-sea.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Changes in marine biogeochemical cycles and ecosystem processes",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, picontrol, scenarios_extensions-low-medium-high",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, scen7-hc-ext, scen7-mc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-lc-ext",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "Branded Variable Name": "exparagob_tavg-u-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "exparagob"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sinking_mole_flux_of_aragonite_expressed_as_carbon_in_sea_water",
+    "variable_root_name": "exparagob",
+    "units": "",
+    "realm": ""
+  }
+}

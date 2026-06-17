@@ -1,0 +1,86 @@
+{
+  "record_id": "recUt792XeRVe26Vy",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlev.psl",
+    "Min Rank": "122",
+    "Physical Parameter": [
+      "recvLXDQnZ8FRYy2Y"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_pressure_at_mean_sea_level",
+    "Title": "Sea Level Pressure",
+    "Description": "Sea Level Pressure\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recpsnDjJLTeInpni"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectxxiQQwBXUszgx"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "DCPP [DCPP-6hr]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "DCPP",
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "CMIP7 Variable Groups": "DCPP_Wider",
+    "Rank by File Count": "175",
+    "Rank by Volume": "122",
+    "Rank by Submissions": "427",
+    "UID": "910446fc-267c-11e7-8933-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Link to Ranking": [
+      "recQxJYoNl0oC3FGk"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 998.64,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "atmos.psl.tavg-u-hxy-u.6hr.GLB",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes",
+    "Experiment Groups (from Opportunity)": "dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps",
+    "List of Experiments": "dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "psl_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "psl"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_pressure_at_mean_sea_level",
+    "variable_root_name": "psl",
+    "units": "",
+    "realm": ""
+  }
+}

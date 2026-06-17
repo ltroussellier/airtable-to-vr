@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "mass_flux_of_nitrogen_compounds_expressed_as_nitrogen_into_sea_from_rivers": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "fNLandToOcean": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "leached nitrogen etc that goes into run off or river routing and finds its way into ocean should be reported here.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where land time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "land"
+            }
+          }
+        }
+      }
+    }
+  }
+}

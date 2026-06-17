@@ -1,0 +1,85 @@
+{
+  "record_id": "recVgYihdNLZdJZHQ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.phyc200",
+    "Physical Parameter": [
+      "reclL10FvaEP0XTlH"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_concentration_of_phytoplankton_expressed_as_carbon_in_sea_water",
+    "Title": "Phytoplankton Carbon Concentration",
+    "Description": "sum of phytoplankton carbon component concentrations. In most (all?) cases this is the sum of phycdiat and phycmisc (i.e., \"Diatom Carbon Concentration\" and \"Non-Diatom Phytoplankton Carbon Concentration\"\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recVg6m8HfmriiHMv"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recRcscycoMRHxCPV"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "The variable at the depth of 200 meters is requested\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Comments": [
+      "recilqQBezuXlMBFa"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "In progress",
+    "CMIP7 Variable Groups": "DCPP_Wider, biodiv_marine_daily",
+    "UID": "83bbfb7a-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-11T08:22:56.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.phyc.tavg-u-hxy-sea.day.GLB",
+    "Disambiguation": "200",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "sea_water_pressure_due_to_sea_water"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes, Climate impacts on marine biodiversity and ecosystems",
+    "Experiment Groups (from Opportunity)": "dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps, historical, scenarios, picontrol",
+    "List of Experiments": "dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl",
+    "Dimensions": "longitude, latitude, time, op20bar",
+    "Status": "New",
+    "Branded Variable Name": "phyc_tavg-u-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "phyc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_concentration_of_phytoplankton_expressed_as_carbon_in_sea_water",
+    "variable_root_name": "phyc200",
+    "units": "",
+    "realm": ""
+  }
+}

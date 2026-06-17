@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "sltbasin_",
+  "type": "branded_variable",
+  "drs_name": "sltbasin_",
+  "cf_standard_name": "northward_ocean_salt_transport",
+  "cf_units": "kg s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "sltbasin",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "function of latitude, basin\n",
+  "dimensions": [
+    "latitude",
+    "basin",
+    "time"
+  ],
+  "cell_methods": "recpQntI8Rj92dKKQ",
+  "cell_measures": "",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "EmonZ.sltbasin",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

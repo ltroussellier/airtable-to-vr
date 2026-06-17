@@ -1,0 +1,56 @@
+{
+  "standard_name": {
+    "convective_cloud_area_fraction_in_atmosphere_layer": {
+      "units": "%",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "clc": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "Include only convective cloud.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "clcSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "Include only convective cloud.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

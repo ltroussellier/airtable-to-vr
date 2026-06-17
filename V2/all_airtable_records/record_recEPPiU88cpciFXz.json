@@ -1,0 +1,101 @@
+{
+  "record_id": "recEPPiU88cpciFXz",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.hfss",
+    "Link to Ranking": [
+      "recfEu18Fjv9Ho3D2"
+    ],
+    "Physical Parameter": [
+      "recIEqRps1qcq1bko"
+    ],
+    "Title": "Surface Upward Sensible Heat Flux",
+    "Description": "This is the 3-hour mean flux.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recmwlUaA6JQhottA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recmaw0DVJIkehMe6"
+    ],
+    "UID": "baaf8452-e5dd-11e5-8482-ac72891c3257",
+    "Positive Direction": "up",
+    "Provenance": "3hr ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recteedAwqZPt50l0",
+      "rectm5Sw3CbfSBJSz"
+    ],
+    "Temporal Sampling Rate": 29200,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 1997.28,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      112
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recAkETL9fDD4Gkk5"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec0aPsaevdb0QNdG",
+      "recJNOlyT0GlEPDej"
+    ],
+    "CMIP7 Frequency": [
+      "recnBLEvRzVlg0ZzR"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O"
+    ],
+    "CMIP7 Compound Name": "atmos.3hr.hfss_tavg-u-hxy-u",
+    "Branded Variable Name": "hfss_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {}
+}

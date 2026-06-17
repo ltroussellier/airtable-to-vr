@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "sirdgconc_tavg-u-hxy-u",
+  "type": "branded_variable",
+  "drs_name": "sirdgconc_tavg-u-hxy-u",
+  "cf_standard_name": "area_fraction",
+  "cf_units": "%",
+  "cf_sn_status": "approved",
+  "variable_root_name": "sirdgconc",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-u-hxy-u",
+  "description": "Area fraction of sea-ice surface that is ridged sea ice.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "typesirdg"
+  ],
+  "cell_methods": "rec2nYzi5rllz6HUn",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "SImon.sirdgconc",
+  "temporal_label": "tavg",
+  "vertical_label": "u",
+  "horizontal_label": "hxy",
+  "area_label": "u",
+  "bn_status": "accepted"
+}

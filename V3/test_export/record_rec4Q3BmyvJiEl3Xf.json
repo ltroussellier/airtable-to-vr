@@ -1,0 +1,98 @@
+{
+  "record_id": "rec4Q3BmyvJiEl3Xf",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.tauunoegw",
+    "Physical Parameter": [
+      "recrnyxnct2QNU5Ew"
+    ],
+    "Title": "Eastward Reynolds stress from non-orographic eastward gravity wave parameterization ",
+    "Description": "Vertical flux of zonal momentum within the non-orographic gravity wave parameterization associated with the eastward propagating modes.\n",
+    "Spatial Shape": [
+      "recsxsSPtWl0iZIiE"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recwlLyYxrvL2PPM4"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "83bbfc86-7f07-11ef-9308-b1dd71e64bec",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec1bnMzagHnrQRNb"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recAiLlSk2mYryOIF"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 19,
+    "Size": 155.952,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recIGP1wiL5UP6DKk"
+    ],
+    "Physical Parameter Status": [
+      "New"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "reck8ztzUawHQbDYk"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recFK0Tvw8OHhMJxi"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recm5z2AQBFUz3KGb",
+      "recYIKwPXy28RI0Sm",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "recg41XRjGaoRQong",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recX1h4cJFpESOUYk",
+      "recBl38sIXE3wAI3M",
+      "recAWXufdKC343bDO",
+      "recKla8fYlWsDnBJP",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo"
+    ],
+    "CMIP7 Compound Name": "atmos.mon.tauunoegw_tavg-p19-hxy-air",
+    "Branded Variable Name": "tauunoegw_tavg-p19-hxy-air",
+    "Dimensions": "longitude, latitude, plev19, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recIGP1wiL5UP6DKk",
+    "variable_root_name": "tauunoegw",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

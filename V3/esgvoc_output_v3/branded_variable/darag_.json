@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "darag_",
+  "type": "branded_variable",
+  "drs_name": "darag_",
+  "cf_standard_name": "tendency_of_mole_concentration_of_aragonite_expressed_as_carbon_in_sea_water_due_to_dissolution",
+  "cf_units": "mol m-3 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "darag",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Rate of change of Aragonite carbon mole concentration  due to dissolution\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevel",
+    "time"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "recxdGFHrfcEVyUXq",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Oyr.darag",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

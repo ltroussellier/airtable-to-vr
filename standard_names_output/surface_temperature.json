@@ -1,0 +1,187 @@
+{
+  "standard_name": {
+    "surface_temperature": {
+      "units": "K",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "ts": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hxy-u": {
+              "brand_description": "Surface temperature (skin for open ocean)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+              ],
+              "cell_methods": "area: mean time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "tslsiLut": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-multi": {
+              "brand_description": "Surface temperature (i.e. temperature at which long-wave radiation emitted)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "landuse",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sector",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "multi",
+              "realm": "land"
+            }
+          }
+        },
+        "sitemptopSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-si": {
+              "brand_description": "Mean surface temperature of the sea-ice covered part of the grid cell. Wherever snow covers the ice, the surface temperature of the snow is used for the averaging, otherwise the surface temperature of the ice is used.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sea_ice (mask=siconc)",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "si",
+              "realm": "seaice"
+            }
+          }
+        },
+        "tsSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-u": {
+              "brand_description": "Surface temperature (skin for open ocean)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "tsIs": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-is": {
+              "brand_description": "quantity averaged over ice\\_sheet (meaning grounded ice sheet and floating ice shelf) only, to avoid contamination from other surfaces (eg: permafrost)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where ice_sheet",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "is",
+              "realm": "landice"
+            }
+          }
+        },
+        "tslsi": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hxy-lsi": {
+              "brand_description": "Surface temperature of all surfaces except open ocean, sampled synoptically.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+              ],
+              "cell_methods": "area: mean (over land and sea ice) time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lsi",
+              "realm": "land"
+            }
+          }
+        },
+        "sitemptop": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-si": {
+              "brand_description": "Mean surface temperature of the sea-ice covered part of the grid cell. Wherever snow covers the ice, the surface temperature of the snow is used for the averaging, otherwise the surface temperature of the ice is used.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sea_ice (mask=siconc)",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "si",
+              "realm": "seaice"
+            }
+          }
+        },
+        "tsns": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "Snow Surface Temperature\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where snow (on land)",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

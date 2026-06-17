@@ -1,0 +1,75 @@
+{
+  "record_id": "recZWoszfZdvZEJgz",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.phycalc",
+    "Physical Parameter": [
+      "recoUiTn1Tl0x3oBm"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_concentration_of_calcareous_phytoplankton_expressed_as_carbon_in_sea_water",
+    "Title": "Mole Concentration of Calcareous Phytoplankton Expressed as Carbon in Sea Water",
+    "Description": "Mole Concentration of Calcareous Phytoplankton Expressed as Carbon in Sea Water\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recRcscycoMRHxCPV"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "\"Tracer\" concentrations should be reported even if they are diagnosed rather than prognostically calculated.\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Theme": [
+      "Earth System"
+    ],
+    "Cross-thematic group review comment": "revised description",
+    "CMIP7 Variable Groups": "biodiv_marine_daily",
+    "UID": "527f5cca-8c97-11ef-944e-41a8eb05f654",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-10-04T14:02:09.000Z",
+    "Size": 12483,
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.phycalc.tavg-l-hxy-sea.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Climate impacts on marine biodiversity and ecosystems",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, picontrol",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl",
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "New",
+    "Branded Variable Name": "phycalc_tavg-l-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "phycalc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_concentration_of_calcareous_phytoplankton_expressed_as_carbon_in_sea_water",
+    "variable_root_name": "phycalc",
+    "units": "",
+    "realm": ""
+  }
+}

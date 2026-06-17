@@ -1,0 +1,82 @@
+{
+  "record_id": "rec7rSzs73Rrh3Bpa",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.loadsoa",
+    "Min Rank": "565",
+    "Physical Parameter": [
+      "rec5vSVJsyGc9RerR"
+    ],
+    "CF Standard Name (from MIP Variables)": "atmosphere_mass_content_of_secondary_particulate_organic_matter_dry_aerosol_particles",
+    "Title": "Load of Dry Aerosol Secondary Organic Matter",
+    "Description": "The total dry mass of secondary particulate organic aerosol particles per unit area.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFMIP [aeroDay_2d]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "REJECTED-CFMIP_baseline, CFMIP-aero",
+    "Rank by File Count": "975",
+    "Rank by Volume": "565",
+    "Rank by Submissions": "1463",
+    "UID": "8b8b039e-4a5b-11e6-9cd2-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "rec6Vh3CR7lKPoiIP"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "CMIP7 Compound Name": "atmos.loadsoa.tavg-u-hxy-u.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "loadsoa_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "loadsoa"
+  },
+  "resolved_data": {
+    "cf_standard_name": "atmosphere_mass_content_of_secondary_particulate_organic_matter_dry_aerosol_particles",
+    "variable_root_name": "loadsoa",
+    "units": "",
+    "realm": ""
+  }
+}

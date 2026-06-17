@@ -1,0 +1,89 @@
+{
+  "record_id": "recbgrJ2bkY5SRZeC",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "LImon.hfdsn",
+    "Min Rank": "179",
+    "Physical Parameter": [
+      "recAeyN1LuackLct3"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_downward_heat_flux_in_snow",
+    "Title": "Downward Heat Flux into Snow Where Land over Land",
+    "Description": "the net downward heat flux from the atmosphere into the snow that lies on land divided by the land area in the grid cell; reported as missing for snow-free land regions or where the land fraction is 0.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec5hM5nmOwUTOQdi"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reca2ULUFOcd0UCIU"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Modeling Realm - CMIP6:land, landIce CMIP7:land, ocean,\nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:landIce, land CMIP7:landIce, CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n",
+    "Positive Direction": "down",
+    "Provenance": "LImon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "CMIP5",
+      "PMIP"
+    ],
+    "CMIP7 Variable Groups": "landice_glaciers_allfreq, snow_allfreq",
+    "Rank by File Count": "179",
+    "Rank by Volume": "1049",
+    "Rank by Submissions": "264",
+    "UID": "baaed890-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recSN8dPGzHxeSQYv"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modeling Realm - Secondary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP7 Compound Name": "landIce.hfdsn.tavg-u-hxy-lnd.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Glacier changes, drivers, and impacts\", \"Assessments for Hydrological Processes, Water Resources, and Freshwater Systems\", \"Glacier changes, drivers, and impacts\"",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, picontrol, scenarios, historical, dcpp, picontrol, lmip, highresmip2-ia, historical, scenarios, picontrol",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, esm-piControl, piControl, land-hist, hist-1950, highresSST-pxxkpat, highres-future-xxx, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "hfdsn_tavg-u-hxy-lnd",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "hfdsn"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_downward_heat_flux_in_snow",
+    "variable_root_name": "hfdsn",
+    "units": "",
+    "realm": ""
+  }
+}

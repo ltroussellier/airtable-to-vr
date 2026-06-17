@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "co3nat_",
+  "type": "branded_variable",
+  "drs_name": "co3nat_",
+  "cf_standard_name": "mole_concentration_of_carbonate_natural_analogue_expressed_as_carbon_in_sea_water",
+  "cf_units": "mol m-3",
+  "cf_sn_status": "approved",
+  "variable_root_name": "co3nat",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Surface mole concentration (number of moles per unit volume: molarity) of the natural-analogue carbonate anion (CO3). A natural analogue is used to simulate the effect on a modelled variable of imposing preindustrial atmospheric carbon dioxide concentrations, even when the model as a whole may be subjected to varying forcings. \n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevel",
+    "time"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "recxdGFHrfcEVyUXq",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Oyr.co3nat",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

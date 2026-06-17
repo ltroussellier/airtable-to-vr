@@ -1,0 +1,69 @@
+{
+  "record_id": "recqfu8jzNZRbw1M4",
+  "status": "invalid",
+  "validation_issues": [
+    "missing_cf_standard_name"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.albo",
+    "CF Standard Name (from MIP Variables)": "surface_albedo",
+    "Title": "surface albedo of ocean without ice",
+    "Description": "albedo of the portion of ocean that is not covered by ice\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recqAwUY8gDlo8Zam"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Comments": [
+      "recmaxGK1DRVqxbF6"
+    ],
+    "Theme": [
+      "Ocean & sea-ice",
+      "Earth System"
+    ],
+    "Earth system author team review": "In progress",
+    "Ocean & sea-ice author team review": "Reject",
+    "CMIP7 Variable Groups": "paleo_cryosphere",
+    "UID": "83bbfba4-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-12T13:58:08.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "CMIP7 Compound Name": "ocean...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Junk"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "",
+    "variable_root_name": "albo",
+    "units": "",
+    "realm": ""
+  }
+}

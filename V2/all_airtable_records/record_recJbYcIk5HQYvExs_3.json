@@ -1,0 +1,99 @@
+{
+  "record_id": "recJbYcIk5HQYvExs",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.tslsi",
+    "Link to Ranking": [
+      "recPj8mqoPXaO8cPN"
+    ],
+    "Physical Parameter": [
+      "recchoVyRUFlEqpVk"
+    ],
+    "Title": "Surface Temperature Where Land or Sea Ice",
+    "Description": "Surface temperature of all surfaces except open ocean, sampled synoptically.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recmwlUaA6JQhottA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "reckgSJhfHIu1cI92"
+    ],
+    "UID": "babb12ae-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean (comment: over land and sea ice) time: point CMIP7:area: mean (over land and sea ice) time: point,\n",
+    "Provenance": "3hr ((isd.003))",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "recMKYTrtweREpPbB"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recteedAwqZPt50l0"
+    ],
+    "Temporal Sampling Rate": 29200,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 1997.28,
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      273
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recGOkLWs7YTTxNBW"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec0aPsaevdb0QNdG"
+    ],
+    "CMIP7 Frequency": [
+      "recnBLEvRzVlg0ZzR"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "land.3hr.tslsi_tpt-u-hxy-u",
+    "Branded Variable Name": "tslsi_tpt-u-hxy-u",
+    "Dimensions": "longitude, latitude, time1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recGOkLWs7YTTxNBW",
+    "variable_root_name": "tslsi",
+    "units": "",
+    "realm": "land",
+    "cell_methods": "area: mean (over land and sea ice) time: point",
+    "cell_measures": "area: areacella"
+  }
+}

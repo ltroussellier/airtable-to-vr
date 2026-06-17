@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "va_",
+  "type": "branded_variable",
+  "drs_name": "va_",
+  "cf_standard_name": "northward_wind",
+  "cf_units": "m s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "va",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "zonal mean; hence YZT\n",
+  "dimensions": [
+    "latitude",
+    "plev39",
+    "time"
+  ],
+  "cell_methods": "rec0LZ3kztZluVFST",
+  "cell_measures": "",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "EdayZ.va",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

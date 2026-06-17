@@ -1,0 +1,72 @@
+{
+  "record_id": "recwqBkZNRnLDfcYF",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.nudgincsm",
+    "Min Rank": "1334",
+    "Physical Parameter": [
+      "recI7xwA77HUm1TpA"
+    ],
+    "CF Standard Name (from MIP Variables)": "nudging_increment_in_mass_content_of_water_in_soil",
+    "Title": "Nudging Increment of Water in Soil Moisture",
+    "Description": "nudging\\_increment\\_in\\_water\\_content\\_of\\_soil\\_layer\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LS3MIP [LWday]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LS3MIP"
+    ],
+    "Rank by File Count": "1699",
+    "Rank by Volume": "1334",
+    "Rank by Submissions": "1599",
+    "UID": "7b19bf92-a220-11e6-a33f-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recCkpxEIDHRraqyZ"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "CMIP7 Compound Name": "land...day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "nudging_increment_in_mass_content_of_water_in_soil",
+    "variable_root_name": "nudgincsm",
+    "units": "",
+    "realm": ""
+  }
+}

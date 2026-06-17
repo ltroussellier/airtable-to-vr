@@ -1,0 +1,164 @@
+{
+  "record_id": "recK0ZgZFjw26L9MA",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.prra",
+    "Physical Parameter": [
+      "recZXTlQvRsHGa2lI"
+    ],
+    "Title": "Rainfall Flux",
+    "Description": "Rainfall rate at surface: Includes precipitation of all forms of water in the liquid phase\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rechG68ZcbaFKg2xH"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "83bbfbe1-7f07-11ef-9308-b1dd71e64bec",
+    "Positive Direction": "down",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recojiPuAdpx3WiK7",
+      "recklvdKXabmyCe3v",
+      "rec5ih23k8a66JO70",
+      "recFhNybVyprs11Bg"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "receE83Gd40BBYQxF"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recYaNAHiulrErmds",
+      "recV4Z5CcaAXCAvIq",
+      "recnv1VejtM2DqnGn",
+      "recEaP700FguN1MTi"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec5rAW3WG7TiUlRi",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "recyhfY0ZGSQAyn31",
+      "recjrzMehzdymLm48",
+      "rec1fDORUcK28AlND",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWGd1fwbr9YhBMA",
+      "reckpVQitN1RJq1vO",
+      "recscY3wCB0kBrM5y",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recIo0rGo3G2sfJSM",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec2ZdtcLrT5CqSeX",
+      "rec5rAW3WG7TiUlRi",
+      "rec2bttx8QyJR1bOC"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "rec0KRGZsNEruEeeC",
+      "recoH7846lX43Fmac",
+      "recvmVtoQKim8YTIx",
+      "recOmLZL8jjjrRFHm",
+      "recf0Y1yypl8cpDwp",
+      "recgG3k3qumao8oud",
+      "recOsWqiDvsuMYuun",
+      "recu1khU2L7SmD5BW",
+      "recl1K0BXvgQjMCI8",
+      "recixNj3P46BURPuZ",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recA9dS373yxJMg73",
+      "rechPHt28EovWSZ1A",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rec5t5Ltu53ikzSK5",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recbdb8eObdaUhd7i",
+      "rec52AA5TGjkONwsH",
+      "recPHGA2AdpcR9hwk",
+      "recv0EY1gJNfmtiVk",
+      "rec7VEmDR78WOLlhL",
+      "recEMuumSu3TA2hCo"
+    ],
+    "CMIP7 Compound Name": "atmos.mon.prra_tavg-u-hxy-u",
+    "Branded Variable Name": "prra_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {}
+}

@@ -1,0 +1,79 @@
+{
+  "record_id": "recQ5jfurRKzCIqCo",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFsubhr.tnhusc",
+    "Min Rank": "497",
+    "Physical Parameter": [
+      "recf4bEGcHVdp0FdS"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_specific_humidity_due_to_convection",
+    "Title": "Tendency of Specific Humidity Due to Convection",
+    "Description": "Tendencies from cumulus convection scheme.\n",
+    "Spatial Shape": [
+      "recggLMrS4AGjFZXo"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recx54SUeoVKSCnkb"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNk1shTc8o7WtPq"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:subhrPt CMIP7:subhr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFsubhr ((isd.003))",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recw2P7dIoSLBoQMB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "CMIP7 Variable Groups": "cfmip_subhr, CFMIP_cfSites",
+    "Rank by File Count": "1301",
+    "Rank by Volume": "497",
+    "Rank by Submissions": "956",
+    "UID": "a955a5c0-817c-11e6-a4e2-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recbz2ZCDbDopspbN"
+    ],
+    "Link to Ranking": [
+      "recwaazxS1kaX5gJS"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1892.1599999999999,
+    "Units (from Physical Parameter)": [
+      "s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.tnhusc.tpt-l-hxys-u.subhr.GLB",
+    "Temporal Sampling Rate": "262800",
+    "Horizontal Mesh": "120",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "alevel, site, time1",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "tnhusc_tpt-l-hxys-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tnhusc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_specific_humidity_due_to_convection",
+    "variable_root_name": "tnhusc",
+    "units": "",
+    "realm": ""
+  }
+}

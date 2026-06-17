@@ -1,0 +1,90 @@
+{
+  "record_id": "recUcDVwNmDNSg4jp",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "LImon.lwsnl",
+    "Min Rank": "337",
+    "Physical Parameter": [
+      "recXUdyTYRxapy38K"
+    ],
+    "CF Standard Name (from MIP Variables)": "liquid_water_content_of_surface_snow",
+    "Title": "Liquid Water Content of Snow Layer",
+    "Description": "where land over land: this is computed as the total mass of liquid water contained interstitially within the snow layer of the land portion of a grid cell divided by the area of the land portion of the cell.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec5hM5nmOwUTOQdi"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reca2ULUFOcd0UCIU"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Modeling Realm - CMIP6:land, landIce CMIP7:land, ocean,\nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:landIce, land CMIP7:landIce, CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n",
+    "Provenance": "LImon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "VIACSAB"
+    ],
+    "CMIP7 Variable Groups": "snow_allfreq",
+    "Rank by File Count": "337",
+    "Rank by Volume": "1197",
+    "Rank by Submissions": "351",
+    "UID": "bab0f1a2-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recSdWpmHLNzQgrQB"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modeling Realm - Secondary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP7 Compound Name": "landIce.lwsnl.tavg-u-hxy-lnd.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Assessments for Hydrological Processes, Water Resources, and Freshwater Systems\", \"Glacier changes, drivers, and impacts\"",
+    "Experiment Groups (from Opportunity)": "scenarios, historical, dcpp, picontrol, lmip, highresmip2-ia, historical, scenarios, picontrol",
+    "List of Experiments": "scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, esm-piControl, piControl, land-hist, hist-1950, highresSST-pxxkpat, highres-future-xxx, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "lwsnl_tavg-u-hxy-lnd",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "lwsnl"
+  },
+  "resolved_data": {
+    "cf_standard_name": "liquid_water_content_of_surface_snow",
+    "variable_root_name": "lwsnl",
+    "units": "",
+    "realm": ""
+  }
+}

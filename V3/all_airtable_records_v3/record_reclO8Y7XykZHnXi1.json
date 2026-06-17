@@ -1,0 +1,69 @@
+{
+  "record_id": "reclO8Y7XykZHnXi1",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E6hrZ.zmswaero",
+    "Min Rank": "1765",
+    "Physical Parameter": [
+      "recCSGpBCjAf9fU0b"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_air_temperature_due_to_shortwave_heating_from_volcanic_ambient_aerosol_particles",
+    "Title": "Zonal Mean Shortwave Heating Rate Due to Volcanic Aerosols",
+    "Description": "shortwave heating rate due to volcanic aerosols to be diagnosed through double radiation call, zonal average values required\n",
+    "Spatial Shape": [
+      "reczCoqq0LmS0Kbv7"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reclVebyYqwmhNWkU"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rechKRUz4jAswJ6Vd"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:6hrPt CMIP7:6hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:K s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "VolMIP [VIRF]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recwqOux1egZJBOlm"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VolMIP"
+    ],
+    "Rank by File Count": "1848",
+    "Rank by Volume": "1848",
+    "Rank by Submissions": "1765",
+    "UID": "d24a226c-4a9f-11e6-b84e-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Link to Ranking": [
+      "rec73YRe6bn7l43MA"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 157.68,
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "CMIP7 Compound Name": "atmos...6hr.",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "180",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "latitude, alevel, time1",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_air_temperature_due_to_shortwave_heating_from_volcanic_ambient_aerosol_particles",
+    "variable_root_name": "zmswaero",
+    "units": "",
+    "realm": ""
+  }
+}

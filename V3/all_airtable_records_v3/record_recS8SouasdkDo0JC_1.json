@@ -1,0 +1,80 @@
+{
+  "record_id": "recS8SouasdkDo0JC",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.prsn",
+    "Min Rank": "189",
+    "Physical Parameter": [
+      "recUuj1LUGFtVbA7Y"
+    ],
+    "CF Standard Name (from MIP Variables)": "snowfall_flux",
+    "Title": "Snowfall Flux where Ice Free Ocean over Sea",
+    "Description": "computed as the total mass per unit time of solid-phase precipitation falling into the ice-free portion of the ocean divided by the area of the ocean portion of the grid cell.   (Snowfall flux includes all types of solid-phase precipitation.)\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Report on native horizontal grid.\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recqAwUY8gDlo8Zam"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5",
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "PMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "189",
+    "Rank by Volume": "458",
+    "Rank by Submissions": "312",
+    "UID": "baa61c28-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec59FyuZlIe3thF6"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.prsn..mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "prsn"
+  },
+  "resolved_data": {
+    "cf_standard_name": "snowfall_flux",
+    "variable_root_name": "prsn",
+    "units": "",
+    "realm": ""
+  }
+}

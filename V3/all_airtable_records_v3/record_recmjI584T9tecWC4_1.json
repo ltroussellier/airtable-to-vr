@@ -1,0 +1,71 @@
+{
+  "record_id": "recmjI584T9tecWC4",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.albc",
+    "Physical Parameter": [
+      "recfnmr8lRv8Fp2nT"
+    ],
+    "CF Standard Name (from MIP Variables)": "canopy_albedo",
+    "Title": "Canopy Albedo",
+    "Description": "Canopy Albedo\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Earth System"
+    ],
+    "CMIP7 Variable Groups": "land_benchmarking_and_landcover_variables_tier1",
+    "UID": "80ab7445-a698-11ef-914a-613c0433d878",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2025-03-26T09:13:22.000Z",
+    "Size": 0,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "land.albc.tavg-u-hxy-veg.mon.GLB",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Benchmarking and Attributing Changes to Global Carbon and other Biogeochemical Cycles",
+    "Experiment Groups (from Opportunity)": "fast-track, historical, scenarios",
+    "List of Experiments": "abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, time",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/70",
+    "Status": "New",
+    "Branded Variable Name": "albc_tavg-u-hxy-veg",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "albc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "canopy_albedo",
+    "variable_root_name": "albc",
+    "units": "",
+    "realm": ""
+  }
+}

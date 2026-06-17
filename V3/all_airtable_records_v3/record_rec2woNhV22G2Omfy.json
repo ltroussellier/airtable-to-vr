@@ -1,0 +1,78 @@
+{
+  "record_id": "rec2woNhV22G2Omfy",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.physios",
+    "Min Rank": "822",
+    "Physical Parameter": [
+      "rec88TDjsECAHGKyM"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_concentration_of_phytoplankton_expressed_as_silicon_in_sea_water",
+    "Title": "Surface Mole Concentration of Total Phytoplankton Expressed as Silicon in Sea Water",
+    "Description": "sum of phytoplankton silica component concentrations\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-3 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CMIP5"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1001",
+    "Rank by Volume": "822",
+    "Rank by Submissions": "956",
+    "UID": "c91a1b7e-c5e8-11e6-84e6-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recVUOYpQqBJtIcfN"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.physi..mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "physi"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_concentration_of_phytoplankton_expressed_as_silicon_in_sea_water",
+    "variable_root_name": "physios",
+    "units": "",
+    "realm": ""
+  }
+}

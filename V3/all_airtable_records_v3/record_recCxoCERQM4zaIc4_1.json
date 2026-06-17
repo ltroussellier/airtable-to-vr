@@ -1,0 +1,73 @@
+{
+  "record_id": "recCxoCERQM4zaIc4",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.concdust",
+    "Min Rank": "394",
+    "Physical Parameter": [
+      "rec68jmebPPnpUtS8"
+    ],
+    "CF Standard Name (from MIP Variables)": "mass_concentration_of_dust_dry_aerosol_particles_in_air",
+    "Title": "Concentration of Dust",
+    "Description": "Mass concentration means mass per unit volume and is used in the construction mass\\_concentration\\_of\\_X\\_in\\_Y, where X is a material constituent of Y. A chemical species denoted by X may be described by a single term such as \"nitrogen\" or a phrase such as \"nox\\_expressed\\_as\\_nitrogen\". \"Aerosol\" means the system of suspended liquid or solid particles in air (except cloud droplets) and their carrier gas, the air itself. Aerosol particles take up ambient water (a process known as hygroscopic growth) depending on the relative humidity and the composition of the particles. \"Dry aerosol particles\" means aerosol particles without any water uptake.\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-3 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "PMIP [PMIP-aero-02]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "PMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1224",
+    "Rank by Volume": "394",
+    "Rank by Submissions": "1230",
+    "UID": "6d5b0f08-a39e-11e6-8a8c-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recHv4AvFNTfiMSRO"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 492.47999999999996,
+    "Units (from Physical Parameter)": [
+      "kg m-3"
+    ],
+    "CMIP7 Compound Name": "atmos...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevel, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mass_concentration_of_dust_dry_aerosol_particles_in_air",
+    "variable_root_name": "concdust",
+    "units": "",
+    "realm": ""
+  }
+}

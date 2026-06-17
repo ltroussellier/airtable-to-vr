@@ -1,0 +1,108 @@
+{
+  "record_id": "recmcOgWyFJdxjj18",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlev.zg1000",
+    "Link to Ranking": [
+      "recYCkJgUDMNZI9G3"
+    ],
+    "Physical Parameter": [
+      "recO5lZ5imMq8JHYB"
+    ],
+    "Title": "Geopotential Height at 1000hPa",
+    "Description": "Geopotential height on the 1000 hPa surface\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "reccVmlPnLaCU7ZP6"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recm7fjp0bz1Cr32r"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recbq2Z0ddzTV9x9V"
+    ],
+    "UID": "8b920734-4a5b-11e6-9cd2-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where air,\n",
+    "Provenance": "DCPP [DCPP-6hr]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec1bnMzagHnrQRNb"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recFcTGKr8HoWULCb"
+    ],
+    "Temporal Sampling Rate": 14600,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 998.64,
+    "CF Standard Name (from Coordinates)": [
+      "air_pressure"
+    ],
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      584
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "reckpIQxbKQF3O7mx"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recn1rC6sW5Csbs2I"
+    ],
+    "CMIP7 Frequency": [
+      "recHDPtKNvCIl29Hn"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recNMLreoG32AhWBZ",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWuMKsEfq0KB5LR",
+      "recfeVhcZ8FlYopdO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "List of Experiments": [
+      "recDcKFju6I6iEzcf",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recIrv9AWfTc8FAfy",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "reco8hRl7ZPMzUx14",
+      "rec9b2LirbXsE0FOT",
+      "recP7YWtQUBr4KNze",
+      "recNpgT1Xs4RKNRhp",
+      "recqMfKUXIzEFqEkn"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.6hr.zg_tavg-1000hPa-hxy-air",
+    "Branded Variable Name": "zg_tavg-1000hPa-hxy-air",
+    "Dimensions": "longitude, latitude, time, p1000"
+  },
+  "resolved_data": {
+    "cf_standard_name": "reckpIQxbKQF3O7mx",
+    "variable_root_name": "zg1000",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: time: mean where air",
+    "cell_measures": "area: areacella"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "record_id": "recqcyvndKYU5ICzc",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.exppob",
+    "Physical Parameter": [
+      "recvcpIT4SUZxNd7Y"
+    ],
+    "Title": "Sinking Flux of Particulate Organic Phosphorus Reaching the Ocean Bottom",
+    "Description": "Downward sinking flux of particulate organic phosphorus at seafloor\n",
+    "Spatial Shape": [
+      "recIio5NPD0KioAbM"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec5Eo8BRAXjC6iUG"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "83bbfb53-7f07-11ef-9308-b1dd71e64bec",
+    "Processing Note": "Variable value should be reported as the flux exiting the bottom of the deepest ocean layer\n",
+    "Positive Direction": "down",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recMww97ieDt3ijoy"
+    ],
+    "Cell Measures": [
+      "recVD8eaJk1NMmiLg"
+    ],
+    "CMIP7 Variable Groups": [
+      "recMxEnWtRRC3Kc1X"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "Modelling Realm - Primary": [
+      "recAS8GRkDrJGfHGs"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recEAKDC3GqsPLTE9"
+    ],
+    "Physical Parameter Status": [
+      "New"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recE0UFFXbQEY9qII"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi",
+      "recdtiHPIhxaj2vNi"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recEMuumSu3TA2hCo"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "ocnBgchem.mon.exppob_tavg-u-hxy-sea",
+    "Branded Variable Name": "exppob_tavg-u-hxy-sea",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/72, https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/69",
+    "Dimensions": "longitude, latitude, depthseafloor, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recEAKDC3GqsPLTE9",
+    "variable_root_name": "exppob",
+    "units": "",
+    "realm": "ocnbgchem",
+    "cell_methods": "area: mean where sea time: mean",
+    "cell_measures": "area: areacello"
+  }
+}

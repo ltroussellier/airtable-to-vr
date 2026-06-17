@@ -1,0 +1,82 @@
+{
+  "record_id": "recN2ATQamw4AWUi5",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.tntscp",
+    "Min Rank": "534",
+    "Physical Parameter": [
+      "rec6nJvjVOXHndLVv"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_air_temperature_due_to_stratiform_cloud_and_precipitation",
+    "Title": "Tendency of Air Temperature Due to Stratiform Clouds and Precipitation",
+    "Description": "The phrase \"tendency\\_of\\_X\" means derivative of X with respect to time. Air temperature is the bulk temperature of the air, not the surface (skin) temperature. The specification of a physical process by the phrase \"due\\_to\\_\" process means that the quantity named is a single term in a sum of terms which together compose the general quantity named by omitting the phrase. A variable with the standard name tendency\\_of\\_air\\_temperature\\_due\\_to\\_stratiform\\_cloud\\_and\\_precipitation should contain net latent heating effects of all processes which convert stratiform clouds and precipitation between water vapour, liquid or ice phases. In an atmosphere model, stratiform cloud is that produced by large-scale convergence (not the convection schemes).\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:K s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFMIP [CFmon_3dstd_new]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "REJECTED-CFMIP_baseline, CFMIP-convective",
+    "Rank by File Count": "1176",
+    "Rank by Volume": "534",
+    "Rank by Submissions": "788",
+    "UID": "8b89c970-4a5b-11e6-9cd2-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recLDOMOk5aGfLtew"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 492.47999999999996,
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.tntscp.tavg-l-hxy-u.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, alevel, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "tntscp_tavg-l-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tntscp"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_air_temperature_due_to_stratiform_cloud_and_precipitation",
+    "variable_root_name": "tntscp",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "upward_eastward_momentum_flux_in_air_due_to_orographic_gravity_waves": {
+      "units": "Pa",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "tauuogw": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p39-hy-air": {
+              "brand_description": "Zonal mean of the vertical flux of zonal momentum within the orographic gravity wave parameterization\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "latitude",
+                "plev39",
+                "time"
+              ],
+              "cell_methods": "longitude: time: mean where air",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p39",
+              "horizontal_label": "hy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

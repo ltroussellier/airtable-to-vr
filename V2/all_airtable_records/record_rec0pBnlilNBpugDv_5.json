@@ -1,0 +1,94 @@
+{
+  "record_id": "rec0pBnlilNBpugDv",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hr.hfss",
+    "Physical Parameter": [
+      "recIEqRps1qcq1bko"
+    ],
+    "Title": "Surface upward sensible heat flux",
+    "Description": "Hourly surface upward sensible heat flux\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec9elkuDlaV36Zl8"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recyCQqVAQRqOg0qw"
+    ],
+    "UID": "83bbfbc8-7f07-11ef-9308-b1dd71e64bec",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recrWwkxuRRig7DVa"
+    ],
+    "Temporal Sampling Rate": 87600,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 5991.84,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recAkETL9fDD4Gkk5"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recJNOlyT0GlEPDej"
+    ],
+    "CMIP7 Frequency": [
+      "recVVPeZQAyFN4lox"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O"
+    ],
+    "CMIP7 Compound Name": "atmos.1hr.hfss_tavg-u-hxy-u",
+    "Branded Variable Name": "hfss_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recAkETL9fDD4Gkk5",
+    "variable_root_name": "hfss",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: time: mean",
+    "cell_measures": "area: areacella"
+  }
+}

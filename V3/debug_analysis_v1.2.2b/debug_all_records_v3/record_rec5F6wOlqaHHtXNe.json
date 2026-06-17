@@ -1,0 +1,85 @@
+{
+  "record_id": "rec5F6wOlqaHHtXNe",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.eparag100",
+    "Min Rank": "1463",
+    "Physical Parameter": [
+      "recc4Wc7ssgZfPFP3"
+    ],
+    "CF Standard Name (from MIP Variables)": "sinking_mole_flux_of_aragonite_expressed_as_carbon_in_sea_water",
+    "Title": "Downward Flux of Aragonite",
+    "Description": "The phrase 'expressed\\_as' is used in the construction A\\_expressed\\_as\\_B, where B is a chemical constituent of A. It means that the quantity indicated by the standard name is calculated solely with respect to the B contained in A, neglecting all other chemical constituents of A. In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.   'Sinking' is the gravitational settling of particulate matter suspended in a liquid. A sinking flux is positive downwards and is calculated relative to the movement of the surrounding fluid. Aragonite is a mineral that is a polymorph of calcium carbonate. The chemical formula of aragonite is CaCO3. Standard names also exist for calcite, another polymorph of calcium carbonate.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recr3HemsmnYZXXh9"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "at 100 m depth.\nCHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time depth100m CMIP7:longitude latitude time  depth100m,\n \nCHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time depth100m CMIP7:longitude latitude time  depth100m depth200m,\n \nCHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time depth100m CMIP7:longitude latitude time  depth100m depth1000m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "DAMIP",
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "CMIP5",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1463",
+    "Rank by Volume": "1471",
+    "Rank by Submissions": "1599",
+    "UID": "5a361136-c77d-11e6-8a33-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recfR6YXuPuFHjuyh"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem...mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "depth"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, depth100m",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sinking_mole_flux_of_aragonite_expressed_as_carbon_in_sea_water",
+    "variable_root_name": "eparag100",
+    "units": "",
+    "realm": ""
+  }
+}

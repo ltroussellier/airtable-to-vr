@@ -1,0 +1,133 @@
+{
+  "record_id": "recuKOLVlz0Ja2IDT",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlevPt.va7h",
+    "Link to Ranking": [
+      "recDsbk8rmpAsT1KH"
+    ],
+    "Physical Parameter": [
+      "recBMRXf3sk6C0SQy"
+    ],
+    "Title": "Northward Wind",
+    "Description": "Meridional wind (positive in a northward direction).\n",
+    "Spatial Shape": [
+      "recSwzprEORQJzvpW"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec8MioXmWsmAYlul"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recbl2FxCiHMFH8m2"
+    ],
+    "UID": "713fda6c-faa7-11e6-bfb7-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where air time: point,\n",
+    "Provenance": "CORDEX [cx_6hr]",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "rec2SYY09ilAxWssI"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recvRyxEXSWOYu30o"
+    ],
+    "Disambiguation": "7h",
+    "Temporal Sampling Rate": 14600,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 7,
+    "Size": 6990.48,
+    "Priority 1 (CMIP6)": "CORDEX, HighResMIP",
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recKxAu6oe4uwQsVp"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec5CN28MCrbLx9DO"
+    ],
+    "CMIP7 Frequency": [
+      "recHDPtKNvCIl29Hn"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec2ZdtcLrT5CqSeX",
+      "recNMLreoG32AhWBZ"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recixNj3P46BURPuZ",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recA9dS373yxJMg73",
+      "rechPHt28EovWSZ1A",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rec5t5Ltu53ikzSK5",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.6hr.va_tpt-p7h-hxy-air",
+    "Branded Variable Name": "va_tpt-p7h-hxy-air",
+    "Dimensions": "longitude, latitude, plev7h, time1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recKxAu6oe4uwQsVp",
+    "variable_root_name": "va7h",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: mean where air time: point",
+    "cell_measures": "area: areacella"
+  }
+}

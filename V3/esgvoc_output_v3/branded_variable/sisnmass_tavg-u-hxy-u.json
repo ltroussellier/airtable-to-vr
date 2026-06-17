@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "sisnmass_tavg-u-hxy-u",
+  "type": "branded_variable",
+  "drs_name": "sisnmass_tavg-u-hxy-u",
+  "cf_standard_name": "surface_snow_amount",
+  "cf_units": "kg m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "sisnmass",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-u-hxy-u",
+  "description": "Total mass of snow on sea ice divided by grid-cell area. This then allows one to analyse the storage of latent heat in the snow, and to calculate the snow-water equivalent.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "rec2nYzi5rllz6HUn",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "SImon.sisnmass",
+  "temporal_label": "tavg",
+  "vertical_label": "u",
+  "horizontal_label": "hxy",
+  "area_label": "u",
+  "bn_status": "accepted"
+}

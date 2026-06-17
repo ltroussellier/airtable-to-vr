@@ -1,0 +1,91 @@
+{
+  "record_id": "recG4oZbbh6hagHca",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hrClimMon.rsutcs",
+    "Link to Ranking": [
+      "rec3so2i0rxliH8lX"
+    ],
+    "Physical Parameter": [
+      "rec4zRjG2t5pvsMgD"
+    ],
+    "Title": "TOA Outgoing Clear-Sky Shortwave Radiation",
+    "Description": "Calculated in the absence of clouds.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "receVARSAVZ4Rw40E"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recR1TMI1yBH7I8k4"
+    ],
+    "UID": "8b8b57fe-4a5b-11e6-9cd2-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:1hrCM CMIP7:1hr,\n",
+    "Positive Direction": "up",
+    "Provenance": "CFMIP [cf1hrClimMon]",
+    "Temporal Shape": [
+      "recgaQ573dAJZMg6K"
+    ],
+    "Cell Methods": [
+      "rec7gExQzoZwWooKg"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recoEvlecApSfmcFi"
+    ],
+    "Temporal Sampling Rate": 2880,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 196.992,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1599
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "rec7vCvUQprN9988w"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recVVPeZQAyFN4lox"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.1hr.rsutcs_tclmdc-u-hxy-u",
+    "Branded Variable Name": "rsutcs_tclmdc-u-hxy-u",
+    "Dimensions": "longitude, latitude, time3"
+  },
+  "resolved_data": {
+    "cf_standard_name": "rec7vCvUQprN9988w",
+    "variable_root_name": "rsutcs",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: mean time: mean within days time: mean over days",
+    "cell_measures": "area: areacella"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "standard_name": {
+    "lagrangian_tendency_of_air_pressure": {
+      "units": "Pa s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "wap500": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-500hPa-hxy-air": {
+              "brand_description": "at 500 hPa level; commonly referred to as \"omega\", this represents the vertical component of velocity in pressure coordinates (positive down)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "p500"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "500hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "wap": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p19-hxy-u": {
+              "brand_description": "commonly referred to as \"omega\", this represents the vertical component of velocity in pressure coordinates (positive down)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time"
+              ],
+              "cell_methods": "time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "wapSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p19-hxy-air": {
+              "brand_description": "commonly referred to as \"omega\", this represents the vertical component of velocity in pressure coordinates (positive down)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "wap6": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-p6-hxy-air": {
+              "brand_description": "Omega (=dp/dt) on 6 pressure levels in the lower troposphere\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev6",
+                "time1"
+              ],
+              "cell_methods": "area: mean where air time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "p6",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

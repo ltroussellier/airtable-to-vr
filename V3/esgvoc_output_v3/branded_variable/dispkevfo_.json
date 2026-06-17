@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "dispkevfo_",
+  "type": "branded_variable",
+  "drs_name": "dispkevfo_",
+  "cf_standard_name": "ocean_kinetic_energy_dissipation_per_unit_area_due_to_vertical_friction",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "dispkevfo",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Friction, leading to the dissipation of kinetic energy, arises in ocean models as a result of the viscosity of sea water.  Generally, the  lateral (xy) viscosity is given a large value to maintain the numerical stability of the model.  In contrast, the vertical viscosity is usually much smaller. The specification of a physical process by the phrase due\\_to\\_process means that the quantity named is a  single term in a sum of terms which together compose the general quantity  named by omitting the phrase.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevel",
+    "time2"
+  ],
+  "cell_methods": "recnSauaAzN5AcbyB",
+  "cell_measures": "recxdGFHrfcEVyUXq",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Oclim.dispkevfo",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

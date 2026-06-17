@@ -1,0 +1,87 @@
+{
+  "record_id": "rec0bKuiGzrbWghDh",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.tauu",
+    "Min Rank": "175",
+    "Physical Parameter": [
+      "rec2qX17x1y7b2uSY"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_downward_eastward_stress",
+    "Title": "Surface Downward Eastward Wind Stress",
+    "Description": "Downward eastward wind stress at the surface\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "down",
+    "Provenance": "DCPP [DCPP-day]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "DCPP"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DynVarMIP",
+      "HighResMIP"
+    ],
+    "CMIP7 Variable Groups": "dynvar_basic, DCPP_Wider",
+    "Rank by File Count": "315",
+    "Rank by Volume": "263",
+    "Rank by Submissions": "175",
+    "UID": "8b980e9a-4a5b-11e6-9cd2-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "reckjdD02BOu9QnHn"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "atmos.tauu.tavg-u-hxy-u.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Atmospheric dynamics and variability , Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes",
+    "Experiment Groups (from Opportunity)": "dynvar, dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, scen7-hc, historical, scen7-mc, g7-1p5K-sai, piControl, esm-hist, esm-piControl, esm-scen7-hc, esm-scen7-mc, scen7-lc, scen7-mlc, esm-scen7-lc, esm-scen7-mlc, scen7-hc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext, dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "tauu_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tauu"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_downward_eastward_stress",
+    "variable_root_name": "tauu",
+    "units": "",
+    "realm": ""
+  }
+}

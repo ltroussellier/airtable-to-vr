@@ -1,0 +1,67 @@
+{
+  "record_id": "recemLuUnDuIlOKGK",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.zos_dup",
+    "Physical Parameter": [
+      "recAGKQ3qhB6rcqoe"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_surface_height_above_geoid",
+    "Title": "Sea Surface Height above Geoid",
+    "Description": "This is the dynamic sea level, so should have zero global area mean. It should not include inverse barometer depressions from sea ice.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recRcscycoMRHxCPV"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "Reject",
+    "UID": "83bbfb68-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-05T07:05:03.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "CMIP7 Compound Name": "ocean.zos..day.",
+    "Conditional": true,
+    "Disambiguation": "_dup",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "zos"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_surface_height_above_geoid",
+    "variable_root_name": "zos_dup",
+    "units": "",
+    "realm": ""
+  }
+}

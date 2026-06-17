@@ -1,0 +1,114 @@
+{
+  "record_id": "recpEq61ZNR2l9jHE",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "fx.depthsl",
+    "Physical Parameter": [
+      "rec5aZLCIzIJJ4z6e"
+    ],
+    "Title": "Total (Cumulative) Thickness of All Soil Layers",
+    "Description": "Total (cumulative) thickness of all soil layers. This is the sum of individual thicknesses of all soil layers.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recnpLEmmqbB0RgFN"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec5pHnNrXEA58Vzb"
+    ],
+    "UID": "83bbfb98-7f07-11ef-9308-b1dd71e64bec",
+    "Temporal Shape": [
+      "recXIpg8AwTuHdcDh"
+    ],
+    "Cell Methods": [
+      "rec6Jq4DH9laveVjY"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rec8ckdeT58G171xi"
+    ],
+    "Temporal Sampling Rate": 1,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 0.0684,
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recK65NR1595Y1a0w"
+    ],
+    "Physical Parameter Status": [
+      "New"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recnv1VejtM2DqnGn"
+    ],
+    "CMIP7 Frequency": [
+      "recvRILFMdURuv40D"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "recscY3wCB0kBrM5y",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recIo0rGo3G2sfJSM"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recixNj3P46BURPuZ",
+      "reckyttPVobSxEOcv",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recfNAXLDgQjU79NW",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "recOmLZL8jjjrRFHm",
+      "recoH7846lX43Fmac",
+      "recPHGA2AdpcR9hwk",
+      "recf0Y1yypl8cpDwp",
+      "recvmVtoQKim8YTIx",
+      "recv0EY1gJNfmtiVk",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo"
+    ],
+    "CMIP7 Compound Name": "land.fx.depthsl_ti-u-hxy-u",
+    "Branded Variable Name": "depthsl_ti-u-hxy-u",
+    "Dimensions": "longitude, latitude"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recK65NR1595Y1a0w",
+    "variable_root_name": "depthsl",
+    "units": "",
+    "realm": "land",
+    "cell_methods": "area: mean",
+    "cell_measures": "area: areacella"
+  }
+}

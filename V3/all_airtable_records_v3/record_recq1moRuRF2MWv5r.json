@@ -1,0 +1,84 @@
+{
+  "record_id": "recq1moRuRF2MWv5r",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFday.rlutcs",
+    "Min Rank": "264",
+    "Physical Parameter": [
+      "recoCHIpW3qp9ep2p"
+    ],
+    "CF Standard Name (from MIP Variables)": "toa_outgoing_longwave_flux_assuming_clear_sky",
+    "Title": "TOA Outgoing Clear-Sky Longwave Radiation",
+    "Description": "Upwelling clear-sky longwave radiation at top of atmosphere\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recOo8PgsrU39GpXO"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "up",
+    "Provenance": "CFday ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "CMIP7 Variable Groups": "cfmip_daily, synoptic_systems_high_priority, REJECTED-CFMIP_baseline, CFMIP-daily",
+    "Rank by File Count": "489",
+    "Rank by Volume": "375",
+    "Rank by Submissions": "264",
+    "UID": "bab5c09c-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "rec28L1fvYbDq1LUu"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "atmos.rlutcs.tavg-u-hxy-u.day.GLB",
+    "Table Section (CMIP6)": "CFday_2d",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Synoptic systems, \"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "synoptic_systems_and_impacts, scenarios, deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, historical, g7-1p5K-sai, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "rlutcs_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "rlutcs"
+  },
+  "resolved_data": {
+    "cf_standard_name": "toa_outgoing_longwave_flux_assuming_clear_sky",
+    "variable_root_name": "rlutcs",
+    "units": "",
+    "realm": ""
+  }
+}

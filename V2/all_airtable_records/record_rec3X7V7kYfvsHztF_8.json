@@ -1,0 +1,109 @@
+{
+  "record_id": "rec3X7V7kYfvsHztF",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.dgw",
+    "Link to Ranking": [
+      "recZtEqZ57kcAki1d"
+    ],
+    "Physical Parameter": [
+      "recpn0iHiQ7a70vHD"
+    ],
+    "Title": "Change in Groundwater",
+    "Description": "change\\_over\\_time\\_in\\_groundwater\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec47TIBdGAR3Escu"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "d2287694-4a9f-11e6-b84e-ac72891c3257",
+    "Processing Note": "\n",
+    "Provenance": "LS3MIP [LWday]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec4nLyaEUpcNukJq"
+    ],
+    "Cell Measures": [
+      "recOMDM388Lhu7h5l"
+    ],
+    "CMIP7 Variable Groups": [
+      "recShNqywjCW7qq93"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 249.66,
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      966
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recVulHF5Zfa4iJwA"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rech22ehBs1tN67u4"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "recNMLreoG32AhWBZ",
+      "rec5rAW3WG7TiUlRi",
+      "rec8NqodsUftAuRbk",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recDcKFju6I6iEzcf",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recOeF3Ac3jOkdt3S",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O"
+    ],
+    "CMIP7 Compound Name": "land.day.dgw_tavg-u-hxy-lnd",
+    "Branded Variable Name": "dgw_tavg-u-hxy-lnd",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recVulHF5Zfa4iJwA",
+    "variable_root_name": "dgw",
+    "units": "",
+    "realm": "land",
+    "cell_methods": "area: mean where land time: mean",
+    "cell_measures": "area: areacellr"
+  }
+}

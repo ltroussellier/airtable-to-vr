@@ -1,0 +1,79 @@
+{
+  "record_id": "rec2jl3yFZQmlFYtk",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oclim.difvtrto",
+    "Min Rank": "1302",
+    "Physical Parameter": [
+      "recnhMAX7I2lJeVcg"
+    ],
+    "CF Standard Name (from MIP Variables)": "ocean_vertical_tracer_diffusivity_due_to_tides",
+    "Title": "Ocean Vertical Tracer Diffusivity Due to Tides",
+    "Description": "Vertical/dianeutral diffusivity applied to tracers due to tides (i.e. caused by astronomical gravity changes which manifest as tides).\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recoYVnixKA3seVcC"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec3ufFr1BKCMhQP4"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:monC CMIP7:mon, CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: mean within years time: mean over years CMIP7:area: mean where sea time: mean within years time: mean over years,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m2 s-1 CMIP7:null,\n",
+    "Provenance": "Oclim ((isd.003))",
+    "Temporal Shape": [
+      "recLkfM3DEviZi55e"
+    ],
+    "Cell Methods": [
+      "recnSauaAzN5AcbyB"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CMIP5"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1467",
+    "Rank by Volume": "1302",
+    "Rank by Submissions": "1599",
+    "UID": "baabf4ea-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "reclUHuk4aRP4c4ER"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 41.04,
+    "Units (from Physical Parameter)": [
+      "m2 s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean...mon.",
+    "Temporal Sampling Rate": "12",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time2",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "ocean_vertical_tracer_diffusivity_due_to_tides",
+    "variable_root_name": "difvtrto",
+    "units": "",
+    "realm": ""
+  }
+}

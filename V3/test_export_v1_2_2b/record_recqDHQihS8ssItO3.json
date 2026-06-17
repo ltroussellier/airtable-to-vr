@@ -1,0 +1,75 @@
+{
+  "record_id": "recqDHQihS8ssItO3",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.evspsbl",
+    "Min Rank": "1230",
+    "Physical Parameter": [
+      "recMWmpLknlDeFO02"
+    ],
+    "CF Standard Name (from MIP Variables)": "water_evapotranspiration_flux",
+    "Title": "Evaporation Including Sublimation and Transpiration",
+    "Description": "at surface; flux of water into the atmosphere due to conversion of both liquid and solid phases to vapor (from underlying surface and vegetation)\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckCAe99sVsEpuTK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFMIP (CMIP5)",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "cfmip_3hr",
+    "Rank by File Count": "1734",
+    "Rank by Volume": "1582",
+    "Rank by Submissions": "1230",
+    "UID": "edbcec8c-4b7f-11e7-903f-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recj7IrhwXeoid7kN"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.evspsbl..3hr.",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "evspsbl"
+  },
+  "resolved_data": {
+    "cf_standard_name": "water_evapotranspiration_flux",
+    "variable_root_name": "evspsbl",
+    "units": "",
+    "realm": ""
+  }
+}

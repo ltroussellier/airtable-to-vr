@@ -1,0 +1,141 @@
+{
+  "record_id": "recDaoH9s19P9J0d0",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "AERmonZ.bry",
+    "Link to Ranking": [
+      "recADJ6lvDM356irG"
+    ],
+    "Physical Parameter": [
+      "rectWMc3HX59KfPqm"
+    ],
+    "Title": "Total Inorganic Bromine Volume Mixing Ratio",
+    "Description": "Total family (the sum of all appropriate species in the model) ; list the species in the netCDF header, e.g. Bry = Br + BrO + HOBr + HBr + BrONO2 + BrCl Definition: Total inorganic bromine (e.g., HBr and inorganic bromine oxides and radicals (e.g., BrO, atomic bromine (Br), bromine nitrate (BrONO2)) resulting from degradation of bromine-containing organicsource gases (halons, methyl bromide, VSLS), and natural inorganic bromine sources (e.g., volcanoes, sea salt, and other aerosols) add comment attribute with detailed description about how the model calculates these fields\n",
+    "Spatial Shape": [
+      "recfH2nZZ0YU1uYGV"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recoZsVSYMBjtXJwL"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "fda68dc6-96ec-11e6-b81e-c9e268aff03a",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: mean time: mean CMIP7:longitude: time: mean where air,\n",
+    "Table Section (CMIP6)": "aerzonal-vert",
+    "Provenance": "AERmonZ ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recNbFBsQpWnoQus8"
+    ],
+    "CMIP7 Variable Groups": [
+      "recmKrkY9VLnej3A7",
+      "recFsfKF8M3Yxv8yv"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 180,
+    "Vertical Dimension": 39,
+    "Size": 0.8423999999999999,
+    "Modelling Realm - Primary": [
+      "recGgxfgkwvaQoyro"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1295
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "rect4VEoDS7M6L6wy"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recfnBdnHCtjUDqSg",
+      "recLU7XodWnZzGAAf"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recoO9MyZyOPk3vT8",
+      "rec2bttx8QyJR1bOC",
+      "rec2ZdtcLrT5CqSeX",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec2ZdtcLrT5CqSeX",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "mol mol-1"
+    ],
+    "List of Experiments": [
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rechPHt28EovWSZ1A",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recixNj3P46BURPuZ",
+      "recneeglnOfEBbcEx",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recm5z2AQBFUz3KGb",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "recX1h4cJFpESOUYk",
+      "rec5t5Ltu53ikzSK5",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "aerosol.mon.bry_tavg-p39-hy-air",
+    "Branded Variable Name": "bry_tavg-p39-hy-air",
+    "Dimensions": "latitude, plev39, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "rect4VEoDS7M6L6wy",
+    "variable_root_name": "bry",
+    "units": "",
+    "realm": "recggxfgkwvaqoyro"
+  }
+}

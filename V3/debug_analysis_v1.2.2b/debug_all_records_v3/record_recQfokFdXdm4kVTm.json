@@ -1,0 +1,91 @@
+{
+  "record_id": "recQfokFdXdm4kVTm",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.expc",
+    "Min Rank": "110",
+    "Physical Parameter": [
+      "rechRRC1pzSFXZqui"
+    ],
+    "CF Standard Name (from MIP Variables)": "sinking_mole_flux_of_particulate_organic_matter_expressed_as_carbon_in_sea_water",
+    "Title": "Downward Flux of Particulate Organic Carbon",
+    "Description": "Downward flux of particulate organic carbon\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Those who wish to record vertical velocities and vertical fluxes on ocean half-levels may do so. If using CMOR3 you will be required to specify artificial bounds (e.g. located at full model levels) to avoid an error exit.\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "down",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "C4MIP",
+      "CMIP5"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "DCPP"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP"
+    ],
+    "CMIP7 Variable Groups": "DCPP_Wider, ocean_carbon_cycle_tier1, marine_bgc_carbon_sink",
+    "Rank by File Count": "498",
+    "Rank by Volume": "110",
+    "Rank by Submissions": "727",
+    "UID": "baa00ed2-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recxQ2wWiz2zkWDuz"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 410.4,
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.expc.tavg-l-hxy-sea.mon.GLB",
+    "Table Section (CMIP6)": "Omon_3d",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes, Constructing a Global Carbon Budget, Benchmarking and Attributing Changes to Global Carbon and other Biogeochemical Cycles, Changes in marine biogeochemical cycles and ecosystem processes",
+    "Experiment Groups (from Opportunity)": "dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps, fast-track, historical, scenarios, fast-track, historical, scenarios, historical, scenarios, picontrol, scenarios_extensions-low-medium-high",
+    "List of Experiments": "dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, scen7-hc-ext, scen7-mc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-lc-ext",
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "expc_tavg-l-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "expc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sinking_mole_flux_of_particulate_organic_matter_expressed_as_carbon_in_sea_water",
+    "variable_root_name": "expc",
+    "units": "",
+    "realm": ""
+  }
+}

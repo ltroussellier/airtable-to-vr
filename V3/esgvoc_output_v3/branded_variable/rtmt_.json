@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "rtmt_",
+  "type": "branded_variable",
+  "drs_name": "rtmt_",
+  "cf_standard_name": "net_downward_radiative_flux_at_top_of_atmosphere_model",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "rtmt",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "i.e., at the top of that portion of the atmosphere where dynamics are explicitly treated by the model. This is reported only if it differs from the net downward radiative flux at the top of the atmosphere.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time1"
+  ],
+  "cell_methods": "recLPFxYCEJjiqxpU",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "CF3hr.rtmt",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

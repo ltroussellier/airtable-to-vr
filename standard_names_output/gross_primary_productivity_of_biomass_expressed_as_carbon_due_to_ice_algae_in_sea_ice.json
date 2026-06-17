@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "gross_primary_productivity_of_biomass_expressed_as_carbon_due_to_ice_algae_in_sea_ice": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "sigpp": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-si": {
+              "brand_description": "Change in ice algal carbon mass due to photosynthesis per sea ice unit area per unit time.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sea_ice (mask=siconc)",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "si",
+              "realm": "ocnbgchem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

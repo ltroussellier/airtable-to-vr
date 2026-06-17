@@ -1,0 +1,86 @@
+{
+  "record_id": "rec2kgkIGeXucZXFq",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.pfull",
+    "Min Rank": "444",
+    "Physical Parameter": [
+      "recYQlEXcfpug8baO"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_pressure",
+    "Title": "Pressure at Model Full-Levels",
+    "Description": "Air pressure on model levels\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckCAe99sVsEpuTK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "provide this field for models in which the pressure cannot be calculated from the vertical coordinate information stored already for each variable.  Thus, the pressures are needed for height or theta-coordinate models, for example, but not sigma- or eta-coordinate models.\n\nCHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CF3hr ((isd.003))",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CFMIP"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "RFMIP"
+    ],
+    "CMIP7 Variable Groups": "cfmip_3hr, clouds_basic_instantaneous",
+    "Rank by File Count": "1506",
+    "Rank by Volume": "444",
+    "Rank by Submissions": "1463",
+    "UID": "bab329c2-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "rec4v9OySc6A9Gfqz"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 119836.79999999999,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "atmos.pfull.tpt-l-hxy-u.3hr.GLB",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, radiation & precipitation\"",
+    "Experiment Groups (from Opportunity)": "historical, scenarios",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, alevel, time1",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "pfull_tpt-l-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "pfull"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_pressure",
+    "variable_root_name": "pfull",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "mole_fraction_of_hydroperoxyl_radical_in_air": {
+      "units": "mol mol-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "ho2": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p39-hy-air": {
+              "brand_description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.  The chemical formula of hydroperoxyl radical is HO2.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "latitude",
+                "plev39",
+                "time"
+              ],
+              "cell_methods": "longitude: time: mean where air",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p39",
+              "horizontal_label": "hy",
+              "area_label": "air",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

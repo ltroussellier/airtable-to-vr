@@ -1,0 +1,56 @@
+{
+  "standard_name": {
+    "wind_speed_of_gust": {
+      "units": "m s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "wsgmax100m": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmax-h100m-hxy-u": {
+              "brand_description": "Wind speed gust maximum at 100m above surface\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height100m"
+              ],
+              "cell_methods": "area: mean time: maximum",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tmax",
+              "vertical_label": "h100m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "wsgmax10m": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmax-h10m-hxy-u": {
+              "brand_description": "Wind speed gust maximum at 10m above surface\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height10m"
+              ],
+              "cell_methods": "area: mean time: maximum",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tmax",
+              "vertical_label": "h10m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

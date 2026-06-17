@@ -1,0 +1,148 @@
+{
+  "standard_name": {
+    "specific_humidity": {
+      "units": "1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "hus": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "Specific humidity is the mass fraction of water vapor in (moist) air.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hus7h": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-p7h-hxy-air": {
+              "brand_description": "Extra levels - 925, 700, 600, 300, 50\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev7h",
+                "time1"
+              ],
+              "cell_methods": "area: mean where air time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "p7h",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "huss": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h2m-hxy-u": {
+              "brand_description": "Near-surface (usually, 2 meter) specific humidity.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "husSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p19-hxy-u": {
+              "brand_description": "Specific humidity is the mass fraction of water vapor in (moist) air.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time"
+              ],
+              "cell_methods": "time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hus6": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-p6-hxy-air": {
+              "brand_description": "Specific humidity on 6 pressure levels in the lower troposphere\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev6",
+                "time1"
+              ],
+              "cell_methods": "area: mean where air time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "p6",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hussSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h2m-hxy-u": {
+              "brand_description": "Near-surface (usually, 2 meter) specific humidity.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

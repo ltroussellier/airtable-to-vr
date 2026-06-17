@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "land_ice_basal_drag": {
+      "units": "Pa",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "strbasemag": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-is": {
+              "brand_description": "Magnitude of basal drag at land ice base\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where ice_sheet",
+              "cell_measures": "area: areacellg",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "is",
+              "realm": "landice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

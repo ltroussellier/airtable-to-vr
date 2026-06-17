@@ -1,0 +1,75 @@
+{
+  "record_id": "recB6vJvSWkpyVz5E",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oclim.dispkexyfo",
+    "Min Rank": "1593",
+    "Physical Parameter": [
+      "recIWCzZaaJMUQg6N"
+    ],
+    "CF Standard Name (from MIP Variables)": "ocean_kinetic_energy_dissipation_per_unit_area_due_to_xy_friction",
+    "Title": "Ocean Kinetic Energy Dissipation per Unit Area Due to XY Friction",
+    "Description": "Depth integrated impacts on kinetic energy arising from lateral frictional dissipation associated with Laplacian and/or biharmonic viscosity. For CMIP5, this diagnostic was 3d, whereas the CMIP6 depth integrated diagnostic is sufficient for many purposes and reduces archive requirements.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recoYVnixKA3seVcC"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec3ufFr1BKCMhQP4"
+    ],
+    "Processing Note": "3-d time dependent field\n\nCHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:monC CMIP7:mon, CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: mean within years time: mean over years CMIP7:area: mean where sea time: mean within years time: mean over years,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n",
+    "Provenance": "Oclim ((isd.003))",
+    "Temporal Shape": [
+      "recLkfM3DEviZi55e"
+    ],
+    "Cell Methods": [
+      "recnSauaAzN5AcbyB"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CMIP5"
+    ],
+    "Rank by File Count": "1593",
+    "Rank by Volume": "1778",
+    "Rank by Submissions": "1599",
+    "UID": "baabf9b8-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recIrvyBzdTTZgODa"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 41.04,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean.dispkexyfo..mon.",
+    "Conditional": true,
+    "Temporal Sampling Rate": "12",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time2",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "dispkexyfo"
+  },
+  "resolved_data": {
+    "cf_standard_name": "ocean_kinetic_energy_dissipation_per_unit_area_due_to_xy_friction",
+    "variable_root_name": "dispkexyfo",
+    "units": "",
+    "realm": ""
+  }
+}

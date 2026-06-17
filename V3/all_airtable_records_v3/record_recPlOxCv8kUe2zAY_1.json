@@ -1,0 +1,73 @@
+{
+  "record_id": "recPlOxCv8kUe2zAY",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.prveg",
+    "Min Rank": "1295",
+    "Physical Parameter": [
+      "recr9x7ojlmslOHSj"
+    ],
+    "CF Standard Name (from MIP Variables)": "precipitation_flux_onto_canopy",
+    "Title": "Precipitation onto Canopy",
+    "Description": "precipitation\\_flux\\_onto\\_canopy\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LS3MIP [LWday]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "LS3MIP"
+    ],
+    "Rank by File Count": "1728",
+    "Rank by Volume": "1416",
+    "Rank by Submissions": "1295",
+    "UID": "d2280e84-4a9f-11e6-b84e-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "rec70pLhZYEAJdr53"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "land.prveg..day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "prveg"
+  },
+  "resolved_data": {
+    "cf_standard_name": "precipitation_flux_onto_canopy",
+    "variable_root_name": "prveg",
+    "units": "",
+    "realm": ""
+  }
+}

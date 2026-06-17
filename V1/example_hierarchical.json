@@ -1,0 +1,125 @@
+{
+  "standard_name": {
+    "air_temperature": {
+      "units": "K",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "ta": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p19-hxy-air": {
+              "brand_description": "Air temperature on 19 pressure levels",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time"
+              ],
+              "cell_methods": "time: mean",
+              "cell_measures": "",
+              "history": "",
+              "temporal_label": "tavg",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            },
+            "tpt-p19-hxy-air": {
+              "brand_description": "Air temperature point values on 19 pressure levels",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time"
+              ],
+              "cell_methods": "",
+              "cell_measures": "",
+              "history": "",
+              "temporal_label": "tpt",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "tas": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h2m-hxy-u": {
+              "brand_description": "Temperature at surface",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "",
+              "history": "",
+              "temporal_label": "tavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "tasmax": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tstat-h2m-hxy-u": {
+              "brand_description": "Maximum temperature at surface",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: time: maximum",
+              "cell_measures": "",
+              "history": "",
+              "temporal_label": "tstat",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    },
+    "cloud_area_fraction": {
+      "units": "1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "clt": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-z0-hxy-x": {
+              "brand_description": "Total cloud fraction",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "",
+              "history": "",
+              "temporal_label": "tavg",
+              "vertical_label": "z0",
+              "horizontal_label": "hxy",
+              "area_label": "x",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

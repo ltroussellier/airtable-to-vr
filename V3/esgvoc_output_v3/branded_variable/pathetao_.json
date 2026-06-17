@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "pathetao_",
+  "type": "branded_variable",
+  "drs_name": "pathetao_",
+  "cf_standard_name": "sea_water_added_potential_temperature",
+  "cf_units": "degC",
+  "cf_sn_status": "approved",
+  "variable_root_name": "pathetao",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "The quantity with standard name sea\\_water\\_added\\_potential\\_temperature is a passive tracer in an ocean model whose surface flux does not come from the atmosphere but is imposed externally upon the simulated climate system. The surface flux is expressed as a heat flux and converted to a passive tracer increment as if it were a heat flux being added to potential temperature. The passive tracer is transported within the ocean as if it were potential temperature. The passive tracer is zero in the control climate of the model. The passive tracer records added heat, as described for the CMIP6 FAFMIP experiment (doi:10.5194/gmd-9-3993-2016), following earlier ideas. Potential temperature is the temperature a parcel of air or sea water would have if moved adiabatically to sea level pressure.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevel",
+    "time"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "recxdGFHrfcEVyUXq",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.pathetao",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

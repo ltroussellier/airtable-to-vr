@@ -1,0 +1,98 @@
+{
+  "record_id": "recocEPvmdD4uRjne",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eyr.fracOutLut",
+    "Link to Ranking": [
+      "recDwYTJjZBPZNBCk"
+    ],
+    "Physical Parameter": [
+      "rectVi9gy1yvcg1pL"
+    ],
+    "Title": "Annual Gross Percentage of Land-Use Tile That Was Transferred into Other Land-Use Tiles",
+    "Description": "Cumulative percentage transitions over the year; note that percentage should be reported as percentage of atmospheric grid cell\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recZsZ8cC2E56EHLX"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recc8bqJ92peHil1C"
+    ],
+    "UID": "d22e4358-4a9f-11e6-b84e-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude landUse time CMIP7:longitude latitude time landUse,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LUMIP [Lyr_Lut]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "reckdSqfSQ3Bh3TaX"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rec4j2rYAWZCaBEo4"
+    ],
+    "Temporal Sampling Rate": 10,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 2.7359999999999998,
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      370
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "reci5kbc2narxBUWR"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "receF2hKrZpacvzmg"
+    ],
+    "CMIP7 Frequency": [
+      "recXiJRKz8CffdqG2"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec8NqodsUftAuRbk"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recOeF3Ac3jOkdt3S"
+    ],
+    "CMIP7 Compound Name": "land.yr.fracOutLut_tavg-u-hxy-u",
+    "Branded Variable Name": "fracOutLut_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, landUse, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "reci5kbc2narxBUWR",
+    "variable_root_name": "fracOutLut",
+    "units": "",
+    "realm": "recoltosnidfww9js"
+  }
+}

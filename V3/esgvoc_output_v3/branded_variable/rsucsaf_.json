@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "rsucsaf_",
+  "type": "branded_variable",
+  "drs_name": "rsucsaf_",
+  "cf_standard_name": "upwelling_shortwave_flux_in_air_assuming_clear_sky_and_no_aerosol",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "rsucsaf",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Calculated in the absence of aerosols and clouds (following Ghan). This requires a double-call in the radiation code with precisely the same meteorology.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "alevhalf",
+    "time1"
+  ],
+  "cell_methods": "recLPFxYCEJjiqxpU",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "E3hrPt.rsucsaf",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

@@ -1,0 +1,76 @@
+{
+  "record_id": "recQkBgHHHEYohO1N",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.rtmt",
+    "Min Rank": "1681",
+    "Physical Parameter": [
+      "recBfpvtgRu4Njc7j"
+    ],
+    "CF Standard Name (from MIP Variables)": "net_downward_radiative_flux_at_top_of_atmosphere_model",
+    "Title": "Net Downward Radiative Flux at Top of Model",
+    "Description": "i.e., at the top of that portion of the atmosphere where dynamics are explicitly treated by the model. This is reported only if it differs from the net downward radiative flux at the top of the atmosphere.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckCAe99sVsEpuTK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "down",
+    "Provenance": "CFMIP (CMIP5)",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "cfmip_3hr",
+    "Rank by File Count": "1810",
+    "Rank by Volume": "1761",
+    "Rank by Submissions": "1681",
+    "UID": "edbcf236-4b7f-11e7-903f-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "rec8E1e2aCSaMGBC9"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "atmos.rtmt..3hr.",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "rtmt"
+  },
+  "resolved_data": {
+    "cf_standard_name": "net_downward_radiative_flux_at_top_of_atmosphere_model",
+    "variable_root_name": "rtmt",
+    "units": "",
+    "realm": ""
+  }
+}

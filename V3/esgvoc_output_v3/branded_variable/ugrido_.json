@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "ugrido_",
+  "type": "branded_variable",
+  "drs_name": "ugrido_",
+  "cf_standard_name": "longitude",
+  "cf_units": "",
+  "cf_sn_status": "approved",
+  "variable_root_name": "ugrido",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Provide for models with unstructured grids only\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevhalf"
+  ],
+  "cell_methods": "recTDdIgvBP9Nno7Z",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Ofx.ugrido",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

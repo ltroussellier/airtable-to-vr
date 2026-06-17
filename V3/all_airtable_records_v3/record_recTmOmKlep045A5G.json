@@ -1,0 +1,70 @@
+{
+  "record_id": "recTmOmKlep045A5G",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Odec.sfriver",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "rec0Ke6Mp9iSvOh3k"
+    ],
+    "CF Standard Name (from MIP Variables)": "salt_flux_into_sea_water_from_rivers",
+    "Title": "Salt Flux into Sea Water from Rivers",
+    "Description": "This field is physical, and it arises when rivers carry a nonzero salt content.  Often this is zero, with rivers assumed to be fresh.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8V3mckONBDqVvp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectHjXyV1w1WxoU0"
+    ],
+    "Processing Note": "Report on native horizontal grid as well as mapped onto sphere.\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Odec ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "UID": "47960e88-bb0b-11e6-8316-5980f7b176d1",
+    "CMIP7 Frequency": [
+      "recL1Cc1KX7qeYwxD"
+    ],
+    "Link to Ranking": [
+      "recUYJe4h0RgUTeBG"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.0684,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocean.sfriver..dec.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "sfriver"
+  },
+  "resolved_data": {
+    "cf_standard_name": "salt_flux_into_sea_water_from_rivers",
+    "variable_root_name": "sfriver",
+    "units": "",
+    "realm": ""
+  }
+}

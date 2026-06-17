@@ -1,0 +1,118 @@
+{
+  "record_id": "recfbwCxHxeQyueBu",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['rec0d6s6mVK3vFoSX'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.tauv",
+    "Link to Ranking": [
+      "reczXgcPt24Fm9stz"
+    ],
+    "Physical Parameter": [
+      "rec61tz56exlLN78W"
+    ],
+    "Title": "Surface Downward Northward Wind Stress",
+    "Description": "surface, now requesting daily output.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec47TIBdGAR3Escu"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "8b981340-4a5b-11e6-9cd2-ac72891c3257",
+    "Processing Note": "\n",
+    "Positive Direction": "down",
+    "Provenance": "DynVarMIP [DYVR_daily_c]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rec1DPmxjBGEN2YJS",
+      "recFcTGKr8HoWULCb"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 249.66,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      175
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "rec0d6s6mVK3vFoSX"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "reck8ztzUawHQbDYk",
+      "recn1rC6sW5Csbs2I"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recFK0Tvw8OHhMJxi",
+      "recNMLreoG32AhWBZ",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWuMKsEfq0KB5LR",
+      "recfeVhcZ8FlYopdO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recm5z2AQBFUz3KGb",
+      "recYIKwPXy28RI0Sm",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "recg41XRjGaoRQong",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recX1h4cJFpESOUYk",
+      "recBl38sIXE3wAI3M",
+      "recAWXufdKC343bDO",
+      "recKla8fYlWsDnBJP",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo",
+      "recDcKFju6I6iEzcf",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recP7YWtQUBr4KNze",
+      "recNpgT1Xs4RKNRhp",
+      "recqMfKUXIzEFqEkn"
+    ],
+    "CMIP7 Compound Name": "atmos.day.tauv_tavg-u-hxy-u",
+    "Branded Variable Name": "tauv_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {}
+}

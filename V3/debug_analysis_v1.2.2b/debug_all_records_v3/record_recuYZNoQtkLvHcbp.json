@@ -1,0 +1,81 @@
+{
+  "record_id": "recuYZNoQtkLvHcbp",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.hussLut",
+    "Min Rank": "1069",
+    "Physical Parameter": [
+      "reczAsdg0aW2dHIC7"
+    ],
+    "CF Standard Name (from MIP Variables)": "specific_humidity",
+    "Title": "Near-Surface Specific Humidity on Land-Use Tile",
+    "Description": "Normally, the specific humidity should be reported at the 2 meter height\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "recVCnmShdwvU82wX"
+    ],
+    "Coordinates": [
+      "rec7wqN9JO80dJLik"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude landUse time height2m CMIP7:longitude latitude time landUse height2m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LUMIP [Lmon_Lut]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec21IG54SX56WBv8"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LUMIP"
+    ],
+    "Rank by File Count": "1212",
+    "Rank by Volume": "1284",
+    "Rank by Submissions": "1069",
+    "UID": "d22db992-4a9f-11e6-b84e-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec6zCTMsiX2ZUYu7"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 32.832,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "CMIP7 Compound Name": "land...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, landUse, time, height2m",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "specific_humidity",
+    "variable_root_name": "hussLut",
+    "units": "",
+    "realm": ""
+  }
+}

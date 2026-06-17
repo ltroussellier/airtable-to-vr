@@ -1,0 +1,116 @@
+{
+  "record_id": "rec2nSXH3DccalnaG",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "LImon.pflw",
+    "Link to Ranking": [
+      "reczvWF6NymNdFYDH"
+    ],
+    "Physical Parameter": [
+      "rec6hiZiAs8al0YLy"
+    ],
+    "Title": "Liquid Water Content of Permafrost Layer",
+    "Description": "\"where land over land\", i.e., this is the total mass of liquid water contained within the permafrost layer within the land portion of a grid cell divided by the area of the land portion of the cell.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recZcwyt1tZ22hvbQ"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "bab323d2-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Modeling Realm - CMIP6:land, landIce CMIP7:land, ocean,\n",
+    "Provenance": "LImon ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec4nLyaEUpcNukJq"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recojiPuAdpx3WiK7"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "Modelling Realm - Primary": [
+      "reciCWqLml00LpGnx"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1765
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recbX0FBWjzH0ogPP"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recYaNAHiulrErmds"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec5rAW3WG7TiUlRi",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "recyhfY0ZGSQAyn31",
+      "recjrzMehzdymLm48",
+      "rec1fDORUcK28AlND"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "List of Experiments": [
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recVGmI4EegTUm3hV",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recbdb8eObdaUhd7i",
+      "rec52AA5TGjkONwsH"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modelling Realm - Secondary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "CMIP7 Compound Name": "landIce.mon.pflw_tavg-u-hxy-lnd",
+    "Branded Variable Name": "pflw_tavg-u-hxy-lnd",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recbX0FBWjzH0ogPP",
+    "variable_root_name": "pflw",
+    "units": "",
+    "realm": "recicwqlml00lpgnx"
+  }
+}

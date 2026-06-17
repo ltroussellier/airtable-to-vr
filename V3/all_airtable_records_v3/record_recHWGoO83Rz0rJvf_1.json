@@ -1,0 +1,78 @@
+{
+  "record_id": "recHWGoO83Rz0rJvf",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.hfsifrazil2d",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recOKD3zroTamiXr8"
+    ],
+    "CF Standard Name (from MIP Variables)": "heat_flux_into_sea_water_due_to_freezing_of_frazil_ice",
+    "Title": "Heat Flux into Sea Water Due to Frazil Ice Formation",
+    "Description": "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics. The specification of a physical process by the phrase due\\_to\\_process means that the quantity named is a single term in a sum of terms which together compose the general quantity named by omitting the phrase. \"Frazil\" consists of needle like crystals of ice, typically between three and four millimeters in diameter, which form as sea water begins to freeze. Salt is expelled during the freezing process and frazil ice consists of nearly pure fresh water.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "If only the vertically integrated heat flux is available, report as this 2-d field; otherwise hfsifrazil should be used.\nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:ocean, seaIce CMIP7:ocean, CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5",
+      "DAMIP",
+      "PMIP"
+    ],
+    "UID": "baa69504-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recmEe26xb5fslhrr"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modeling Realm - Secondary": [
+      "recLgOItHueLmo9Qh"
+    ],
+    "CMIP7 Compound Name": "ocean...mon.",
+    "Conditional": true,
+    "Table Section (CMIP6)": "Omon_oth",
+    "Disambiguation": "2d",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "heat_flux_into_sea_water_due_to_freezing_of_frazil_ice",
+    "variable_root_name": "hfsifrazil2d",
+    "units": "",
+    "realm": ""
+  }
+}

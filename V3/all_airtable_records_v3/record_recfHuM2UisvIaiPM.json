@@ -1,0 +1,89 @@
+{
+  "record_id": "recfHuM2UisvIaiPM",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oyr.opottemptend",
+    "Min Rank": "588",
+    "Physical Parameter": [
+      "recOx1O2DWEjoXj2H"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_sea_water_potential_temperature_expressed_as_heat_content",
+    "Title": "Tendency of Sea Water Potential Temperature Expressed as Heat Content",
+    "Description": "Tendency of heat content for a grid cell from all processes. Reported only for models that use potential temperature as prognostic field.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec4iDxAbcIUCK2qe"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recLkCHAP4sz4DjdD"
+    ],
+    "Processing Note": "Report on native horizontal grid. Online mapping to depth/pressure vertical grid if depth or pressure are not native.\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Oyr ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Comments": [
+      "recLi3Dsi3FEHdL7f"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CMIP5"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "FAFMIP"
+    ],
+    "CMIP7 Variable Groups": "paleo_ocean_3D",
+    "Rank by File Count": "928",
+    "Rank by Volume": "588",
+    "Rank by Submissions": "593",
+    "UID": "baa42c60-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "rec4GGEnSqqumlFt5"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 34.199999999999996,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "ocean.opottemptend.tavg-l-hxy-sea.yr.GLB",
+    "Table Section (CMIP6)": "Oyr_3dtr",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Paleoclimate Research at the Interface between Past, Present, and Future\"",
+    "Experiment Groups (from Opportunity)": "scenarios, pmip, historical, picontrol, scenarios_extensions",
+    "List of Experiments": "scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, abrupt-127k, 1pctCO2, abrupt-0p5CO2, abrupt-2xCO2, abrupt-4xCO2, esm-hist, esm-piControl, historical, piControl, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, scen7-hc-ext-os, scen7-vlloc-ext, scen7-vlhoc-ext, esm-scen7-hc-ext-os, esm-scen7-vlloc-ext, esm-scen7-vlhoc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext",
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "opottemptend_tavg-l-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "opottemptend"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_sea_water_potential_temperature_expressed_as_heat_content",
+    "variable_root_name": "opottemptend",
+    "units": "",
+    "realm": ""
+  }
+}

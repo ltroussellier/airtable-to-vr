@@ -1,0 +1,73 @@
+{
+  "record_id": "recPjajX3kZM9oIXC",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrLev.pfull",
+    "Min Rank": "155",
+    "Physical Parameter": [
+      "recYQlEXcfpug8baO"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_pressure",
+    "Title": "Pressure at Model Full-Levels",
+    "Description": "Air Pressure (required only if pressure on model levels cannot be derived from other fields, e.g. for a non-hydrostatic model)\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec6BjQ8U0UndjZMd"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rechKRUz4jAswJ6Vd"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:6hrPt CMIP7:6hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "PMIP [PMIP-6hr]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "PMIP"
+    ],
+    "Rank by File Count": "1287",
+    "Rank by Volume": "155",
+    "Rank by Submissions": "1230",
+    "UID": "d237b082-4a9f-11e6-b84e-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Link to Ranking": [
+      "recgdVTRekZUWXoFB"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 59918.399999999994,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "atmos.pfull..6hr.",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevel, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "pfull"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_pressure",
+    "variable_root_name": "pfull",
+    "units": "",
+    "realm": ""
+  }
+}

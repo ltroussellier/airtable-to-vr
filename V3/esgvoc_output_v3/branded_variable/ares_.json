@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "ares_",
+  "type": "branded_variable",
+  "drs_name": "ares_",
+  "cf_standard_name": "aerodynamic_resistance",
+  "cf_units": "s m-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "ares",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "aerodynamic\\_resistance\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recK5h5qF1LqdRUw4",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Eday.ares",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

@@ -1,0 +1,75 @@
+{
+  "record_id": "rec6Rw9NoMqyd8rst",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "SImon.sisnmasss",
+    "Physical Parameter": [
+      "recDbBfAHFUonD5xp"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_snow_mass",
+    "Title": "Snow Mass on Sea Ice South",
+    "Description": "Total integrated mass of snow on sea ice in the Southern Hemisphere.\n",
+    "Spatial Shape": [
+      "recoDb6p8Qjm7VaLZ"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recLgOItHueLmo9Qh"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recwnM4lTIKq2LtSn"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recqWEXhWFUIsemZh"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "In progress",
+    "Cross-thematic group review comment": "TL: harmonise description",
+    "CMIP7 Variable Groups": "seaice_global_monthly_basic, paleo_cryosphere_high_priority",
+    "UID": "83bbfb20-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-15T12:13:44.000Z",
+    "Size": 0.00011999999999999999,
+    "Units (from Physical Parameter)": [
+      "kg"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "seaIce.sisnmass.tavg-u-hm-u.mon.SH",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "1",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Sea Ice Changes, Drivers and Impacts\", \"Paleoclimate Research at the Interface between Past, Present, and Future\"",
+    "Experiment Groups (from Opportunity)": "deck, fast-track, scenarios, scenarios_extensions, scenarios, pmip, historical, picontrol, scenarios_extensions",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, scen7-hc-ext, scen7-hc-ext-os, scen7-vlloc-ext, scen7-vlhoc-ext, esm-scen7-hc-ext-os, esm-scen7-vlloc-ext, esm-scen7-vlhoc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, abrupt-127k, 1pctCO2, abrupt-0p5CO2, abrupt-2xCO2, abrupt-4xCO2, esm-hist, esm-piControl, historical, piControl, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, scen7-hc-ext-os, scen7-vlloc-ext, scen7-vlhoc-ext, esm-scen7-hc-ext-os, esm-scen7-vlloc-ext, esm-scen7-vlhoc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext",
+    "Dimensions": "time",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/69",
+    "Status": "New",
+    "Branded Variable Name": "sisnmass_tavg-u-hm-u",
+    "Region": "SH",
+    "variableRootDD (from Physical Parameter)": "sisnmass"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_snow_mass",
+    "variable_root_name": "sisnmasss",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "record_id": "recwRMwg9niE4gAhP",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFmon.smc",
+    "Link to Ranking": [
+      "rece6OZvAFI5GCfOC"
+    ],
+    "Physical Parameter": [
+      "recqyqZb3x8xRhl8k"
+    ],
+    "Title": "Shallow Convective Mass Flux",
+    "Description": "The net mass flux represents the difference between the updraft and downdraft components.  For models with a distinct shallow convection scheme, this is calculated as convective mass flux divided by the area of the whole grid cell (not just the area of the cloud).\n",
+    "Spatial Shape": [
+      "recOieih8cPZEjBPo"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recZL4DpeNb2TO6Q8"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "bab7bdf2-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "Report on model half-levels (i.e., model layer bounds and not standard pressures).\n",
+    "Table Section (CMIP6)": "CFmon_3dstd",
+    "Positive Direction": "up",
+    "Provenance": "CFmon ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recKiqsvydRyg1BkW"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 492.47999999999996,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      674
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "reci5XB7dKaLEDgJS"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.mon.smc_tavg-l-hxy-u",
+    "Branded Variable Name": "smc_tavg-l-hxy-u",
+    "Dimensions": "longitude, latitude, alevhalf, time"
+  },
+  "resolved_data": {}
+}

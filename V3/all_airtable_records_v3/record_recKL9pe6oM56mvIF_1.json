@@ -1,0 +1,85 @@
+{
+  "record_id": "recKL9pe6oM56mvIF",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.aragos",
+    "Min Rank": "1348",
+    "Physical Parameter": [
+      "recU3lrkXBHzDdoVv"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_concentration_of_aragonite_expressed_as_carbon_in_sea_water",
+    "Title": "Surface Aragonite Concentration",
+    "Description": "sum of particulate aragonite components (e.g. Phytoplankton, Detrital, etc.)\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time CMIP7:longitude latitude time depth0m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-3 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5"
+    ],
+    "CMIP7 Variable Groups": "ocean_acidification_oxygen_extremes",
+    "Rank by File Count": "1348",
+    "Rank by Volume": "1489",
+    "Rank by Submissions": "1765",
+    "UID": "c9181982-c5e8-11e6-84e6-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec6RdKzsR6HSNqdW"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "ocnBgchem.arag.tavg-u-hm-sea.mon.GLB",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Ocean Extremes",
+    "Experiment Groups (from Opportunity)": "deck, historical, dcpp, scenarios, fast-track, scenarios_extensions",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, esm-hist, historical, dcppB-forecast-cmip6, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, scen7-hc-ext, scen7-hc-ext-os, scen7-vlloc-ext, scen7-vlhoc-ext, esm-scen7-hc-ext-os, esm-scen7-vlloc-ext, esm-scen7-vlhoc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext",
+    "Dimensions": "longitude, latitude, time",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/65",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "arag_tavg-u-hm-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "arag"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_concentration_of_aragonite_expressed_as_carbon_in_sea_water",
+    "variable_root_name": "aragos",
+    "units": "",
+    "realm": ""
+  }
+}

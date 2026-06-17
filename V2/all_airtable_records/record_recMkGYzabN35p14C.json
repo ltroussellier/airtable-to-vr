@@ -1,0 +1,143 @@
+{
+  "record_id": "recMkGYzabN35p14C",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "AERday.sfo3max",
+    "Link to Ranking": [
+      "receZN1Br7t5ZXNXo"
+    ],
+    "Physical Parameter": [
+      "recHJfGKil8ooYkKZ"
+    ],
+    "Title": "Daily Maximum O3 Volume Mixing Ratio in Lowest Model Layer",
+    "Description": "maximum near-surface ozone  (add cell\\_methods attribute \"time: maximum\")\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recxWkazg5hWguu3t"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "fda754f4-96ec-11e6-b81e-c9e268aff03a",
+    "Table Section (CMIP6)": "AERday",
+    "Provenance": "AERday ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recXVLVIaFwAEQnhz"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recvpkxJA7NIW54gR",
+      "recnfvPWZhdolLEr0"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 249.66,
+    "Modelling Realm - Primary": [
+      "recGgxfgkwvaQoyro"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      802
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recGHvELSB69lSsUK"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rechmU1dLlfZSXfQ3",
+      "recNRYtuJMXlIsT4U"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rechgwj3pEAEYk2d1",
+      "recNMLreoG32AhWBZ",
+      "recoO9MyZyOPk3vT8",
+      "recFvMwjcm9rDYMni",
+      "rec2bttx8QyJR1bOC",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "recNMLreoG32AhWBZ",
+      "recj442sQIQCHd7mn",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "mol mol-1"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recDcKFju6I6iEzcf",
+      "recrhHOBltvyaRftK",
+      "rec70e9wFSgpTjTNZ",
+      "recnidgSM1zZkjBEd",
+      "recs2ygXVeAyQV91r",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rechPHt28EovWSZ1A",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "aerosol.day.sfo3max_tstat-u-hm-u",
+    "Branded Variable Name": "sfo3max_tstat-u-hm-u",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/73",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {}
+}

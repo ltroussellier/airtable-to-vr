@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "atmosphere_relative_vorticity": {
+      "units": "s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "rv850": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-850hPa-hxy-air": {
+              "brand_description": "Relative vorticity is the upward component of the vorticity vector i.e. the component which arises from horizontal velocity.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "p850"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "850hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "record_id": "reca5hubf5YOToB4M",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlev.prhmax",
+    "Min Rank": "675",
+    "Physical Parameter": [
+      "recDEH5s96JhTm4xo"
+    ],
+    "CF Standard Name (from MIP Variables)": "precipitation_flux",
+    "Title": "Maximum Hourly Precipitation Rate",
+    "Description": "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recpsnDjJLTeInpni"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectxxiQQwBXUszgx"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: mean within hours time: maximum over hours CMIP7:area: mean time: maximum,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n",
+    "Provenance": "DCPP [DCPP-6hr]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rechhy6KHmOcnIBFU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recti5HCQ8d3UmJqt"
+    ],
+    "Cross-thematic group review comment": "Adjusted to single level following email confirmation from Jon Robson [MJ]",
+    "Priority 3 (CMIP6 - OLD)": [
+      "DCPP"
+    ],
+    "CMIP7 Variable Groups": "DCPP_Wider",
+    "Rank by File Count": "1356",
+    "Rank by Volume": "675",
+    "Rank by Submissions": "1681",
+    "UID": "9104b268-267c-11e7-8933-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Link to Ranking": [
+      "recnL4GPSpYu3vcdW"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 998.64,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.prhmax.tstat-u-hxy-u.6hr.GLB",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes",
+    "Experiment Groups (from Opportunity)": "dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps",
+    "List of Experiments": "dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "prhmax_tstat-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "prhmax"
+  },
+  "resolved_data": {
+    "cf_standard_name": "precipitation_flux",
+    "variable_root_name": "prhmax",
+    "units": "",
+    "realm": ""
+  }
+}

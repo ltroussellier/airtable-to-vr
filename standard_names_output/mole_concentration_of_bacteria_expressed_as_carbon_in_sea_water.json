@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "mole_concentration_of_bacteria_expressed_as_carbon_in_sea_water": {
+      "units": "mol m-3",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "baccos": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ols-hxy-sea": {
+              "brand_description": "sum of bacterial carbon component concentrations\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "osurf"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ols",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

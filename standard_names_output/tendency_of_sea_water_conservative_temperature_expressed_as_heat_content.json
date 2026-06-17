@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "tendency_of_sea_water_conservative_temperature_expressed_as_heat_content": {
+      "units": "W m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "ocontemptend": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "Tendency of heat content for a grid cell from all processes. Reported only for models that use conservative temperature as prognostic field.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

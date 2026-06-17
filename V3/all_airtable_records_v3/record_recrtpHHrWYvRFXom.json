@@ -1,0 +1,67 @@
+{
+  "record_id": "recrtpHHrWYvRFXom",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.intppnano",
+    "Physical Parameter": [
+      "recWzTJ3owJA96DNT"
+    ],
+    "CF Standard Name (from MIP Variables)": "net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_nanophytoplankton",
+    "Title": "Net Primary Mole Productivity of Carbon by nanophytoplankton",
+    "Description": "Vertically integrated primary (organic carbon) production by the nanophytoplankton component alone\n",
+    "Spatial Shape": [
+      "reckvHBTLxjE66EtW"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recRcscycoMRHxCPV"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recSyjdrYoAr76Hdr"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "In progress",
+    "UID": "83bbfb82-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-15T16:38:39.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "ocnBgchem.intppnano..day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "variableRootDD (from Physical Parameter)": "intppnano"
+  },
+  "resolved_data": {
+    "cf_standard_name": "net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_nanophytoplankton",
+    "variable_root_name": "intppnano",
+    "units": "",
+    "realm": ""
+  }
+}

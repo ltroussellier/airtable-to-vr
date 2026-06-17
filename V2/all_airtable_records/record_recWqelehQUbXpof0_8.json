@@ -1,0 +1,203 @@
+{
+  "record_id": "recWqelehQUbXpof0",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlev.hurs",
+    "Link to Ranking": [
+      "rec5qv18KfpuRFdpo"
+    ],
+    "Physical Parameter": [
+      "recxwTAVYDq1SPooY"
+    ],
+    "Title": "Near-Surface Relative Humidity",
+    "Description": "The relative humidity with respect to liquid water for T> 0 C, and with respect to ice for T<0 C.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recwJwhBKjeVkP3cz"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recm7fjp0bz1Cr32r"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recbq2Z0ddzTV9x9V"
+    ],
+    "UID": "917b8532-267c-11e7-8933-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time height2m CMIP7:longitude latitude time  height2m,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "VIACSAB [viacsabExtra]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recdQYgNcbEU3xSKg"
+    ],
+    "Temporal Sampling Rate": 14600,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 998.64,
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      415
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recucXE4Epi3xtuE8"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "reckp5QBT7xPrbgyx",
+      "reco9qbxsf2x5mUYj",
+      "recTrbSUYI98e4UJ0",
+      "recn1rC6sW5Csbs2I"
+    ],
+    "CMIP7 Frequency": [
+      "recHDPtKNvCIl29Hn"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec2bttx8QyJR1bOC",
+      "recIo0rGo3G2sfJSM",
+      "rec2bttx8QyJR1bOC",
+      "rec2ZdtcLrT5CqSeX",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "reckVqaGVkZhEopvn",
+      "rec2bttx8QyJR1bOC",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec2ZdtcLrT5CqSeX",
+      "recIo0rGo3G2sfJSM",
+      "recNMLreoG32AhWBZ",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWuMKsEfq0KB5LR",
+      "recfeVhcZ8FlYopdO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recixNj3P46BURPuZ",
+      "recneeglnOfEBbcEx",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recm5z2AQBFUz3KGb",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "rechPHt28EovWSZ1A",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "recX1h4cJFpESOUYk",
+      "rec5t5Ltu53ikzSK5",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb",
+      "recqMfKUXIzEFqEkn",
+      "recP7YWtQUBr4KNze",
+      "recNpgT1Xs4RKNRhp",
+      "rec52AA5TGjkONwsH",
+      "recbdb8eObdaUhd7i",
+      "recXWqgfOUrCMO85O",
+      "rec4m8BfZR2Ltrvcj",
+      "recGYfDD24M0Ljju7",
+      "recnidgSM1zZkjBEd",
+      "recs2ygXVeAyQV91r",
+      "rec70e9wFSgpTjTNZ",
+      "recrhHOBltvyaRftK",
+      "rec0KRGZsNEruEeeC",
+      "recf0Y1yypl8cpDwp",
+      "recEMuumSu3TA2hCo",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recv0EY1gJNfmtiVk",
+      "recvmVtoQKim8YTIx",
+      "recrHmwJ1SrFxtBbc",
+      "recOmLZL8jjjrRFHm",
+      "rec7VEmDR78WOLlhL",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "recPHGA2AdpcR9hwk",
+      "recoH7846lX43Fmac",
+      "rec9tedzBYlyUO1Er",
+      "recqXYEkoZGOf9dPu",
+      "recheJNGJwlzpuEoI",
+      "rec3kXTVyI0KlDnk8",
+      "receoUUMyNbARKka6",
+      "recxaYLemeiUPcPtu",
+      "recC5Qf821y6eL7NE",
+      "recMiDomcvCFqHyju",
+      "recKx21Sm8b2R0Z56"
+    ],
+    "ESM-BCV 1.4": [
+      "recX8e4xJTxoJqqAF"
+    ],
+    "CMIP7 Compound Name": "atmos.6hr.hurs_tavg-h2m-hxy-u",
+    "Branded Variable Name": "hurs_tavg-h2m-hxy-u",
+    "Dimensions": "longitude, latitude, time, height2m"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recucXE4Epi3xtuE8",
+    "variable_root_name": "hurs",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: time: mean",
+    "cell_measures": "area: areacella"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "record_id": "recRCHk7NOPyXrjFL",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFday.hur700",
+    "Physical Parameter": [
+      "recFi468LvXQT5C42"
+    ],
+    "CF Standard Name (from MIP Variables)": "relative_humidity",
+    "Title": "Relative humidity at 700 hPa",
+    "Description": "Relative humidity at 700 hPa\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recptq4LRWqcqTm5Z"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recOo8PgsrU39GpXO"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Atmosphere"
+    ],
+    "Atmosphere author team review": "In progress",
+    "Cross-thematic group review comment": "CA: There is no information about are in Cell methods. Also description should be \"Relative Humidity\" Contacted Isla and it is mean to be \"area:mean time:mean\"",
+    "CMIP7 Variable Groups": "synoptic_systems_low_priority",
+    "UID": "83bbfbdd-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-13T15:15:42.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "CMIP7 Compound Name": "atmos.hur.tavg-700hPa-hxy-air.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "air_pressure"
+    ],
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Synoptic systems",
+    "Experiment Groups (from Opportunity)": "synoptic_systems_and_impacts, scenarios",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, historical, g7-1p5K-sai, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, time, p700",
+    "Status": "New",
+    "Branded Variable Name": "hur_tavg-700hPa-hxy-air",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "hur"
+  },
+  "resolved_data": {
+    "cf_standard_name": "relative_humidity",
+    "variable_root_name": "hur700",
+    "units": "",
+    "realm": ""
+  }
+}

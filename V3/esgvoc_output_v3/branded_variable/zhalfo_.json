@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "zhalfo_",
+  "type": "branded_variable",
+  "drs_name": "zhalfo_",
+  "cf_standard_name": "depth_below_geoid",
+  "cf_units": "m",
+  "cf_sn_status": "approved",
+  "variable_root_name": "zhalfo",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Depth below geoid\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevhalf",
+    "time"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Omon.zhalfo",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

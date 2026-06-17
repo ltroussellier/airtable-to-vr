@@ -1,0 +1,96 @@
+{
+  "record_id": "recvuP1br353Axt7R",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.hfrunoffds",
+    "Physical Parameter": [
+      "recGNwkZ1dJklWmRj"
+    ],
+    "Title": "Temperature Flux Due to Runoff Expressed as Heat Flux into Sea Water",
+    "Description": "Heat flux associated with liquid water which drains from land. It is calculated relative to the heat that would be transported by runoff water entering the sea at zero degrees Celsius.\n",
+    "Spatial Shape": [
+      "recObJ1uoCQRkTzeP"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recmwlUaA6JQhottA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recmaw0DVJIkehMe6"
+    ],
+    "UID": "83bbfc66-7f07-11ef-9308-b1dd71e64bec",
+    "Processing Note": "In general this should be reported as a function of depth, (i.e., it will be a function of the generic \"XYZ\" dimensions). Include enough depth levels to represent the non-zero values of this field everywhere on the globe. Report on native horizontal grid. If a function of depth, perform online remapping to depth or pressure, if not native vertical grid.\n",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recMww97ieDt3ijoy"
+    ],
+    "Cell Measures": [
+      "rect8r7Q7cnflaof7"
+    ],
+    "CMIP7 Variable Groups": [
+      "recMBZLFDwX5j8B74"
+    ],
+    "Temporal Sampling Rate": 29200,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 50,
+    "Size": 99864,
+    "Modelling Realm - Primary": [
+      "recF0DHd8AWyrVWWr"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recSoTjQs82Lbb3pg"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recVmxECIzI6ndWrN"
+    ],
+    "CMIP7 Frequency": [
+      "recnBLEvRzVlg0ZzR"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "ocean.3hr.hfrunoffds_tavg-l-hxy-sea",
+    "Branded Variable Name": "hfrunoffds_tavg-l-hxy-sea",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/70",
+    "Dimensions": "longitude, latitude, olevel, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recSoTjQs82Lbb3pg",
+    "variable_root_name": "hfrunoffds",
+    "units": "",
+    "realm": "ocean",
+    "cell_methods": "area: mean where sea time: mean",
+    "cell_measures": "area: areacello volume: volcello"
+  }
+}

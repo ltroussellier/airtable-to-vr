@@ -1,0 +1,55 @@
+{
+  "standard_name": {
+    "carbon_mass_content_of_forestry_and_agricultural_products": {
+      "units": "kg m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "cProductLut": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hxy-multi": {
+              "brand_description": "Anthropogenic pools associated with land use tiles into which harvests and cleared carbon are deposited before release into atmosphere PLUS any remaining anthropogenic pools that may be associated with lands which were converted into land use tiles during reported period. Examples of products include paper, cardboard, timber for construction, and crop harvest for food or fuel. Does NOT include residue which is deposited into soil or litter; end of year values (not annual mean).\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "landuse",
+                "time1"
+              ],
+              "cell_methods": "area: mean where sector time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "multi",
+              "realm": "land"
+            }
+          }
+        },
+        "cProduct": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "Carbon mass per unit area in that has been removed from the environment through  land use change.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where land time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "land"
+            }
+          }
+        }
+      }
+    }
+  }
+}

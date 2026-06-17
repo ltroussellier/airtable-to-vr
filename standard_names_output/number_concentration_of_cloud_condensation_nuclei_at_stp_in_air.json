@@ -1,0 +1,54 @@
+{
+  "standard_name": {
+    "number_concentration_of_cloud_condensation_nuclei_at_stp_in_air": {
+      "units": "m-3",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "ccnSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-ccl": {
+              "brand_description": "proposed name: number\\_concentration\\_of\\_ambient\\_aerosol\\_in\\_air\\_at\\_liquid\\_water\\_cloud\\_top\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where convective_cloud (mean over the portion of the cell containing liquid topped cloud, as seen from top of atmosphere)",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "ccl",
+              "realm": "aerosol"
+            }
+          }
+        },
+        "ccn": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-ccl": {
+              "brand_description": "proposed name: number\\_concentration\\_of\\_ambient\\_aerosol\\_in\\_air\\_at\\_liquid\\_water\\_cloud\\_top\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where convective_cloud (mean over the portion of the cell containing liquid topped cloud, as seen from top of atmosphere)",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "ccl",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

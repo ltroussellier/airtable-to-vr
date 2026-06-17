@@ -1,0 +1,55 @@
+{
+  "standard_name": {
+    "mole_fraction_of_sulfur_dioxide_in_air": {
+      "units": "mol mol-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "so2": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-h2m-hs-u": {
+              "brand_description": "This variable represents the instantaneous near surface so2 volume mixing ration at CF sites, sampled every 3 hours\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "site",
+                "time1",
+                "height2m"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "--MODEL",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "h2m",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        },
+        "so2South30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

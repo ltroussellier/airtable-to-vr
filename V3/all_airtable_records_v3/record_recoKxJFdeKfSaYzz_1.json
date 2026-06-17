@@ -1,0 +1,70 @@
+{
+  "record_id": "recoKxJFdeKfSaYzz",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "SIday.sichl",
+    "Physical Parameter": [
+      "recDV6V3ZOvB7q4F3"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_ice_mass_content_of_ice_algae_expressed_as_chlorophyll",
+    "Title": "Amount of Total Ice Algae Expressed as Chlorophyll in Sea Ice",
+    "Description": "Vertically-integrated content of Chl-a in ice algae, expressed as kg of Chl-a per square meter of sea ice.\n",
+    "Spatial Shape": [
+      "reckvHBTLxjE66EtW"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recmKqZKCyHHuUjCh"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "Note that SIMIP requests the area-weighted average for all intensive variables (i.e., variables that are not proportional to area fraction such as albedo, temperature, or heat flux). Hence, all time samples with non-zero sea-ice fraction are first multiplied by area fraction, then summed, and then divided by the sum of the area fractions. See Appendix C of Notz et al. (2016) for more detail.\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec6WpCn4CHN7jaHK"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "In progress",
+    "CMIP7 Variable Groups": "seaice_bgc_daily",
+    "UID": "83bbfb45-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-13T15:24:35.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "Modeling Realm - Secondary": [
+      "recLgOItHueLmo9Qh"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.sichl..day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "sichl"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_ice_mass_content_of_ice_algae_expressed_as_chlorophyll",
+    "variable_root_name": "sichl",
+    "units": "",
+    "realm": ""
+  }
+}

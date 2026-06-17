@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "zhalf_",
+  "type": "branded_variable",
+  "drs_name": "zhalf_",
+  "cf_standard_name": "height_above_reference_ellipsoid",
+  "cf_units": "m",
+  "cf_sn_status": "approved",
+  "variable_root_name": "zhalf",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "This is actual height above mean sea level, not geopotential height.  This is actual height above mean sea level, not geopotential height.  Includes both the top of the model atmosphere and surface levels.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "alevhalf",
+    "time1"
+  ],
+  "cell_methods": "recLPFxYCEJjiqxpU",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "CF3hr.zhalf",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

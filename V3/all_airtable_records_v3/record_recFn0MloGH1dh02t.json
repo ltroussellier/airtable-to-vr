@@ -1,0 +1,73 @@
+{
+  "record_id": "recFn0MloGH1dh02t",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Odec.agessc",
+    "Min Rank": "1540",
+    "Physical Parameter": [
+      "recUyjIlNEzPHizer"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_water_age_since_surface_contact",
+    "Title": "Sea Water Age Since Surface Contact",
+    "Description": "Time elapsed since water was last in surface layer of the ocean.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8V3mckONBDqVvp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectHjXyV1w1WxoU0"
+    ],
+    "Processing Note": "Report on native horizontal grid as well as on a spherical latitude/longitude grid. Online mapping to depth/pressure vertical grid if depth or pressure are not native.\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:yr CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Odec ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "Rank by File Count": "1691",
+    "Rank by Volume": "1540",
+    "Rank by Submissions": "1681",
+    "UID": "47959ea8-bb0b-11e6-8316-5980f7b176d1",
+    "CMIP7 Frequency": [
+      "recL1Cc1KX7qeYwxD"
+    ],
+    "Link to Ranking": [
+      "rechltMMS8cZH1uBc"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 3.42,
+    "Units (from Physical Parameter)": [
+      "yr"
+    ],
+    "CMIP7 Compound Name": "ocean.agessc..dec.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "agessc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_water_age_since_surface_contact",
+    "variable_root_name": "agessc",
+    "units": "",
+    "realm": ""
+  }
+}

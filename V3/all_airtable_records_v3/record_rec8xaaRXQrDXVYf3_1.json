@@ -1,0 +1,77 @@
+{
+  "record_id": "rec8xaaRXQrDXVYf3",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlevPt.snw",
+    "Min Rank": "956",
+    "Physical Parameter": [
+      "recMXPJmwDKgYxaGx"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_snow_amount",
+    "Title": "Surface Snow Amount",
+    "Description": "The mass of surface snow on the land portion of the grid cell divided by the land area in the grid cell; reported as missing where the land fraction is 0; excludes snow on vegetation canopy or on sea ice.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec5hM5nmOwUTOQdi"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recXhFyLStem4QvlA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rechKRUz4jAswJ6Vd"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:6hrPt CMIP7:6hr,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean where land time: point CMIP7:area: mean where land time: point, area: mean where land time: point copy,\n \nCHANGE SINCE CMIP6 in Modeling Realm - CMIP6:land, landIce CMIP7:land, ocean,\nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:landIce, land CMIP7:landIce, CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n",
+    "Provenance": "HighResMIP [6hrPlev_intense]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLrv8P2VHAbQkiO"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "HighResMIP"
+    ],
+    "Rank by File Count": "1239",
+    "Rank by Volume": "1116",
+    "Rank by Submissions": "956",
+    "UID": "8bb08740-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Link to Ranking": [
+      "recQ9qDdz5GNQKD7p"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 998.64,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modeling Realm - Secondary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP7 Compound Name": "landIce.snw..6hr.",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "snw"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_snow_amount",
+    "variable_root_name": "snw",
+    "units": "",
+    "realm": ""
+  }
+}

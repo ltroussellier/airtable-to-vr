@@ -1,0 +1,99 @@
+{
+  "record_id": "recS65xQ16q0kXTzz",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.aod550volso4",
+    "Physical Parameter": [
+      "recKF9NDkfbdPGQwW"
+    ],
+    "Title": "Monthly Aerosol Optical Depth at 550nm Due to Stratospheric Volcanic Aerosols",
+    "Description": "This is the monthly averaged aerosol optical thickness at 550 nm due to stratospheric volcanic sulphate aerosols\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "rectLUFJjHe9Y7Sg3"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rechG68ZcbaFKg2xH"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "83bbfbe2-7f07-11ef-9308-b1dd71e64bec",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recgsIgtqifsP4g2O"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "CF Standard Name (from Coordinates)": [
+      "radiation_wavelength"
+    ],
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recwLXwkNyKjuYCW4"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "reckoWsvbV2hnZeyG"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rechgwj3pEAEYk2d1"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "1E-09"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recYIKwPXy28RI0Sm",
+      "recDcKFju6I6iEzcf",
+      "reckZOdi51pd8FMH3",
+      "recg41XRjGaoRQong"
+    ],
+    "CMIP7 Compound Name": "atmos.mon.aod550volso4_tavg-u-hxy-u",
+    "Branded Variable Name": "aod550volso4_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, time, lambda550nm"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recwLXwkNyKjuYCW4",
+    "variable_root_name": "aod550volso4",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: time: mean",
+    "cell_measures": "area: areacella"
+  }
+}

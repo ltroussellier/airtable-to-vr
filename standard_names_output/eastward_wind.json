@@ -1,0 +1,240 @@
+{
+  "standard_name": {
+    "eastward_wind": {
+      "units": "m s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "ua": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-al-hxy-u": {
+              "brand_description": "Zonal wind (positive in a eastward direction).\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+              ],
+              "cell_methods": "area: mean time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "uaUTLS": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-p5u-hxy-air": {
+              "brand_description": "6 hourly instantaneous eastward wind at 5 pressure levels in the UTLS region (150, 175, 200, 225, and 250 hPa)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev5u",
+                "time1"
+              ],
+              "cell_methods": "area: mean where air time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "p5u",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "uas": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h10m-hxy-u": {
+              "brand_description": "Eastward component of the near-surface (usually, 10 meters)  wind\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height10m"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h10m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "ua7h": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-p7h-hxy-air": {
+              "brand_description": "Zonal wind (positive in a eastward direction).\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev7h",
+                "time1"
+              ],
+              "cell_methods": "area: mean where air time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "p7h",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "ua100m": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h100m-hxy-u": {
+              "brand_description": "Zonal wind (positive in a eastward direction) at 100m\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height100m"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h100m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "ua10": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-10hPa-hxy-air": {
+              "brand_description": "Zonal wind on the 10 hPa surface\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "p10"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "10hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "aerosol"
+            }
+          }
+        },
+        "uaSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p19-hxy-air": {
+              "brand_description": "Zonal wind (positive in a eastward direction).\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "uasSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h10m-hxy-u": {
+              "brand_description": "Eastward component of the near-surface (usually, 10 meters)  wind\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height10m"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h10m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "ua6": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-p6-hxy-air": {
+              "brand_description": "Zonal wind (positive in a eastward direction) on 6 pressure levels in the lower troposphere\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev6",
+                "time1"
+              ],
+              "cell_methods": "area: mean where air time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "p6",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "ua200": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-200hPa-hxy-u": {
+              "brand_description": "Zonal wind (positive in a eastward direction) at 200 hPa, 6hourly instantaneous\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1",
+                "p200"
+              ],
+              "cell_methods": "area: mean time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "200hPa",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

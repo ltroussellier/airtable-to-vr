@@ -1,0 +1,74 @@
+{
+  "record_id": "recuGF4uxdNcmXfXr",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.hfds",
+    "Physical Parameter": [
+      "recmXrzl3iPQNNUhj"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_downward_heat_flux_in_sea_water",
+    "Title": "Downward Heat Flux at Sea Water Surface ",
+    "Description": "Net flux of heat entering the liquid water column through its upper surface (excluding any 'flux adjustment').\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recInWKHDZNyJyvGx"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNkVbuX1rp308tb"
+    ],
+    "Positive Direction": "down",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "CMIP7 Variable Groups": "ISIMIP_oceanforcing_3hr",
+    "UID": "83bbfc67-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Created": "2024-09-22T18:01:44.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "ocean.hfds.tavg-u-hxy-sea.3hr.GLB",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Climate impacts on marine biodiversity and ecosystems",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, picontrol",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "Branded Variable Name": "hfds_tavg-u-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "hfds"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_downward_heat_flux_in_sea_water",
+    "variable_root_name": "hfds",
+    "units": "",
+    "realm": ""
+  }
+}

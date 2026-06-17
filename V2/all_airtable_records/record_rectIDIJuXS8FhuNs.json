@@ -1,0 +1,81 @@
+{
+  "record_id": "rectIDIJuXS8FhuNs",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFsubhr.evspsbl",
+    "Link to Ranking": [
+      "recSWQwfx9ipADmLN"
+    ],
+    "Physical Parameter": [
+      "recdLGYlTGcckPT2Z"
+    ],
+    "Title": "Evaporation Including Sublimation and Transpiration",
+    "Description": "at surface; flux of water into the atmosphere due to conversion of both liquid and solid phases to vapor (from underlying surface and vegetation)\n",
+    "Spatial Shape": [
+      "recyiV7tiyj2EcZKR"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recnRMVQiSGJLUk7U"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recXYrYENz7pmWqdT"
+    ],
+    "UID": "80081890-f906-11e6-a176-5404a60d96b5",
+    "Processing Note": "This table includes the 2-D variables listed in the \"Amon\" spreadsheet, omitting, however, the daily maximum and minimum temperatures.  All variables should be reported as synoptic fields, not daily means.\n\nCHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:subhrPt CMIP7:subhr,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFsubhr ((isd.003))",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "recGGSOPBeRfyIAxz"
+    ],
+    "CMIP7 Variable Groups": [
+      "recsvDzOfmc6oJGuh"
+    ],
+    "Temporal Sampling Rate": 262800,
+    "Horizontal Mesh": 120,
+    "Vertical Dimension": 1,
+    "Size": 31.535999999999998,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1040
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recti80drcwyW575I"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "rec3UNkvGZdYy4uHP"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.subhr.evspsbl_tpt-u-hxys-u",
+    "Branded Variable Name": "evspsbl_tpt-u-hxys-u",
+    "Dimensions": "site, time1"
+  },
+  "resolved_data": {}
+}

@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "temperature_flux_due_to_evaporation_expressed_as_heat_flux_out_of_sea_water": {
+      "units": "W m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "hfevapds": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-ifs": {
+              "brand_description": "This is defined as \"where ice\\_free\\_sea over sea\"\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where ice_free_sea over sea",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "ifs",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

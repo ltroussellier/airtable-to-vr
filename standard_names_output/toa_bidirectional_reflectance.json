@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "toa_bidirectional_reflectance": {
+      "units": "1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "parasolRefl": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "PARASOL Reflectance\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "sza5",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

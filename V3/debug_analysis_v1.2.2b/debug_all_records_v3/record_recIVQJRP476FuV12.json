@@ -1,0 +1,80 @@
+{
+  "record_id": "recIVQJRP476FuV12",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.clmisr",
+    "Min Rank": "1230",
+    "Physical Parameter": [
+      "recfiJVAAMWij0Oha"
+    ],
+    "CF Standard Name (from MIP Variables)": "cloud_area_fraction_in_atmosphere_layer",
+    "Title": "Percentage Cloud Cover as Calculated by the MISR Simulator (Including Error Flag)",
+    "Description": "MISR optical thickness - height histogram\n",
+    "Spatial Shape": [
+      "recdtmJglIZQxYssq"
+    ],
+    "Extra Dimensions": [
+      "recTnfQ7oouQjzvOa"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where air time: point,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n",
+    "Provenance": "CFMIP [CF3hr_sim_new]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recgyKgOmMbUgk4Ce"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recgVanzd8TEzLTUW"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "Rank by File Count": "1757",
+    "Rank by Volume": "1441",
+    "Rank by Submissions": "1230",
+    "UID": "f294c644-26b8-11e7-8344-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recWnhd35iy05UEZn"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 223695.36,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.clmisr..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "16",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alt16, tau, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "clmisr"
+  },
+  "resolved_data": {
+    "cf_standard_name": "cloud_area_fraction_in_atmosphere_layer",
+    "variable_root_name": "clmisr",
+    "units": "",
+    "realm": ""
+  }
+}

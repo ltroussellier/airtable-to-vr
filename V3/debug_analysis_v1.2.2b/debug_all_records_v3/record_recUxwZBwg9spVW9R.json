@@ -1,0 +1,78 @@
+{
+  "record_id": "recUxwZBwg9spVW9R",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.conccn",
+    "Min Rank": "292",
+    "Physical Parameter": [
+      "recGtmSyrosBkajNw"
+    ],
+    "CF Standard Name (from MIP Variables)": "number_concentration_of_ambient_aerosol_particles_in_air",
+    "Title": "Aerosol Number Concentration",
+    "Description": "\"Number concentration\" means the number of particles or other specified objects per unit volume. \"Aerosol\" means the system of suspended liquid or solid particles in air (except cloud droplets) and their carrier gas, the air itself. \"Ambient\\_aerosol\" means that the aerosol is measured or modelled at the ambient state of pressure, temperature and relative humidity that exists in its immediate environment. \"Ambient aerosol particles\" are aerosol particles that have taken up ambient water through hygroscopic growth. The extent of hygroscopic growth depends on the relative humidity and the composition of the particles.\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m-3 CMIP7:null,\n \nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:atmos CMIP7:aerosol,\n",
+    "Provenance": "GeoMIP [aeroGeo]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "GeoMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1113",
+    "Rank by Volume": "292",
+    "Rank by Submissions": "1159",
+    "UID": "6f36d5e0-9acb-11e6-b7ee-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recMkVDTfy0grYO7Q"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 492.47999999999996,
+    "Units (from Physical Parameter)": [
+      "m-3"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modeling Realm - Secondary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP7 Compound Name": "aerosol.conccn..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "conccn"
+  },
+  "resolved_data": {
+    "cf_standard_name": "number_concentration_of_ambient_aerosol_particles_in_air",
+    "variable_root_name": "conccn",
+    "units": "",
+    "realm": ""
+  }
+}

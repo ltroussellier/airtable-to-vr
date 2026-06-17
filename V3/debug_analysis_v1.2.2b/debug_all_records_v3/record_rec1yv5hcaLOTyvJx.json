@@ -1,0 +1,71 @@
+{
+  "record_id": "rec1yv5hcaLOTyvJx",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.va",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recaSUZAogXdmRNbv"
+    ],
+    "CF Standard Name (from MIP Variables)": "northward_wind",
+    "Title": "Northward Wind",
+    "Description": "Northward wind on pressure levels\n",
+    "Spatial Shape": [
+      "recyKtKcf7G4B86os"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6: compound name,\n",
+    "Provenance": "HighResMIP [3hrPlev]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recgyKgOmMbUgk4Ce"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "HighResMIP"
+    ],
+    "UID": "f2acf552-26b8-11e7-8344-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recTEr3QhIPscvyvb"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 13980.96,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.va..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "7",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev7h, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "va"
+  },
+  "resolved_data": {
+    "cf_standard_name": "northward_wind",
+    "variable_root_name": "va",
+    "units": "",
+    "realm": ""
+  }
+}

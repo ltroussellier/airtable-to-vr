@@ -1,0 +1,27 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "thetaoga_",
+  "type": "branded_variable",
+  "drs_name": "thetaoga_",
+  "cf_standard_name": "sea_water_potential_temperature",
+  "cf_units": "degC",
+  "cf_sn_status": "approved",
+  "variable_root_name": "thetaoga",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Diagnostic should be contributed even for models using conservative temperature as prognostic field\n",
+  "dimensions": [
+    "olevel",
+    "time"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Odec.thetaoga",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

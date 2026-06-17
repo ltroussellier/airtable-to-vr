@@ -1,0 +1,84 @@
+{
+  "record_id": "recrDzX9jwaYZsRJy",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFmon.tnhusd",
+    "Min Rank": "448",
+    "Physical Parameter": [
+      "recatkKjl7YxqgNqC"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_specific_humidity_due_to_diffusion",
+    "Title": "Tendency of Specific Humidity Due to Numerical Diffusion",
+    "Description": "This includes any horizontal or vertical numerical moisture diffusion not associated with the parametrized moist physics or the resolved dynamics.  For example, any vertical diffusion which is part of the boundary layer mixing scheme should be excluded, as should any diffusion which is included in the terms from the resolved dynamics.   This term is required to check the closure of the moisture budget.\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recSp0jatYonPQIXK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFmon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5",
+      "PMIP"
+    ],
+    "CMIP7 Variable Groups": "cfmip_monthly, REJECTED-CFMIP_baseline, CFMIP-monthly",
+    "Rank by File Count": "1243",
+    "Rank by Volume": "448",
+    "Rank by Submissions": "727",
+    "UID": "bab9d6c8-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recKZMzlaoW6IxRkq"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 492.47999999999996,
+    "Units (from Physical Parameter)": [
+      "s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.tnhusd.tavg-l-hxy-u.mon.GLB",
+    "Table Section (CMIP6)": "CFmon_3dstd",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, alevel, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "tnhusd_tavg-l-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tnhusd"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_specific_humidity_due_to_diffusion",
+    "variable_root_name": "tnhusd",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "record_id": "recGxymn0R6FNcXrP",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.somint",
+    "Min Rank": "564",
+    "Physical Parameter": [
+      "recD1gVNy6C4ICtYW"
+    ],
+    "CF Standard Name (from MIP Variables)": "integral_wrt_depth_of_product_of_salinity_and_sea_water_density",
+    "Title": "Depth Integral of Product of Sea Water Density and Prognostic Salinity",
+    "Description": "Full column sum of density\\*cell thickness\\*prognostic salinity. If the model is Boussinesq, then use Boussinesq reference density for the density factor.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:g m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "DAMIP [DAMIP_Omon_p2]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "DAMIP"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "FAFMIP"
+    ],
+    "Rank by File Count": "993",
+    "Rank by Volume": "928",
+    "Rank by Submissions": "564",
+    "UID": "8b9dba8e-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recVBhbh5j1RrxDOX"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "g m-2"
+    ],
+    "CMIP7 Compound Name": "ocean.somint..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "somint"
+  },
+  "resolved_data": {
+    "cf_standard_name": "integral_wrt_depth_of_product_of_salinity_and_sea_water_density",
+    "variable_root_name": "somint",
+    "units": "",
+    "realm": ""
+  }
+}

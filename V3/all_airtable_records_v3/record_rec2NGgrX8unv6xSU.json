@@ -1,0 +1,88 @@
+{
+  "record_id": "rec2NGgrX8unv6xSU",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlevPt.uas",
+    "Min Rank": "169",
+    "Physical Parameter": [
+      "reciezxXjz4WgLd1c"
+    ],
+    "CF Standard Name (from MIP Variables)": "eastward_wind",
+    "Title": "Eastward Near-Surface Wind",
+    "Description": "Near surface eastward wind\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recefo0wPwPsMZbLN"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recXhFyLStem4QvlA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rechKRUz4jAswJ6Vd"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time1 height10m CMIP7:longitude latitude time1  height10m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "HighResMIP [6hrPlev_extr]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "HighResMIP"
+    ],
+    "CMIP7 Variable Groups": "synoptic_systems_high_priority",
+    "Rank by File Count": "219",
+    "Rank by Volume": "169",
+    "Rank by Submissions": "332",
+    "UID": "9137a7fe-267c-11e7-8933-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Link to Ranking": [
+      "recDNLPu9BJRoNM2w"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 998.64,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.uas.tpt-h10m-hxy-u.6hr.GLB",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Synoptic systems",
+    "Experiment Groups (from Opportunity)": "synoptic_systems_and_impacts, scenarios",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, historical, g7-1p5K-sai, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, time1, height10m",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "uas_tpt-h10m-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "uas"
+  },
+  "resolved_data": {
+    "cf_standard_name": "eastward_wind",
+    "variable_root_name": "uas",
+    "units": "",
+    "realm": ""
+  }
+}

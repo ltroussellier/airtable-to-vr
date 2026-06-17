@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "ocean_meridional_overturning_mass_streamfunction_due_to_parameterized_submesoscale_eddy_advection": {
+      "units": "kg s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "msftmzsmpa": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hyb-sea": {
+              "brand_description": "Report only if there is a submesoscale eddy parameterization.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "latitude",
+                "olevel",
+                "basin",
+                "time"
+              ],
+              "cell_methods": "depth: longitude: sum where sea (along a zig-zag grid path spanning a basin)  time: mean",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hyb",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

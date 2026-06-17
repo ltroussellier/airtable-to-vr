@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "surface_sea_water_x_velocity": {
+      "units": "m s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "uos": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "Daily surface prognostic x-ward velocity component resolved by the model.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

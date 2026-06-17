@@ -1,0 +1,101 @@
+{
+  "record_id": "recCMzfRmU9HDKPRH",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recbQ9utRw8CsH5e5'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "EmonZ.tntnogw",
+    "Link to Ranking": [
+      "recbuFEmcXrjucps5"
+    ],
+    "Physical Parameter": [
+      "recySnjzBXI4Fx6Ih"
+    ],
+    "Title": "Temperature Tendency Due to Non-Orographic Gravity Wave Dissipation",
+    "Description": "zonal mean; hence YZT\n",
+    "Spatial Shape": [
+      "recfH2nZZ0YU1uYGV"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recwditVnbwVgPg4a"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "8b978b96-4a5b-11e6-9cd2-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: mean time: mean CMIP7:longitude: time: mean where air,\n",
+    "Provenance": "DynVarMIP [DYVR_monthly_c]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recNbFBsQpWnoQus8"
+    ],
+    "CMIP7 Variable Groups": [
+      "recAiLlSk2mYryOIF"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 180,
+    "Vertical Dimension": 39,
+    "Size": 0.8423999999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1159
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recbQ9utRw8CsH5e5"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "reck8ztzUawHQbDYk"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recFK0Tvw8OHhMJxi"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recm5z2AQBFUz3KGb",
+      "recYIKwPXy28RI0Sm",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "recg41XRjGaoRQong",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recX1h4cJFpESOUYk",
+      "recBl38sIXE3wAI3M",
+      "recAWXufdKC343bDO",
+      "recKla8fYlWsDnBJP",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.mon.tntnogw_tavg-p39-hy-air",
+    "Branded Variable Name": "tntnogw_tavg-p39-hy-air",
+    "Dimensions": "latitude, plev39, time"
+  },
+  "resolved_data": {}
+}

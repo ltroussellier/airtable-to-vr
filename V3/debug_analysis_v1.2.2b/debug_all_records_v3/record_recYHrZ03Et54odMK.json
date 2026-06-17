@@ -1,0 +1,71 @@
+{
+  "record_id": "recYHrZ03Et54odMK",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oclim.diftrebo",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recrfJ5nf43kv2ySa"
+    ],
+    "CF Standard Name (from MIP Variables)": "ocean_tracer_epineutral_biharmonic_diffusivity",
+    "Title": "Ocean Tracer Epineutral Biharmonic Diffusivity",
+    "Description": "Epineutral diffusivity means a lateral diffusivity along a either a neutral or isopycnal density surface due to motion which is not resolved on the grid scale of an ocean model. The type of density surface is dependent on the model formulation. \n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recoYVnixKA3seVcC"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec3ufFr1BKCMhQP4"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:monC CMIP7:mon, CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: mean within years time: mean over years CMIP7:area: mean where sea time: mean within years time: mean over years,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m4 s-1 CMIP7:null,\n",
+    "Provenance": "Oclim ((isd.003))",
+    "Temporal Shape": [
+      "recLkfM3DEviZi55e"
+    ],
+    "Cell Methods": [
+      "recnSauaAzN5AcbyB"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CMIP5"
+    ],
+    "UID": "baabcbe6-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recHbTx5Q6K3js4JD"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 41.04,
+    "Units (from Physical Parameter)": [
+      "m4 s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean...mon.",
+    "Conditional": true,
+    "Temporal Sampling Rate": "12",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time2",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "ocean_tracer_epineutral_biharmonic_diffusivity",
+    "variable_root_name": "diftrebo",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "record_id": "rec8zo9316PEsNAwy",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.drynh4",
+    "Physical Parameter": [
+      "recdqFJefssJzf9SM"
+    ],
+    "CF Standard Name (from MIP Variables)": "minus_tendency_of_atmosphere_mass_content_of_ammonium_dry_aerosol_particles_due_to_dry_deposition",
+    "Title": "3-hourly Dry Deposition Rate of NH4",
+    "Description": "3-hourly Dry Deposition Rate of NH4 at surface\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recHwMqwlLHC0aSSU"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recInWKHDZNyJyvGx"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNkVbuX1rp308tb"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "rec5XdFZJqmV9cmq8"
+    ],
+    "Theme": [
+      "Impacts & adaptation"
+    ],
+    "Cross-thematic group review comment": "FOC - there is a \"TO DO\" against the 3hr MIP table; Added \"at surface\" to be consistent with other dry deposition variables. Also note that the CELL_MEASURES entry here is not replicated for similar variables, e.g., AERmon.drynh3. Otherwise okay. ",
+    "UID": "83bbfc6c-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Created": "2024-09-18T03:25:34.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "Modeling Realm - Secondary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP7 Compound Name": "atmosChem.drynh4..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "drynh4"
+  },
+  "resolved_data": {
+    "cf_standard_name": "minus_tendency_of_atmosphere_mass_content_of_ammonium_dry_aerosol_particles_due_to_dry_deposition",
+    "variable_root_name": "drynh4",
+    "units": "",
+    "realm": ""
+  }
+}

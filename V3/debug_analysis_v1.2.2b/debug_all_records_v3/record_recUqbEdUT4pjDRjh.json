@@ -1,0 +1,80 @@
+{
+  "record_id": "recUqbEdUT4pjDRjh",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.aod550volso4",
+    "Min Rank": "1097",
+    "Physical Parameter": [
+      "recM2uGA40VQ8o52b"
+    ],
+    "CF Standard Name (from MIP Variables)": "stratosphere_optical_thickness_due_to_volcanic_ambient_aerosol_particles",
+    "Title": "Aerosol Optical Depth at 550nm Due to Stratospheric Volcanic Aerosols",
+    "Description": "aerosol optical thickness at 550 nm due to stratospheric volcanic aerosols\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recVQ30MzTql01p6s"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1.00E-09 CMIP7:1E-09, \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1.00E-09 CMIP7:null,\n",
+    "Provenance": "VolMIP [VIRF]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VolMIP"
+    ],
+    "Rank by File Count": "1147",
+    "Rank by Volume": "1097",
+    "Rank by Submissions": "1681",
+    "UID": "d24a51ec-4a9f-11e6-b84e-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recw33e3oFdfKZHdO"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "1E-09"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.aod550volso4..day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "radiation_wavelength"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, lambda550nm",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "aod550volso4"
+  },
+  "resolved_data": {
+    "cf_standard_name": "stratosphere_optical_thickness_due_to_volcanic_ambient_aerosol_particles",
+    "variable_root_name": "aod550volso4",
+    "units": "",
+    "realm": ""
+  }
+}

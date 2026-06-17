@@ -1,0 +1,79 @@
+{
+  "record_id": "recHaQ4WBWfMFucED",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "SImon.sino3",
+    "Physical Parameter": [
+      "recjAMq0Huj2o7F2L"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_ice_mole_content_of_nitrate",
+    "Title": "Dissolved Nitrate Amount in Sea Ice",
+    "Description": "Vertically-integrated amount of nitrate in ice algae, expressed in moles of nitrogen per square meter of sea ice.\n",
+    "Spatial Shape": [
+      "reckvHBTLxjE66EtW"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recwnM4lTIKq2LtSn"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Note that SIMIP requests the area-weighted average for all intensive variables (i.e., variables that are not proportional to area fraction such as albedo, temperature, or heat flux). Hence, all time samples with non-zero sea-ice fraction are first multiplied by area fraction, then summed, and then divided by the sum of the area fractions. See Appendix C of Notz et al. (2016) for more detail.\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec6WpCn4CHN7jaHK"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "In progress",
+    "Cross-thematic group review comment": "changed cell methods",
+    "CMIP7 Variable Groups": "marine_bgc_seaice",
+    "UID": "83bbfb23-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-13T18:18:10.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "mol m-2"
+    ],
+    "Modeling Realm - Secondary": [
+      "recLgOItHueLmo9Qh"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.sino3.tavg-u-hxy-si.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Changes in marine biogeochemical cycles and ecosystem processes",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, picontrol, scenarios_extensions-low-medium-high",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, scen7-hc-ext, scen7-mc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-lc-ext",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "Branded Variable Name": "sino3_tavg-u-hxy-si",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "sino3"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_ice_mole_content_of_nitrate",
+    "variable_root_name": "sino3",
+    "units": "",
+    "realm": ""
+  }
+}

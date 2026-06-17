@@ -1,0 +1,170 @@
+{
+  "standard_name": {
+    "mole_fraction_of_ozone_in_air": {
+      "units": "mol mol-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "tropo3ste": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "Ozone tracer intended to map out strat-trop exchange (STE) of ozone in the troposphere. It represents the ozone volume mixing ratio in the troposphere that is considered to be stratospheric in origin. It should be consistent with the definition of tropopause used to calculate the pressure of the tropopause (ptp). It should have zero values in the stratosphere and non-zero positive values in the troposphere. \n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmoschem"
+            }
+          }
+        },
+        "sfo3": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h2m-hxy-u": {
+              "brand_description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        },
+        "sfo3max": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmax-h2m-hxy-u": {
+              "brand_description": "maximum near-surface ozone  (add cell\\_methods attribute \"time: maximum\")\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: mean time: maximum",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tmax",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        },
+        "o3": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p39-hy-air": {
+              "brand_description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "latitude",
+                "plev39",
+                "time"
+              ],
+              "cell_methods": "longitude: time: mean where air",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p39",
+              "horizontal_label": "hy",
+              "area_label": "air",
+              "realm": "atmoschem"
+            }
+          }
+        },
+        "o3inst": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-al-hxy-u": {
+              "brand_description": "This is the mole fraction of ozone in air, sampled on the first day of the month as an instantaneous field.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+              ],
+              "cell_methods": "area: mean time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmoschem"
+            }
+          }
+        },
+        "o3Clim": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tclm-p19-hxy-air": {
+              "brand_description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time2"
+              ],
+              "cell_methods": "area: mean where air time: mean within years time: mean over years",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tclm",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmoschem"
+            }
+          }
+        },
+        "o3ste": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "Ozone tracer intended to map out strat-trop exchange (STE) of ozone.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmoschem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

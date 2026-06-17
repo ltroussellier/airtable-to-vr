@@ -1,0 +1,85 @@
+{
+  "record_id": "recPfCuH5qaRSCaBL",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "IyrGre.lithk",
+    "Min Rank": "1761",
+    "Physical Parameter": [
+      "recy8aalfTByBeWfY"
+    ],
+    "CF Standard Name (from MIP Variables)": "land_ice_thickness",
+    "Title": "Ice Sheet Thickness",
+    "Description": "This is needed in case ice sheet thickness changes in time\n",
+    "Spatial Shape": [
+      "recg3DxJDy8bPmMU0"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec5hM5nmOwUTOQdi"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recINPzdPlvvJcOOi"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recLkCHAP4sz4DjdD"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Modeling Realm - CMIP6:landIce CMIP7:ocean,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "ISMIP6 [IyrGre]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recZq8CuyJVB6yy1g"
+    ],
+    "Cell Measures": [
+      "recFDsYPuBGlCkbXO"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "ISMIP6"
+    ],
+    "CMIP7 Variable Groups": "landice_greenland_allfreq",
+    "Rank by File Count": "1761",
+    "Rank by Volume": "1796",
+    "Rank by Submissions": "1765",
+    "UID": "d5b3990e-c78d-11e6-9b25-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "recyh4VLHrYLsG6Mf"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.39999999999999997,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "Modeling Realm - Secondary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP7 Compound Name": "landIce.lithk.tavg-u-hxy-is.yr.GRL",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "40000",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Ice sheet mass loss, contributions to sea level rise and freshwater flux input to the climate system\"",
+    "Experiment Groups (from Opportunity)": "scenarios, historical, picontrol, ismip7-scenario-extensions",
+    "List of Experiments": "scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, esm-scen7-hc-ext, scen7-vlloc-ext, esm-scen7-vlloc-ext, scen7-hc-ext-os, esm-scen7-hc-ext-os, scen7-mlc-ext, esm-scen7-mlc-ext, scen7-mc-ext, esm-scen7-mc-ext",
+    "Dimensions": "xgre, ygre, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "lithk_tavg-u-hxy-is",
+    "Region": "GRL",
+    "variableRootDD (from Physical Parameter)": "lithk"
+  },
+  "resolved_data": {
+    "cf_standard_name": "land_ice_thickness",
+    "variable_root_name": "lithk",
+    "units": "",
+    "realm": ""
+  }
+}

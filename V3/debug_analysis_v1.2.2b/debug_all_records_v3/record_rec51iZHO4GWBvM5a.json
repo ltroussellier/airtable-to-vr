@@ -1,0 +1,76 @@
+{
+  "record_id": "rec51iZHO4GWBvM5a",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.hfdsl",
+    "Physical Parameter": [
+      "recMajlhfCzIiWczo"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_downward_heat_flux_in_air",
+    "Title": "Ground heat flux at 3hr",
+    "Description": "Ground heat flux at 3hr\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recInWKHDZNyJyvGx"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNkVbuX1rp308tb"
+    ],
+    "Positive Direction": "up",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Land & land-ice"
+    ],
+    "CMIP7 Variable Groups": "landatm_coupling_3hr_medium",
+    "UID": "80ab71f9-a698-11ef-914a-613c0433d878",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Created": "2024-11-14T02:45:36.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "land.hfdsl.tavg-u-hxy-u.3hr.GLB",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Accurate assessment of land-atmosphere coupling",
+    "Experiment Groups (from Opportunity)": "historical, scenarios",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, time",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/70",
+    "Status": "New",
+    "Branded Variable Name": "hfdsl_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "hfdsl"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_downward_heat_flux_in_air",
+    "variable_root_name": "hfdsl",
+    "units": "",
+    "realm": ""
+  }
+}

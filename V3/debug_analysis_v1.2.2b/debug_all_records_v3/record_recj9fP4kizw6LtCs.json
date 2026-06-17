@@ -1,0 +1,74 @@
+{
+  "record_id": "recj9fP4kizw6LtCs",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Efx.rlu",
+    "Min Rank": "669",
+    "Physical Parameter": [
+      "recXtFhPCSFH3XRyI"
+    ],
+    "CF Standard Name (from MIP Variables)": "upwelling_longwave_flux_in_air",
+    "Title": "Upwelling Longwave Radiation",
+    "Description": "Fluxes are requested at all levels\n",
+    "Spatial Shape": [
+      "recitfMOfs8m5A28Y"
+    ],
+    "Extra Dimensions": [
+      "recMweL4rT3XGepIs"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recmykmEOcWZ9rPLp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recI0zNLshg0PYm41"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:alevhalf spectband CMIP7:alevhalf  spectband,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "up",
+    "Provenance": "RFMIP [OfflineRad]",
+    "Temporal Shape": [
+      "recWkMQsqHF3CzF86"
+    ],
+    "Cell Methods": [
+      "recTDdIgvBP9Nno7Z"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "RFMIP"
+    ],
+    "Rank by File Count": "669",
+    "Rank by Volume": "1724",
+    "Rank by Submissions": "839",
+    "UID": "d23b4346-4a9f-11e6-b84e-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recUFLshlImy2iWmL"
+    ],
+    "Link to Ranking": [
+      "recYVr0CMYL2tsrWT"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.0006,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "atmos.rlu..fx.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "1",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "alevhalf, spectband",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "rlu"
+  },
+  "resolved_data": {
+    "cf_standard_name": "upwelling_longwave_flux_in_air",
+    "variable_root_name": "rlu",
+    "units": "",
+    "realm": ""
+  }
+}

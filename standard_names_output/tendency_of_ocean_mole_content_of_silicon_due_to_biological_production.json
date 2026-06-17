@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "tendency_of_ocean_mole_content_of_silicon_due_to_biological_production": {
+      "units": "mol m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "intpbsi": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "Vertically integrated biogenic silica production\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea depth: sum where sea (over entire ocean column) time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

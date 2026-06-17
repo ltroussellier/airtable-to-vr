@@ -1,0 +1,73 @@
+{
+  "record_id": "recG1E59On4m0quSg",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.hus7h",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recfjreFM7dLfTLfU"
+    ],
+    "CF Standard Name (from MIP Variables)": "specific_humidity",
+    "Title": "Specific Humidity",
+    "Description": "Specific humidity on pressure levels\n",
+    "Spatial Shape": [
+      "recyKtKcf7G4B86os"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where air time: point,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n",
+    "Provenance": "HighResMIP [3hrPlev]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recgyKgOmMbUgk4Ce"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "HighResMIP"
+    ],
+    "UID": "f2c7178e-26b8-11e7-8344-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recNSV4qrdJw3rsHR"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 13980.96,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.hus..3hr.",
+    "Conditional": true,
+    "Disambiguation": "7h",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "7",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev7h, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "hus"
+  },
+  "resolved_data": {
+    "cf_standard_name": "specific_humidity",
+    "variable_root_name": "hus7h",
+    "units": "",
+    "realm": ""
+  }
+}

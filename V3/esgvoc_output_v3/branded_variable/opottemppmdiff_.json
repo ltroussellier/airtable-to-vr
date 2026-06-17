@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "opottemppmdiff_",
+  "type": "branded_variable",
+  "drs_name": "opottemppmdiff_",
+  "cf_standard_name": "tendency_of_sea_water_potential_temperature_expressed_as_heat_content_due_to_parameterized_mesoscale_eddy_diffusion",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "opottemppmdiff",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Tendency of heat content for a grid cell from parameterized mesoscale eddy diffusion. Reported only for models that use potential temperature as prognostic field.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevel",
+    "time"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "recxdGFHrfcEVyUXq",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.opottemppmdiff",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

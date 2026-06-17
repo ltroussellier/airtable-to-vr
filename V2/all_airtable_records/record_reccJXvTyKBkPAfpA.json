@@ -1,0 +1,81 @@
+{
+  "record_id": "reccJXvTyKBkPAfpA",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFsubhr.phalf",
+    "Link to Ranking": [
+      "recsyhKUVq0nisAv3"
+    ],
+    "Physical Parameter": [
+      "recZGD7kWUu2ZmImn"
+    ],
+    "Title": "Pressure on Model Half-Levels",
+    "Description": "Air pressure on model half-levels\n",
+    "Spatial Shape": [
+      "recGS6JrYObC8ftqt"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recnRMVQiSGJLUk7U"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recXYrYENz7pmWqdT"
+    ],
+    "UID": "a955fa84-817c-11e6-a4e2-5404a60d96b5",
+    "Processing Note": "This field is needed only for models in which the pressure cannot be calculated from the vertical coordinate information stored already for each variable.  Thus, the pressures are needed for height or theta-coordinate models, for example, but not sigma- or eta-coordinate models.\nCHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:subhrPt CMIP7:subhr,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFsubhr ((isd.003))",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "recGGSOPBeRfyIAxz"
+    ],
+    "CMIP7 Variable Groups": [
+      "recsvDzOfmc6oJGuh"
+    ],
+    "Temporal Sampling Rate": 262800,
+    "Horizontal Mesh": 120,
+    "Vertical Dimension": 60,
+    "Size": 1892.1599999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      519
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recO5oGjHhHDICG9J"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "rec3UNkvGZdYy4uHP"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.subhr.phalf_tpt-l-hxys-u",
+    "Branded Variable Name": "phalf_tpt-l-hxys-u",
+    "Dimensions": "alevhalf, site, time1"
+  },
+  "resolved_data": {}
+}

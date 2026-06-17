@@ -1,0 +1,106 @@
+{
+  "record_id": "recZj064Ad8w1b5A7",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.tasLut",
+    "Link to Ranking": [
+      "recFwMg6GB42pvyh1"
+    ],
+    "Physical Parameter": [
+      "recWEVlrBG1xL8WGj"
+    ],
+    "Title": "Near-Surface Air Temperature on Land Use Tile",
+    "Description": "Air temperature is the bulk temperature of the air, not the surface (skin) temperature.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recwJwhBKjeVkP3cz"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recwlLyYxrvL2PPM4"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "d22dae98-4a9f-11e6-b84e-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude landUse time height2m CMIP7:longitude latitude time landUse height2m,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LUMIP [Lmon_Lut]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recJiZy8LbyWc3pcH"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rec4j2rYAWZCaBEo4"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 32.832,
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1069
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recPYIQ85TuwgVTQJ"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "receF2hKrZpacvzmg"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec8NqodsUftAuRbk"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recOeF3Ac3jOkdt3S"
+    ],
+    "CMIP7 Compound Name": "land.mon.tas_tavg-h2m-hxy-lus",
+    "Branded Variable Name": "tas_tavg-h2m-hxy-lus",
+    "Dimensions": "longitude, latitude, landUse, time, height2m"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recPYIQ85TuwgVTQJ",
+    "variable_root_name": "tasLut",
+    "units": "",
+    "realm": "land",
+    "cell_methods": "area: time: mean where sector",
+    "cell_measures": "area: areacella"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "record_id": "recS3oiYDyF1fbelU",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Lmon.nppWood",
+    "Min Rank": "564",
+    "Physical Parameter": [
+      "recMmHgEopYBdp7tb"
+    ],
+    "CF Standard Name (from MIP Variables)": "net_primary_productivity_of_biomass_expressed_as_carbon_accumulated_in_wood",
+    "Title": "Net Primary Production Allocated to Wood as Carbon Mass Flux [kgC m-2 s-1]",
+    "Description": "This is the rate of carbon uptake by wood due to NPP\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckTnRVMTlLXdLTA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "down",
+    "Provenance": "Lmon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5",
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "885",
+    "Rank by Volume": "1329",
+    "Rank by Submissions": "564",
+    "UID": "bab27d2e-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recj7ubnncd1R3HRd"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "land...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "net_primary_productivity_of_biomass_expressed_as_carbon_accumulated_in_wood",
+    "variable_root_name": "nppWood",
+    "units": "",
+    "realm": ""
+  }
+}

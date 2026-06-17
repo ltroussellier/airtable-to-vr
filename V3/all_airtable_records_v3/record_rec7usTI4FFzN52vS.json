@@ -1,0 +1,115 @@
+{
+  "record_id": "rec7usTI4FFzN52vS",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "LImon.agesno",
+    "Link to Ranking": [
+      "recSQGdmCbWMlf2DR"
+    ],
+    "Physical Parameter": [
+      "recmZDRBs7nfNqqIk"
+    ],
+    "Title": "Mean Age of Snow",
+    "Description": "When computing the time-mean here, the time samples, weighted by the mass of snow on the land portion of the grid cell, are accumulated and then divided by the sum of the weights.  Reported as \"missing in regions free of snow on land.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recZcwyt1tZ22hvbQ"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "baa7f8ae-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean where land time: mean (with samples weighted by snow mass) CMIP7:area: mean where land time: mean (weighted by snow mass on land),\nCHANGE SINCE CMIP6 in Modeling Realm - CMIP6:land, landIce CMIP7:land, ocean,\n",
+    "Provenance": "LImon ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recMIXxk3rE11fsdX"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recE2O3OSNzjbAmGX"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "Modelling Realm - Primary": [
+      "reciCWqLml00LpGnx"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      898
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recQKF9JwSr0ICvyd"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rech22ehBs1tN67u4",
+      "recalM5bbhPtOTfFg"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "recNMLreoG32AhWBZ",
+      "rec5rAW3WG7TiUlRi",
+      "rec8NqodsUftAuRbk",
+      "recFvMwjcm9rDYMni",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "day"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recDcKFju6I6iEzcf",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recOeF3Ac3jOkdt3S",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modelling Realm - Secondary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "CMIP7 Compound Name": "landIce.mon.agesno_tavg-u-hxy-lnd",
+    "Branded Variable Name": "agesno_tavg-u-hxy-lnd",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recQKF9JwSr0ICvyd",
+    "variable_root_name": "agesno",
+    "units": "",
+    "realm": "recicwqlml00lpgnx"
+  }
+}

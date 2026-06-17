@@ -1,0 +1,76 @@
+{
+  "record_id": "recVn9o2ZXoZiElRb",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlevPt.intvaw",
+    "Physical Parameter": [
+      "recnBzTi5QH3CGo97"
+    ],
+    "CF Standard Name (from MIP Variables)": "northward_atmosphere_water_transport_across_unit_distance",
+    "Title": "6 hourly instantaneous integral of meridional moisture flux",
+    "Description": "Vertically integrated northward moisture transport (Mass\\_weighted\\_vertical integral of the product of northward wind by total water mass per unit mass)\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recXhFyLStem4QvlA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectxxiQQwBXUszgx"
+    ],
+    "Processing Note": "I don't think 6hrPlevPt is the appropriate table but I didn't know what table to select\n",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recw2P7dIoSLBoQMB"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Atmosphere"
+    ],
+    "Atmosphere author team review": "In progress",
+    "Cross-thematic group review comment": "This should adopt a clearer description from above even if it is repetive [CA].  Should the vertical integral be computed on native model levels? Over all levels? (Same question about Emon & Eday versions of this quantity.) [JA] I would suspect that it is a vertical integral on all native model levels throughout the whole column [CA] I changed the decription by copying from the Eday table.  [CA] Contact with Isla: Calculated on all model levels and cell methods corrected to area:mean time:point [CA]",
+    "CMIP7 Variable Groups": "synoptic_systems_high_priority",
+    "UID": "83bbfc50-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Created": "2024-09-05T22:44:21.000Z",
+    "Size": 998.64,
+    "Units (from Physical Parameter)": [
+      "kg m-1 s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.intvaw.tpt-u-hxy-u.6hr.GLB",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Synoptic systems",
+    "Experiment Groups (from Opportunity)": "synoptic_systems_and_impacts, scenarios",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, historical, g7-1p5K-sai, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "New",
+    "Branded Variable Name": "intvaw_tpt-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "intvaw"
+  },
+  "resolved_data": {
+    "cf_standard_name": "northward_atmosphere_water_transport_across_unit_distance",
+    "variable_root_name": "intvaw",
+    "units": "",
+    "realm": ""
+  }
+}

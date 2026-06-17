@@ -1,0 +1,71 @@
+{
+  "record_id": "recIu1hTRsqnZAuDs",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.ps",
+    "Min Rank": "1507",
+    "Physical Parameter": [
+      "recUxGWdyaCbQgKdU"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_air_pressure",
+    "Title": "Surface Air Pressure",
+    "Description": "Surface Pressure .. needed for vertical coordinates\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckCAe99sVsEpuTK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "scanDreq.py",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "CMIP7 Variable Groups": "cfmip_3hr",
+    "Rank by File Count": "1596",
+    "Rank by Volume": "1507",
+    "Rank by Submissions": "1681",
+    "UID": "1d3e9509489c555a5027e894ae9eda80b2ff7e6f",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "rec3DgVJYzJW9299M"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "atmos.ps..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "ps"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_air_pressure",
+    "variable_root_name": "ps",
+    "units": "",
+    "realm": ""
+  }
+}

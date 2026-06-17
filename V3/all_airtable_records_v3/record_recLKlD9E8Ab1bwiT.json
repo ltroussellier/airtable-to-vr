@@ -1,0 +1,84 @@
+{
+  "record_id": "recLKlD9E8Ab1bwiT",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFsubhr.edt",
+    "Link to Ranking": [
+      "recpkR4dh1C9FgQxk"
+    ],
+    "Physical Parameter": [
+      "recpihbvsdReU270o"
+    ],
+    "Title": "Eddy Diffusivity Coefficient for Temperature",
+    "Description": "Vertical diffusion coefficient for temperature due to parametrised eddies\n",
+    "Spatial Shape": [
+      "recSrPQTZScwbjfvk"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recnRMVQiSGJLUk7U"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recXYrYENz7pmWqdT"
+    ],
+    "UID": "a955e2f6-817c-11e6-a4e2-5404a60d96b5",
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:subhrPt CMIP7:subhr,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFsubhr ((isd.003))",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "recGGSOPBeRfyIAxz"
+    ],
+    "CMIP7 Variable Groups": [
+      "recsvDzOfmc6oJGuh"
+    ],
+    "Temporal Sampling Rate": 262800,
+    "Horizontal Mesh": 120,
+    "Vertical Dimension": 60,
+    "Size": 1892.1599999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      580
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recKtinR20ZPfdak1"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "rec3UNkvGZdYy4uHP"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "m2 s-1"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.subhr.edt_tpt-l-hxys-u",
+    "Branded Variable Name": "edt_tpt-l-hxys-u",
+    "Dimensions": "alevel, site, time1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recKtinR20ZPfdak1",
+    "variable_root_name": "edt",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

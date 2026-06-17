@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "prveg_",
+  "type": "branded_variable",
+  "drs_name": "prveg_",
+  "cf_standard_name": "precipitation_flux_onto_canopy",
+  "cf_units": "kg m-2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "prveg",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "precipitation\\_flux\\_onto\\_canopy\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recK5h5qF1LqdRUw4",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Eday.prveg",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

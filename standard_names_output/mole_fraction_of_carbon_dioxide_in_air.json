@@ -1,0 +1,99 @@
+{
+  "standard_name": {
+    "mole_fraction_of_carbon_dioxide_in_air": {
+      "units": "mol mol-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "co2massClim": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tclm-u-hm-u": {
+              "brand_description": "Total atmospheric mass of Carbon Dioxide\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "time2"
+              ],
+              "cell_methods": "height: sum (through atmospheric column) area: sum time: mean within years time: mean over years",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tclm",
+              "vertical_label": "u",
+              "horizontal_label": "hm",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "co2": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p19-hxy-air": {
+              "brand_description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "co2s": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h2m-hxy-u": {
+              "brand_description": "As co2, but only near the surface\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "co2Clim": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tclm-p19-hxy-air": {
+              "brand_description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time2"
+              ],
+              "cell_methods": "area: mean where air time: mean within years time: mean over years",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tclm",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

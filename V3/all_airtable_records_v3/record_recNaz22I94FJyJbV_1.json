@@ -1,0 +1,74 @@
+{
+  "record_id": "recNaz22I94FJyJbV",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.srfrad",
+    "Physical Parameter": [
+      "reczuQ9xBhlhvVXKB"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_net_downward_radiative_flux",
+    "Title": "Net radiative flux at surface",
+    "Description": "Net radiative flux at surface\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recInWKHDZNyJyvGx"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNkVbuX1rp308tb"
+    ],
+    "Positive Direction": "down",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Land & land-ice"
+    ],
+    "CMIP7 Variable Groups": "landatm_coupling_3hA",
+    "UID": "80ab71fd-a698-11ef-914a-613c0433d878",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Created": "2024-11-14T03:25:50.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "land.rss.tavg-u-hxy-u.3hr.GLB",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Accurate assessment of land-atmosphere coupling",
+    "Experiment Groups (from Opportunity)": "historical, scenarios",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "Branded Variable Name": "rss_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "rss"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_net_downward_radiative_flux",
+    "variable_root_name": "srfrad",
+    "units": "",
+    "realm": ""
+  }
+}

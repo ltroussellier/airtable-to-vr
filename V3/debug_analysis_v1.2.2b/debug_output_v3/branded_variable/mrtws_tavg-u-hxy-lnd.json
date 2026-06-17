@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "mrtws_tavg-u-hxy-lnd",
+  "type": "branded_variable",
+  "drs_name": "mrtws_tavg-u-hxy-lnd",
+  "cf_standard_name": "land_water_amount",
+  "cf_units": "kg m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "mrtws",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-u-hxy-lnd",
+  "description": "requested for C4MIP, OCMIP/OMIP, LUMIP, ScenarioMIP, DECK, DAMIP, GeoMIP, LS3MIP, ??\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recK5h5qF1LqdRUw4",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.mrtws",
+  "temporal_label": "tavg",
+  "vertical_label": "u",
+  "horizontal_label": "hxy",
+  "area_label": "lnd",
+  "bn_status": "accepted"
+}

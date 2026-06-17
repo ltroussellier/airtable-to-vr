@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "tendency_of_air_temperature_due_to_longwave_heating": {
+      "units": "K s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "tntrl": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p39-hy-air": {
+              "brand_description": "Zonal mean tendency of air temperature due to longwave heating, all sky, with the extended number of vertical levels.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "latitude",
+                "plev39",
+                "time"
+              ],
+              "cell_methods": "longitude: time: mean where air",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p39",
+              "horizontal_label": "hy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

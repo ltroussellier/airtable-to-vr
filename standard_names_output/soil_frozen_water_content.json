@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "soil_frozen_water_content": {
+      "units": "kg m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "mrfso": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "the mass (summed over all all layers) of frozen water.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where land time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "landice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

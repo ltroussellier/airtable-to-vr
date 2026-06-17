@@ -1,0 +1,70 @@
+{
+  "record_id": "recZlCTmxveflwdvX",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Odec.tosga",
+    "Min Rank": "1610",
+    "Physical Parameter": [
+      "recSbMDt3mcnPsnfb"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_surface_temperature",
+    "Title": "Global Average Sea Surface Temperature",
+    "Description": "This may differ from \"surface temperature\" in regions of sea ice or floating ice shelves. For models using conservative temperature as the prognostic field, they should report the top ocean layer as surface potential temperature, which is the same as surface in situ temperature.\n",
+    "Spatial Shape": [
+      "recoDb6p8Qjm7VaLZ"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8V3mckONBDqVvp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectHjXyV1w1WxoU0"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:degC CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Odec ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "Rank by File Count": "1610",
+    "Rank by Volume": "1836",
+    "Rank by Submissions": "1681",
+    "UID": "47955a92-bb0b-11e6-8316-5980f7b176d1",
+    "CMIP7 Frequency": [
+      "recL1Cc1KX7qeYwxD"
+    ],
+    "Link to Ranking": [
+      "rectC13rlS5fIXGmn"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1e-06,
+    "Units (from Physical Parameter)": [
+      "degC"
+    ],
+    "CMIP7 Compound Name": "ocean.tos..dec.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "1",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "tos"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_surface_temperature",
+    "variable_root_name": "tosga",
+    "units": "",
+    "realm": ""
+  }
+}

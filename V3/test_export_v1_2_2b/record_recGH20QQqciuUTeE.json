@@ -1,0 +1,73 @@
+{
+  "record_id": "recGH20QQqciuUTeE",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.o3",
+    "Min Rank": "332",
+    "Physical Parameter": [
+      "recHJsAy0G7DupfHn"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_fraction_of_ozone_in_air",
+    "Title": "Mole Fraction of O3",
+    "Description": "Mole Fraction of O3\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol mol-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "RFMIP [aero_irf]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "RFMIP"
+    ],
+    "Rank by File Count": "1438",
+    "Rank by Volume": "332",
+    "Rank by Submissions": "1599",
+    "UID": "d5d7e570-c78d-11e6-9b25-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "reck44e1LFlfTPKyI"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 119836.79999999999,
+    "Units (from Physical Parameter)": [
+      "mol mol-1"
+    ],
+    "CMIP7 Compound Name": "atmos.o3..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevel, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "o3"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_fraction_of_ozone_in_air",
+    "variable_root_name": "o3",
+    "units": "",
+    "realm": ""
+  }
+}

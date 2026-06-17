@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "difvmfdo_",
+  "type": "branded_variable",
+  "drs_name": "difvmfdo_",
+  "cf_standard_name": "ocean_vertical_momentum_diffusivity_due_to_form_drag",
+  "cf_units": "m2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "difvmfdo",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Vertical/dianeutral diffusivity applied to momentum due to form drag (i.e. resulting from a model scheme representing  mesoscale eddy-induced form drag).\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevel",
+    "time2"
+  ],
+  "cell_methods": "recnSauaAzN5AcbyB",
+  "cell_measures": "recxdGFHrfcEVyUXq",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Oclim.difvmfdo",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

@@ -1,0 +1,83 @@
+{
+  "record_id": "rec6NJ8NO3oubB3fi",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFday.wap",
+    "Min Rank": "41",
+    "Physical Parameter": [
+      "rech7VscQrqCcl0cW"
+    ],
+    "CF Standard Name (from MIP Variables)": "lagrangian_tendency_of_air_pressure",
+    "Title": "Omega (=dp/dt)",
+    "Description": "commonly referred to as \"omega\", this represents the vertical component of velocity in pressure coordinates (positive down)\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recOo8PgsrU39GpXO"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFday ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "CMIP7 Variable Groups": "cfmip_daily, CFMIP_daily_3D",
+    "Rank by File Count": "464",
+    "Rank by Volume": "41",
+    "Rank by Submissions": "382",
+    "UID": "babd0ad2-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "rec23X1TbsU6q6RY2"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 14979.599999999999,
+    "Units (from Physical Parameter)": [
+      "Pa s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.wap.tavg-l-hxy-u.day.GLB",
+    "Table Section (CMIP6)": "CFday_3d",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, alevel, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "wap_tavg-l-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "wap"
+  },
+  "resolved_data": {
+    "cf_standard_name": "lagrangian_tendency_of_air_pressure",
+    "variable_root_name": "wap",
+    "units": "",
+    "realm": ""
+  }
+}

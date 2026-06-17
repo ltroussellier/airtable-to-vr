@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "mass_content_of_carbon_in_vegetation_and_litter_and_soil_and_forestry_and_agricultural_products": {
+      "units": "kg m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "cLand": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "Report missing data over ocean grid cells. For fractional land report value averaged over the land fraction.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where land time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "land"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "sea_ice_x_force_per_unit_area_due_to_sea_surface_tilt": {
+      "units": "N m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "siforcetiltx": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-si": {
+              "brand_description": "X-component of the force on sea ice caused by sea-surface tilt divided by sea ice area.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sea_ice (mask=siconc)",
+              "cell_measures": "--MODEL",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "si",
+              "realm": "seaice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

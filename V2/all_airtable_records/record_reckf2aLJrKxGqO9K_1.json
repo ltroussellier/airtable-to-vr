@@ -1,0 +1,95 @@
+{
+  "record_id": "reckf2aLJrKxGqO9K",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recMozd1fuMjvGYBB'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.reffclwc",
+    "Link to Ranking": [
+      "recDioyf2FJaAZCmK"
+    ],
+    "Physical Parameter": [
+      "rec2Vm4jmpXJ0gUoK"
+    ],
+    "Title": "Convective Cloud Liquid Droplet Effective Radius",
+    "Description": "This is defined as the in-cloud ratio of the third moment over the second moment of the particle size distribution (obtained by considering only the cloudy portion of the grid cell).\n",
+    "Spatial Shape": [
+      "rec7t0p4F9Q03ikzG"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "reczRg0GIJ2zY0Aqr"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "reckgSJhfHIu1cI92"
+    ],
+    "UID": "bab4dac4-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where convective\\_cloud time: point,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where convective_cloud time: point, area: mean where stratiform_cloud time: point,\n",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Provenance": "CF3hr ((isd.003))",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "recqibkI9NOvZnJBa"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recCxLt3uhPVptTfA"
+    ],
+    "Temporal Sampling Rate": 29200,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 119836.79999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1765
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recMozd1fuMjvGYBB"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec6Yl6lvYzv7Nf25"
+    ],
+    "CMIP7 Frequency": [
+      "recnBLEvRzVlg0ZzR"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.3hr.reffclwc_tpt-l-hxy-ccl",
+    "Branded Variable Name": "reffclwc_tpt-l-hxy-ccl",
+    "Dimensions": "longitude, latitude, alevel, time1"
+  },
+  "resolved_data": {}
+}

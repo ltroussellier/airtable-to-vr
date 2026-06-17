@@ -1,0 +1,87 @@
+{
+  "record_id": "recJZ1zt8HwnqgEQn",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "day.wbgt2mmax",
+    "Physical Parameter": [
+      "recUsfmiyuPJjs9eV"
+    ],
+    "CF Standard Name (from MIP Variables)": "wet_bulb_globe_temperature",
+    "Title": "maximum 2m daily wet bulb globe temperature",
+    "Description": "max 2m daily wet bulb globe temperature (WGBT): \nWet Bulb Globe Temperature (WBGT) is a particularly effective indicator of heat stress for active populations such as outdoor workers and athletes.\nThe calculation should be done with: \nWBGT = 0.567 \\* T\\_C + 0.393 \\* e/100 + 3.94, where T\\_C is temperature in degrees C, and e = huss \\* p \\* M\\_air / M\\_H2O, where \"huss=specific humidity in kg/kg\", M\\_H2O = 18.01528/1000\u00a0# kg/mol, M\\_air = 28.964/1000\u00a0# kg/mol for dry air and \"P = surface pressure in Pa\"\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rec7wqN9JO80dJLik"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reccQJrfggwyzyuuF"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "The calculation should be done with: \nWBGT = 0.567 \\* T\\_C + 0.393 \\* e/100 + 3.94, \nwhere T\\_C is temperature in degrees C, \nand e = huss \\* p \\* M\\_air / M\\_H2O, \nwhere \"huss=specific humidity in kg/kg\", \nM\\_H2O = 18.01528/1000\u00a0# kg/mol, \nM\\_air = 28.964/1000\u00a0# kg/mol for dry air,\nand \"P = surface pressure in Pa\"\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rechhy6KHmOcnIBFU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recGnUokvaqc9gnTz"
+    ],
+    "Theme": [
+      "Atmosphere",
+      "Impacts & adaptation"
+    ],
+    "Atmosphere author team review": "In progress",
+    "Impacts & adaptation author team review": "In progress",
+    "Cross-thematic group review comment": "In Description should be \"max 2m daily wet bulb globe temperature\"? (not mean) [JA]\n\nWhen the maximum is requested, should there also be the minimum [CA]?\n\nAlso: which formula? [CA]\nShould the coordinate 2m? [CA]",
+    "CMIP7 Variable Groups": "baseline_daily_junk, Heat_Indices",
+    "UID": "83bbfbcc-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-15T17:30:16.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "degC"
+    ],
+    "CMIP7 Compound Name": "atmos.tawbmax.tstat-h2m-hxy-u.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Health Impacts",
+    "Experiment Groups (from Opportunity)": "deck, historical, scenarios, damip_experiment_group, dcpp, aerchemmip, highresmip2-ia",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, 1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, amip-piForcing, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, historical, dcppB-forecast-cmip6, piClim-anthro, piControl, dcppB-forecast-cmip6, hist-piAer, hist-piAQ, piClim-CH4, esm-scen7-vlho-AQ, piClim-aer, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time, height2m",
+    "Status": "New",
+    "Branded Variable Name": "tawbmax_tstat-h2m-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tawbmax"
+  },
+  "resolved_data": {
+    "cf_standard_name": "wet_bulb_globe_temperature",
+    "variable_root_name": "wbgt2mmax",
+    "units": "",
+    "realm": ""
+  }
+}

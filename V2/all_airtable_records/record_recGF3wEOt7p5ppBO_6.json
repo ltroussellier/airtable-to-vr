@@ -1,0 +1,108 @@
+{
+  "record_id": "recGF3wEOt7p5ppBO",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.thetaot2000",
+    "Link to Ranking": [
+      "recpKNUkqis7ZlW56"
+    ],
+    "Physical Parameter": [
+      "rec0u68OErEMI4aHj"
+    ],
+    "Title": "Depth Average Potential Temperature of Upper 2000m",
+    "Description": "Upper 2000m, 2D field\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recqRKoafdU3WRAxa"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recwlLyYxrvL2PPM4"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "8b924fa0-4a5b-11e6-9cd2-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: depth: time: mean CMIP7:area: depth: time: mean where sea,\n",
+    "Provenance": "DCPP [DCPP-mon]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recfXCaHlUoGbOEtm"
+    ],
+    "Cell Measures": [
+      "recVD8eaJk1NMmiLg"
+    ],
+    "CMIP7 Variable Groups": [
+      "recB1BD91CNj0QEnL"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "CF Standard Name (from Coordinates)": [
+      "depth"
+    ],
+    "Modelling Realm - Primary": [
+      "recF0DHd8AWyrVWWr"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      254
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recjlf9YfDMhrOaCC"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recn1rC6sW5Csbs2I"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recNMLreoG32AhWBZ",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWuMKsEfq0KB5LR",
+      "recfeVhcZ8FlYopdO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "degC"
+    ],
+    "List of Experiments": [
+      "recDcKFju6I6iEzcf",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recIrv9AWfTc8FAfy",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "reco8hRl7ZPMzUx14",
+      "rec9b2LirbXsE0FOT",
+      "recP7YWtQUBr4KNze",
+      "recNpgT1Xs4RKNRhp",
+      "recqMfKUXIzEFqEkn"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean.mon.thetao_tavg-z2000m-hxy-sea",
+    "Branded Variable Name": "thetao_tavg-z2000m-hxy-sea",
+    "Dimensions": "longitude, latitude, time, depth2000m"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recjlf9YfDMhrOaCC",
+    "variable_root_name": "thetaot2000",
+    "units": "",
+    "realm": "ocean",
+    "cell_methods": "area: depth: time: mean where sea",
+    "cell_measures": "area: areacello"
+  }
+}

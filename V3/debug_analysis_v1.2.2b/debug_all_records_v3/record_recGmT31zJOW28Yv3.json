@@ -1,0 +1,83 @@
+{
+  "record_id": "recGmT31zJOW28Yv3",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "fx.lithk",
+    "Physical Parameter": [
+      "recy8aalfTByBeWfY"
+    ],
+    "CF Standard Name (from MIP Variables)": "land_ice_thickness",
+    "Title": "Ice sheet thickness",
+    "Description": "This variable identifies the thickness of a prescribed ice sheet. This information is relevant to better understand how different models treat ice. For models where an ice sheet is just orography + an ice sheet mask, the value should be set to zero. For models that explicitly resolve an ice sheet thickness, the thickness of the ice sheet should be provided.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec5hM5nmOwUTOQdi"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recO8PgOt8B5JyaRn"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recI0zNLshg0PYm41"
+    ],
+    "Temporal Shape": [
+      "recWkMQsqHF3CzF86"
+    ],
+    "Cell Methods": [
+      "recppqC575nzhrnXJ"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recA1MOoafvSZb8gq"
+    ],
+    "Theme": [
+      "Land & land-ice",
+      "Earth System"
+    ],
+    "Earth system author team review": "In progress",
+    "Land & land-ice author team review": "In progress",
+    "Cross-thematic group review comment": "Minor description rewording",
+    "CMIP7 Variable Groups": "paleo_fx",
+    "UID": "83bbfb97-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recUFLshlImy2iWmL"
+    ],
+    "Created": "2024-09-12T12:51:40.000Z",
+    "Size": 0.0684,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "Modeling Realm - Secondary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP7 Compound Name": "landIce.lithk.ti-u-hxy-u.fx.GLB",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Paleoclimate Research at the Interface between Past, Present, and Future\"",
+    "Experiment Groups (from Opportunity)": "scenarios, pmip, historical, picontrol, scenarios_extensions",
+    "List of Experiments": "scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, abrupt-127k, 1pctCO2, abrupt-0p5CO2, abrupt-2xCO2, abrupt-4xCO2, esm-hist, esm-piControl, historical, piControl, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, scen7-hc-ext-os, scen7-vlloc-ext, scen7-vlhoc-ext, esm-scen7-hc-ext-os, esm-scen7-vlloc-ext, esm-scen7-vlhoc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext",
+    "Dimensions": "longitude, latitude",
+    "Status": "New",
+    "Branded Variable Name": "lithk_ti-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "lithk"
+  },
+  "resolved_data": {
+    "cf_standard_name": "land_ice_thickness",
+    "variable_root_name": "lithk",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "record_id": "recKMj8asxYvOZMuE",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hrClimMon.rsut",
+    "Min Rank": "1599",
+    "Physical Parameter": [
+      "recwUDWOtsz6o4tvy"
+    ],
+    "CF Standard Name (from MIP Variables)": "toa_outgoing_shortwave_flux",
+    "Title": "TOA Outgoing Shortwave Radiation",
+    "Description": "at the top of the atmosphere\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recZFF66TWSlFtPEc"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZNtlnf5rrc4sFs"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:1hrCM CMIP7:1hr,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n",
+    "Positive Direction": "up",
+    "Provenance": "CFMIP [cf1hrClimMon]",
+    "Temporal Shape": [
+      "recaK23tKc4fabb41"
+    ],
+    "Cell Methods": [
+      "recM9yFK34TOuTcKt"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "CFMIP_monthly_diurnal",
+    "Rank by File Count": "1787",
+    "Rank by Volume": "1665",
+    "Rank by Submissions": "1599",
+    "UID": "8b8b4e80-4a5b-11e6-9cd2-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "reciPhcxeakNVntJ9"
+    ],
+    "Link to Ranking": [
+      "recOAkWybZ755E23R"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 196.992,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.rsut.tclmdc-u-hxy-u.1hr.GLB",
+    "Temporal Sampling Rate": "2880",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, time3",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "rsut_tclmdc-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "rsut"
+  },
+  "resolved_data": {
+    "cf_standard_name": "toa_outgoing_shortwave_flux",
+    "variable_root_name": "rsut",
+    "units": "",
+    "realm": ""
+  }
+}

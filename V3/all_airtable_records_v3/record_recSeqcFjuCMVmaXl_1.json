@@ -1,0 +1,87 @@
+{
+  "record_id": "recSeqcFjuCMVmaXl",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "ImonGre.prra",
+    "Min Rank": "1395",
+    "Physical Parameter": [
+      "rec3Lghsa4NTbMrcp"
+    ],
+    "CF Standard Name (from MIP Variables)": "rainfall_flux",
+    "Title": "Rainfall Flux over Land Ice",
+    "Description": "over Land Ice//quantity averaged over ice sheet (grounded ice sheet and floating ice shelf) only. Needed to analyse the impact of downscaling methods\n",
+    "Spatial Shape": [
+      "recg3DxJDy8bPmMU0"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reclZhOYyUm6VE0r9"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Modeling Realm - CMIP6:land, landIce CMIP7:land, ocean,\nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:landIce, land CMIP7:landIce, CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:landIce, land CMIP7:atmos,\n",
+    "Provenance": "ISMIP6 [ImonGre]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recZq8CuyJVB6yy1g"
+    ],
+    "Cell Measures": [
+      "recFDsYPuBGlCkbXO"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "ISMIP6"
+    ],
+    "CMIP7 Variable Groups": "landice_greenland_allfreq, tipmip_baseline",
+    "Rank by File Count": "1395",
+    "Rank by Volume": "1692",
+    "Rank by Submissions": "1463",
+    "UID": "d5b29cde-c78d-11e6-9b25-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec4VHzduxJ3YvNho"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 4.8,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modeling Realm - Secondary": [
+      "rec1FHywIMmMk6vhK",
+      "rec5hM5nmOwUTOQdi"
+    ],
+    "CMIP7 Compound Name": "atmos.prra.tavg-u-hxy-is.mon.GRL",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "40000",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Ice sheet mass loss, contributions to sea level rise and freshwater flux input to the climate system\", Robust Risk Assessment of Tipping Points",
+    "Experiment Groups (from Opportunity)": "scenarios, historical, picontrol, ismip7-scenario-extensions, picontrol, scenarios, historical, tipmip-experiments",
+    "List of Experiments": "scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, esm-scen7-hc-ext, scen7-vlloc-ext, esm-scen7-vlloc-ext, scen7-hc-ext-os, esm-scen7-hc-ext-os, scen7-mlc-ext, esm-scen7-mlc-ext, scen7-mc-ext, esm-scen7-mc-ext, esm-piControl, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, esm-up2p0, esm-up2p0-gwl1p5, esm-up2p0-gwl2p0, esm-up2p0-gwl2p0-50y-dn2p0, esm-up2p0-gwl3p0, esm-up2p0-gwl4p0, esm-up2p0-gwl4p0-50y-dn2p0, esm-up2p0-gwl4p0-50y-dn2p0-gwl2p0, esm-up2p0-gwl5p0",
+    "Dimensions": "xgre, ygre, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "prra_tavg-u-hxy-is",
+    "Region": "GRL",
+    "variableRootDD (from Physical Parameter)": "prra"
+  },
+  "resolved_data": {
+    "cf_standard_name": "rainfall_flux",
+    "variable_root_name": "prra",
+    "units": "",
+    "realm": ""
+  }
+}

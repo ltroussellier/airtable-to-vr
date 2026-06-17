@@ -1,0 +1,100 @@
+{
+  "record_id": "recyyQ6HdiqLrvGMv",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.n2oglobal",
+    "Link to Ranking": [
+      "recjPSxzjwflIVcdq"
+    ],
+    "Physical Parameter": [
+      "recrL030IEVMY3DHM"
+    ],
+    "Title": "Global Mean Mole Fraction of N2O",
+    "Description": "Global mean Nitrous Oxide (N2O)\n",
+    "Spatial Shape": [
+      "rec1URvYOSxkjW2Vy"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rechG68ZcbaFKg2xH"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "bab221e4-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "For some simulations (e.g., prescribed concentration pi-control run), this will not vary from one year to the next, and so report instead the variable described in the next table entry.  If N2O is spatially nonuniform, omit this field, but report Mole Fraction of N2O (see the table entry before the previous one).   Are these the preferred units or should it be a unitless fraction?  Should this field be reported instead on model levels?  Or should we also require either the vertically integrated mole fraction (or mass?) of this species or the vertically integrated globally averaged mole fraction (or mass?)?\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:height: sum (through atmospheric column) area: sum time: mean,\n",
+    "Table Section (CMIP6)": "Amon_oth",
+    "Provenance": "Amon ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recuzVeidT0JImMin"
+    ],
+    "CMIP7 Variable Groups": [
+      "recKiqsvydRyg1BkW"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 1,
+    "Vertical Dimension": 1,
+    "Size": 0.00011999999999999999,
+    "Conditional": true,
+    "Modelling Realm - Primary": [
+      "rec19ZQWCIOrAKcWY"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      461
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recybMFVtIa8xWq96"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "1E-09"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmosChem.mon.n2o_tavg-u-hm-u",
+    "Branded Variable Name": "n2o_tavg-u-hm-u",
+    "Dimensions": "time"
+  },
+  "resolved_data": {}
+}

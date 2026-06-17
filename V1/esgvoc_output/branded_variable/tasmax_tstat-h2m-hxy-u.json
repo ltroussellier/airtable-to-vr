@@ -1,0 +1,22 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "tasmax_tstat-h2m-hxy-u",
+  "type": "branded_variable",
+  "drs_name": "tasmax_tstat-h2m-hxy-u",
+  "cf_standard_name": "air_temperature",
+  "variable_root_name": "tasmax",
+  "branding_suffix_name": "tstat-h2m-hxy-u",
+  "description": "Maximum temperature at surface",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "height2m"
+  ],
+  "cell_methods": "area: time: maximum",
+  "temporal_label_id": "tstat",
+  "vertical_label_id": "h2m",
+  "horizontal_label_id": "hxy",
+  "area_label_id": "u",
+  "realm": "atmos"
+}

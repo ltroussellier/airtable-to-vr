@@ -1,0 +1,31 @@
+{
+  "standard_name": {
+    "region": {
+      "units": "1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "basin": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-u-hxy-u": {
+              "brand_description": "A variable with the standard name of region contains strings which indicate geographical regions. These strings must be chosen from the standard region list.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude"
+              ],
+              "cell_methods": "area: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

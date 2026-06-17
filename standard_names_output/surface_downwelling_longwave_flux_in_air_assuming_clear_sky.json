@@ -1,0 +1,53 @@
+{
+  "standard_name": {
+    "surface_downwelling_longwave_flux_in_air_assuming_clear_sky": {
+      "units": "W m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "rldscs": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hs-u": {
+              "brand_description": "Surface downwelling clear-sky longwave radiation\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "site",
+                "time1"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "rldscsSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-u": {
+              "brand_description": "Surface downwelling clear-sky longwave radiation\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

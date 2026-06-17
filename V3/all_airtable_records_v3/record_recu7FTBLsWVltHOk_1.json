@@ -1,0 +1,74 @@
+{
+  "record_id": "recu7FTBLsWVltHOk",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "EdayZ.hus",
+    "Min Rank": "427",
+    "Physical Parameter": [
+      "recfjreFM7dLfTLfU"
+    ],
+    "CF Standard Name (from MIP Variables)": "specific_humidity",
+    "Title": "Specific Humidity",
+    "Description": "zonal mean; hence YZT\n",
+    "Spatial Shape": [
+      "rec3ANEmWx0SvZauH"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recmB8t4dzORUUxJI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: mean time: mean CMIP7:longitude: time: mean where air, CHANGE SINCE CMIP6 in Dimensions - CMIP6:latitude plev19 time CMIP7:latitude plev39 time,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n",
+    "Provenance": "DAMIP [DAMIP_day_zm]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec0LZ3kztZluVFST"
+    ],
+    "Comments": [
+      "recX8NUXi2lgkihYa"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DAMIP"
+    ],
+    "Rank by File Count": "570",
+    "Rank by Volume": "781",
+    "Rank by Submissions": "427",
+    "UID": "8b8fbaa6-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "rec6wEmXLgjIdgWB9"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 25.622999999999998,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.hus..day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "180",
+    "Vertical Dimension": "39",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "latitude, plev39, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "hus"
+  },
+  "resolved_data": {
+    "cf_standard_name": "specific_humidity",
+    "variable_root_name": "hus",
+    "units": "",
+    "realm": ""
+  }
+}

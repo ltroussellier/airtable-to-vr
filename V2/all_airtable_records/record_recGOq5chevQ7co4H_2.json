@@ -1,0 +1,101 @@
+{
+  "record_id": "recGOq5chevQ7co4H",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recucXE4Epi3xtuE8'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlevPt.hur500",
+    "Physical Parameter": [
+      "rechaflCMuTv5r6UV"
+    ],
+    "Title": "hu500",
+    "Description": "Relative humidity at 500 hPa, 6 hourly instantaneous\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recrpBJVPzBgoQKYG"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec8MioXmWsmAYlul"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recbl2FxCiHMFH8m2"
+    ],
+    "UID": "83bbfc53-7f07-11ef-9308-b1dd71e64bec",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "rec2SYY09ilAxWssI"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "reclmq28sZvFRnnFk"
+    ],
+    "Temporal Sampling Rate": 14600,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 998.64,
+    "CF Standard Name (from Coordinates)": [
+      "air_pressure"
+    ],
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recucXE4Epi3xtuE8"
+    ],
+    "Physical Parameter Status": [
+      "New"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recMgWZYjXoY3dr6F"
+    ],
+    "CMIP7 Frequency": [
+      "recHDPtKNvCIl29Hn"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recdGuJyUVlieIT3U",
+      "reckpVQitN1RJq1vO"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recYIKwPXy28RI0Sm",
+      "recA9dS373yxJMg73",
+      "recg41XRjGaoRQong",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4"
+    ],
+    "CMIP7 Compound Name": "atmos.6hr.hur_tpt-500hPa-hxy-air",
+    "Branded Variable Name": "hur_tpt-500hPa-hxy-air",
+    "Dimensions": "longitude, latitude, time1, p500"
+  },
+  "resolved_data": {}
+}

@@ -1,0 +1,135 @@
+{
+  "record_id": "recGk0y7fVtQlp5Ls",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrLev.ta",
+    "Link to Ranking": [
+      "recvBG4Z2wMa93xrn"
+    ],
+    "Physical Parameter": [
+      "rec1MuVBAYhCHu7QP"
+    ],
+    "Title": "Air Temperature",
+    "Description": "Air Temperature\n",
+    "Spatial Shape": [
+      "rec7t0p4F9Q03ikzG"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recqtDEgBa3WLAmNK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recbl2FxCiHMFH8m2"
+    ],
+    "UID": "bab8f686-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "on all model levels\nCHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:6hrPt CMIP7:6hr,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "6hrLev ((isd.003))",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "rece7qIER1NrJWyUp"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rece8mjJrUixed2G6",
+      "recvRyxEXSWOYu30o"
+    ],
+    "Temporal Sampling Rate": 14600,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 59918.399999999994,
+    "Priority 3 (CMIP6)": "VIACSAB",
+    "Priority 1 (CMIP6)": "CMIP, CORDEX, PMIP, VIACSAB, VolMIP",
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      4
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recPYIQ85TuwgVTQJ"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recLU7XodWnZzGAAf",
+      "rec5CN28MCrbLx9DO"
+    ],
+    "CMIP7 Frequency": [
+      "recHDPtKNvCIl29Hn"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2ZdtcLrT5CqSeX",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec2ZdtcLrT5CqSeX",
+      "recNMLreoG32AhWBZ"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "List of Experiments": [
+      "recixNj3P46BURPuZ",
+      "recneeglnOfEBbcEx",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recm5z2AQBFUz3KGb",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "rechPHt28EovWSZ1A",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "recX1h4cJFpESOUYk",
+      "rec5t5Ltu53ikzSK5",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm"
+    ],
+    "CMIP7 Compound Name": "atmos.6hr.ta_tpt-l-hxy-u",
+    "Branded Variable Name": "ta_tpt-l-hxy-u",
+    "Dimensions": "longitude, latitude, alevel, time1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recPYIQ85TuwgVTQJ",
+    "variable_root_name": "ta",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

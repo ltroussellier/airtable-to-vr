@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "northward_atmosphere_water_transport_across_unit_distance": {
+      "units": "kg m-1 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "intvaw": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hxy-u": {
+              "brand_description": "Vertically integrated northward moisture transport (Mass\\_weighted\\_vertical integral of the product of northward wind by total water mass per unit mass)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

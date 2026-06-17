@@ -1,0 +1,76 @@
+{
+  "record_id": "rec7PVMuq3BPCpHrk",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.flashrate",
+    "Physical Parameter": [
+      "recVbuRvtZB4LKUDN"
+    ],
+    "CF Standard Name (from MIP Variables)": "frequency_of_lightning_flashes_per_unit_area",
+    "Title": "Lightning Flash Rate",
+    "Description": "Lightning Flash Rate\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recHwMqwlLHC0aSSU"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "frequency of lightning flashes per unit area\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Atmosphere"
+    ],
+    "Atmosphere author team review": "In progress",
+    "Cross-thematic group review comment": "FOC - looks okay!",
+    "CMIP7 Variable Groups": "biodiv_land_daily_advanced",
+    "UID": "83bbfbae-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-15T14:05:45.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "km-2 s-1"
+    ],
+    "CMIP7 Compound Name": "atmosChem.flashrate.tavg-u-hxy-u.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Terrestrial Biodiversity",
+    "Experiment Groups (from Opportunity)": "scenarios, historical, picontrol, conc-driven-scenario-extensions, highresmip2-ia",
+    "List of Experiments": "scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, esm-piControl, piControl, scen7-hc-ext, scen7-hc-ext-os, scen7-lc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-vlhoc-ext, scen7-vlloc-ext, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "Branded Variable Name": "flashrate_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "flashrate"
+  },
+  "resolved_data": {
+    "cf_standard_name": "frequency_of_lightning_flashes_per_unit_area",
+    "variable_root_name": "flashrate",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "record_id": "recGJ9wvqCClHnvXM",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "day.noaahi2mmax",
+    "Physical Parameter": [
+      "recI7VgF6Sy7RpHCN"
+    ],
+    "CF Standard Name (from MIP Variables)": "heat_index_of_air_temperature",
+    "Title": "max 2m daily NOAA heat index",
+    "Description": "max 2m daily NOAA heat index \nThe perceived air temperature when relative humidity is taken into consideration (which makes it feel hotter than the actual air temperature).\nThe heat index is only defined when the ambient air temperature is at or above 299.817 K.\nNOAA heat index = -42.379 + 2.04901523(T) + 10.14333127(R) - 0.22475541(T)(R) - 6.83783e-3 sqr(T)\u00a0- 5.481717e-2 sqr(R)\u00a0+ 1.22874e-3 sqr(T) (R) + 8.5282e-4 (T) sqr(R)\u00a0- 1.99e-6 sqr(T) sqr(R)\nwhere T is 2 m temperature (degrees F), R is relative humidity (%)\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rec7wqN9JO80dJLik"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reccQJrfggwyzyuuF"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "NOAA heat index =\u00a0-42.379 + 2.04901523T + 10.14333127R - 0.22475541TR - 6.83783 x 10-3T2\u00a0- 5.481717 x 10-2R2\u00a0+ 1.22874 x 10-3T2R + 8.5282 x 10-4TR2\u00a0- 1.99 x 10-6T2R2\nwhere T is 2 m temperature (degrees F), R is relative humidity (%).\nThe heat index is only defined when the ambient air temperature is at or above 299.817 K.\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rechhy6KHmOcnIBFU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Atmosphere",
+      "Impacts & adaptation"
+    ],
+    "Atmosphere author team review": "In progress",
+    "Impacts & adaptation author team review": "In progress",
+    "Cross-thematic group review comment": "Should the description include the calculation? [CA]?\n\nShould the coordinate 2m? [CA]",
+    "CMIP7 Variable Groups": "baseline_daily_junk, Heat_Indices",
+    "UID": "83bbfbd4-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-15T17:33:21.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "degC"
+    ],
+    "CMIP7 Compound Name": "atmos.noaahimax.tstat-h2m-hxy-u.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Health Impacts",
+    "Experiment Groups (from Opportunity)": "deck, historical, scenarios, damip_experiment_group, dcpp, aerchemmip, highresmip2-ia",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, 1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, amip-piForcing, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, historical, dcppB-forecast-cmip6, piClim-anthro, piControl, dcppB-forecast-cmip6, hist-piAer, hist-piAQ, piClim-CH4, esm-scen7-vlho-AQ, piClim-aer, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time, height2m",
+    "Status": "New",
+    "Branded Variable Name": "noaahimax_tstat-h2m-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "noaahimax"
+  },
+  "resolved_data": {
+    "cf_standard_name": "heat_index_of_air_temperature",
+    "variable_root_name": "noaahi2mmax",
+    "units": "",
+    "realm": ""
+  }
+}

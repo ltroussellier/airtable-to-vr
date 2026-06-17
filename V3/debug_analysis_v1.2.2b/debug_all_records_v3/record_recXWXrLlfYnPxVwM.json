@@ -1,0 +1,71 @@
+{
+  "record_id": "recXWXrLlfYnPxVwM",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hr.tntr",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "rec4XWTihkR033Lls"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_air_temperature_due_to_radiative_heating",
+    "Title": "Tendency of Air Temperature Due to Radiative Heating",
+    "Description": "Model levels or plev\\_27\n",
+    "Spatial Shape": [
+      "recEA2Ck7lYZ9vsDg"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recgaMbMOhCao3mR3"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recubFAMTAWyFMsVB"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6: compound name,\n",
+    "Provenance": "HighResMIP [1hr_strat]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recgyKgOmMbUgk4Ce"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "HighResMIP"
+    ],
+    "UID": "8bb109c2-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "reciPhcxeakNVntJ9"
+    ],
+    "Link to Ranking": [
+      "rec1BK694X2gHoa32"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 161779.68,
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.tntr..1hr.",
+    "Temporal Sampling Rate": "87600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "27",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev27, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "tntr"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_air_temperature_due_to_radiative_heating",
+    "variable_root_name": "tntr",
+    "units": "",
+    "realm": ""
+  }
+}

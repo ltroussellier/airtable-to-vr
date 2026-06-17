@@ -1,0 +1,65 @@
+{
+  "record_id": "recAW7kNNntwdu2Mm",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "AERmon.tntrlcs",
+    "Physical Parameter": [
+      "recU6s7xes2z4Axoy"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_air_temperature_due_to_longwave_heating_assuming_clear_sky",
+    "Title": "Tendency of Air Temperature Due to Clear Sky Longwave Radiative Heating",
+    "Description": "clear-sky longwave heating rates\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8PrPg7U6V50s1D"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Identical to AERmon.tntrl but for clear-sky radiation.\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Atmosphere"
+    ],
+    "UID": "83bbfbea-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-18T20:12:14.000Z",
+    "Size": 492.47999999999996,
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "CMIP7 Compound Name": "aerosol.tntrlcs..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "tntrlcs"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_air_temperature_due_to_longwave_heating_assuming_clear_sky",
+    "variable_root_name": "tntrlcs",
+    "units": "",
+    "realm": ""
+  }
+}

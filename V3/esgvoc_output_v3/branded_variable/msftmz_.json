@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "msftmz_",
+  "type": "branded_variable",
+  "drs_name": "msftmz_",
+  "cf_standard_name": "ocean_meridional_overturning_mass_streamfunction",
+  "cf_units": "kg s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "msftmz",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Overturning mass streamfunction arising from all advective mass transport processes, resolved and parameterized.\n",
+  "dimensions": [
+    "latitude",
+    "olevel",
+    "basin",
+    "time"
+  ],
+  "cell_methods": "recpQntI8Rj92dKKQ",
+  "cell_measures": "",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Odec.msftmz",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

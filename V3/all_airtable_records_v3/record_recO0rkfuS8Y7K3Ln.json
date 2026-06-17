@@ -1,0 +1,72 @@
+{
+  "record_id": "recO0rkfuS8Y7K3Ln",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Odec.thetaoga",
+    "Min Rank": "1297",
+    "Physical Parameter": [
+      "recTJESwZETRLQIIZ"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_water_potential_temperature",
+    "Title": "Global Average Sea Water Potential Temperature",
+    "Description": "Diagnostic should be contributed even for models using conservative temperature as prognostic field\n",
+    "Spatial Shape": [
+      "recbjX919DEtLxtUF"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8V3mckONBDqVvp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectHjXyV1w1WxoU0"
+    ],
+    "Processing Note": "Note change from CMIP5 K to CMIP6 C. CHANGE SINCE CMIP6 in Dimensions - CMIP6:time CMIP7:olevel time,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:degC CMIP7:null,\n",
+    "Provenance": "Odec ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cross-thematic group review comment": "https://github.com/cmip6dr/cmip7_forward_look/issues/70",
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "Rank by File Count": "1370",
+    "Rank by Volume": "1297",
+    "Rank by Submissions": "1463",
+    "UID": "47953134-bb0b-11e6-8316-5980f7b176d1",
+    "CMIP7 Frequency": [
+      "recL1Cc1KX7qeYwxD"
+    ],
+    "Link to Ranking": [
+      "rec5cyMPvrPKpmkbl"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 4.9999999999999996e-05,
+    "Units (from Physical Parameter)": [
+      "degC"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean.thetao..dec.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "1",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "thetao"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_water_potential_temperature",
+    "variable_root_name": "thetaoga",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "tas_tavg-h2m-hxy-u",
+  "type": "branded_variable",
+  "drs_name": "tas_tavg-h2m-hxy-u",
+  "cf_standard_name": "air_temperature",
+  "variable_root_name": "tas",
+  "branding_suffix_name": "tavg-h2m-hxy-u",
+  "description": "Temperature at surface",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "height2m"
+  ],
+  "cell_methods": "area: time: mean",
+  "temporal_label_id": "tavg",
+  "vertical_label_id": "h2m",
+  "horizontal_label_id": "hxy",
+  "area_label_id": "u",
+  "realm": "atmos"
+}

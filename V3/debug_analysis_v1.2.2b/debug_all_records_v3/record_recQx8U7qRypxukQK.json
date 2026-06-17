@@ -1,0 +1,82 @@
+{
+  "record_id": "recQx8U7qRypxukQK",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.cldnci",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recDTT8gdw9qPOoF4"
+    ],
+    "CF Standard Name (from MIP Variables)": "number_concentration_of_ice_crystals_in_air_at_ice_cloud_top",
+    "Title": "Ice Crystal Number Concentration of Cloud Tops",
+    "Description": "Concentration 'as seen from space' over ice-cloud portion of grid cell.  This is the value from uppermost model layer with ice cloud or, if available, it is the sum over all ice cloud tops, no matter where they occur, as long as they are seen from the top of the atmosphere. Weight by total ice cloud top fraction (as seen from TOA) of each time sample when computing monthly mean.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m-3 CMIP7:null,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where cloud,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where cloud (mean over the portion of the cell containing ice topped cloud, as seen from top of atmosphere),\n",
+    "Provenance": "CFMIP [aeroDay_2d]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recrIpMwG15An3fdL"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "REJECTED-CFMIP_baseline, CFMIP-aero",
+    "UID": "7d8c38bc-1ab7-11e7-8dfc-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recHLWvdFW1w7rMQ4"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "m-3"
+    ],
+    "Flag - known issue": true,
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.cldnci.tavg-u-hxy-cl.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, time",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/62",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "cldnci_tavg-u-hxy-cl",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "cldnci"
+  },
+  "resolved_data": {
+    "cf_standard_name": "number_concentration_of_ice_crystals_in_air_at_ice_cloud_top",
+    "variable_root_name": "cldnci",
+    "units": "",
+    "realm": ""
+  }
+}

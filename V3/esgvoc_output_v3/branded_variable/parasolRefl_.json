@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "parasolRefl_",
+  "type": "branded_variable",
+  "drs_name": "parasolRefl_",
+  "cf_standard_name": "toa_bidirectional_reflectance",
+  "cf_units": "1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "parasolRefl",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "PARASOL Reflectance\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "sza5",
+    "time1"
+  ],
+  "cell_methods": "rec2TLeS4P1sIo7u6",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "E3hrPt.parasolRefl",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

@@ -1,0 +1,74 @@
+{
+  "record_id": "rec8gCzLSW107MX7l",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.bsi",
+    "Min Rank": "152",
+    "Physical Parameter": [
+      "recgkPuuYyxpojuwE"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_concentration_of_particulate_matter_expressed_as_silicon_in_sea_water",
+    "Title": "Mole Concentration of Particulate Organic Matter Expressed as Silicon in Sea Water",
+    "Description": "sum of particulate silica component concentrations\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Concentrations of all 3D tracers in the uppermost ocean layer. See first table in Oyr for a complete list of these tracers.  \"Tracer\"  concentations should be reported even if they are diagnosed rather than prognostically calculated.\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-3 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "C4MIP",
+      "CMIP5"
+    ],
+    "Rank by File Count": "743",
+    "Rank by Volume": "152",
+    "Rank by Submissions": "727",
+    "UID": "ba9fe13c-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "reccMGzQTQ2GK0kay"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 410.4,
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem...mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_concentration_of_particulate_matter_expressed_as_silicon_in_sea_water",
+    "variable_root_name": "bsi",
+    "units": "",
+    "realm": ""
+  }
+}

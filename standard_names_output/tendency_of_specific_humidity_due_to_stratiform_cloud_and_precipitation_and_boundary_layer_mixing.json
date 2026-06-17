@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "tendency_of_specific_humidity_due_to_stratiform_cloud_and_precipitation_and_boundary_layer_mixing": {
+      "units": "s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "tnhusscpbl": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-al-hs-u": {
+              "brand_description": "To be specified only in  models which do not separate budget terms for stratiform cloud, precipitation and boundary layer schemes.  Includes all bounday layer terms including and diffusive terms.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "alevel",
+                "site",
+                "time1"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "al",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

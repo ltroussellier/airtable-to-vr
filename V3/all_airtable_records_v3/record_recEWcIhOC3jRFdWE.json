@@ -1,0 +1,76 @@
+{
+  "record_id": "recEWcIhOC3jRFdWE",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "EdayZ.tntmp",
+    "Physical Parameter": [
+      "recoXqb3bHbTOO62N"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_air_temperature_due_to_model_physics",
+    "Title": "Zonal mean tendency of air temperature due to model physics",
+    "Description": "Zonal mean tendency of air temperature due to model physics, with the extended number of vertical levels\n",
+    "Spatial Shape": [
+      "rec3ANEmWx0SvZauH"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recmB8t4dzORUUxJI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "This is the total temperature tendency due to parameterized physics, which is the sum of contributes from all relevant parameterizations. We ask that in the Essential Model Documentation modelling centers specify the parameterized process contributing to this tendency, and (where applicable) specific values of their tunable parameters used for the simulation.\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec0LZ3kztZluVFST"
+    ],
+    "Comments": [
+      "rec6CJjZ6JeZ0rMWo"
+    ],
+    "Theme": [
+      "Atmosphere"
+    ],
+    "Atmosphere author team review": "In progress",
+    "Cross-thematic group review comment": "JA: ok. Processing note updated as agreed with Petr.",
+    "CMIP7 Variable Groups": "dynvar_basic",
+    "UID": "83bbfc89-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-06T11:56:09.000Z",
+    "Size": 25.622999999999998,
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.tntmp.tavg-p39-hy-air.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "180",
+    "Vertical Dimension": "39",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Atmospheric dynamics and variability ",
+    "Experiment Groups (from Opportunity)": "dynvar",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, scen7-hc, historical, scen7-mc, g7-1p5K-sai, piControl, esm-hist, esm-piControl, esm-scen7-hc, esm-scen7-mc, scen7-lc, scen7-mlc, esm-scen7-lc, esm-scen7-mlc, scen7-hc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext",
+    "Dimensions": "latitude, plev39, time",
+    "Status": "New",
+    "Branded Variable Name": "tntmp_tavg-p39-hy-air",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tntmp"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_air_temperature_due_to_model_physics",
+    "variable_root_name": "tntmp",
+    "units": "",
+    "realm": ""
+  }
+}

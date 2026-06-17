@@ -1,0 +1,67 @@
+{
+  "record_id": "recQslgStBSovh3Eg",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Ofx.ugrido",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "rectDS2uygB4Hd4Iz"
+    ],
+    "CF Standard Name (from MIP Variables)": "longitude",
+    "Title": "UGRID Grid Specification",
+    "Description": "Provide for models with unstructured grids only\n",
+    "Spatial Shape": [
+      "rec7yqH9QMCpDQIBO"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recQXsFsBHVzggfzx"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recI0zNLshg0PYm41"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:null CMIP7:area: point, CHANGE SINCE CMIP6 in Cell Measures - CMIP6:--UGRID CMIP7:area: areacello, CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude CMIP7:longitude latitude olevhalf,\n",
+    "Provenance": "scanDreq.py",
+    "Temporal Shape": [
+      "recWkMQsqHF3CzF86"
+    ],
+    "Cell Methods": [
+      "recTDdIgvBP9Nno7Z"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP"
+    ],
+    "UID": "55e71213b0f6e3e098a0f0112beb2d50c2732f0a",
+    "CMIP7 Frequency": [
+      "recUFLshlImy2iWmL"
+    ],
+    "Link to Ranking": [
+      "reclE7Mb56uHthzCl"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 3.42,
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean...fx.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevhalf",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "longitude",
+    "variable_root_name": "ugrido",
+    "units": "",
+    "realm": ""
+  }
+}

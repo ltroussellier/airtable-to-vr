@@ -1,0 +1,83 @@
+{
+  "record_id": "rechDduYxPMFM85n4",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.clws",
+    "Min Rank": "450",
+    "Physical Parameter": [
+      "recwcauzd6LW7egLg"
+    ],
+    "CF Standard Name (from MIP Variables)": "mass_fraction_of_stratiform_cloud_liquid_water_in_air",
+    "Title": "Mass Fraction of Stratiform Cloud Liquid Water",
+    "Description": "Calculated as the mass of stratiform cloud liquid water in the grid cell divided by the mass of air (including the water in all phases) in the grid cell.  This includes precipitating hydrometeors ONLY if the precipitating hydrometeors affect the calculation of radiative transfer in model.\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckCAe99sVsEpuTK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CF3hr ((isd.003))",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "cfmip_3hr, clouds_basic_instantaneous",
+    "Rank by File Count": "1313",
+    "Rank by Volume": "450",
+    "Rank by Submissions": "1295",
+    "UID": "baab0d64-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recpiSO8qOYYcN4zO"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 119836.79999999999,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "CMIP7 Compound Name": "atmos.clws.tpt-l-hxy-u.3hr.GLB",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, radiation & precipitation\"",
+    "Experiment Groups (from Opportunity)": "historical, scenarios",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, alevel, time1",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "clws_tpt-l-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "clws"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mass_fraction_of_stratiform_cloud_liquid_water_in_air",
+    "variable_root_name": "clws",
+    "units": "",
+    "realm": ""
+  }
+}

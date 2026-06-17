@@ -1,0 +1,86 @@
+{
+  "record_id": "reciNTauTql1pCgrI",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Esubhr.tntd",
+    "Link to Ranking": [
+      "recLD74QGAmfgYuxV"
+    ],
+    "Physical Parameter": [
+      "recKhZvziCrIp6mWg"
+    ],
+    "Title": "Tendency of Air Temperature Due to Numerical Diffusion",
+    "Description": "alevel site time1\n",
+    "Spatial Shape": [
+      "recSrPQTZScwbjfvk"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec6FdpYnGqGsBCVX"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recXYrYENz7pmWqdT"
+    ],
+    "UID": "8b8a034a-4a5b-11e6-9cd2-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:subhrPt CMIP7:subhr,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFMIP [CFsubhr_new]",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "recGGSOPBeRfyIAxz"
+    ],
+    "CMIP7 Variable Groups": [
+      "recsvDzOfmc6oJGuh"
+    ],
+    "Temporal Sampling Rate": 262800,
+    "Horizontal Mesh": 120,
+    "Vertical Dimension": 60,
+    "Size": 1892.1599999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1599
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recAGVUCl35uY4KEt"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "rec3UNkvGZdYy4uHP"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.subhr.tntd_tpt-l-hxys-u",
+    "Branded Variable Name": "tntd_tpt-l-hxys-u",
+    "Dimensions": "alevel, site, time1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recAGVUCl35uY4KEt",
+    "variable_root_name": "tntd",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: point time: point",
+    "cell_measures": ""
+  }
+}

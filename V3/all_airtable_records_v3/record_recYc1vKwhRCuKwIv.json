@@ -1,0 +1,72 @@
+{
+  "record_id": "recYc1vKwhRCuKwIv",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.v2",
+    "Min Rank": "500",
+    "Physical Parameter": [
+      "recLrVfeUXmZbb3hP"
+    ],
+    "CF Standard Name (from MIP Variables)": "square_of_northward_wind",
+    "Title": "Mean-Squared Northward Wind Speed",
+    "Description": "v\\*v\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m2 s-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "HighResMIP [Amon_sparc]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "HighResMIP"
+    ],
+    "Rank by File Count": "1437",
+    "Rank by Volume": "500",
+    "Rank by Submissions": "956",
+    "UID": "8baf330e-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recsWua8ZGGapVFiF"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 492.47999999999996,
+    "Units (from Physical Parameter)": [
+      "m2 s-2"
+    ],
+    "CMIP7 Compound Name": "atmos...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevel, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "square_of_northward_wind",
+    "variable_root_name": "v2",
+    "units": "",
+    "realm": ""
+  }
+}

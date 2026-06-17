@@ -1,0 +1,71 @@
+{
+  "record_id": "recf1zfXldvoLEMwk",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.ta",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "reckUZ0RJ96xKMcVZ"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_temperature",
+    "Title": "Air Temperature",
+    "Description": "Temperature on pressure levels\n",
+    "Spatial Shape": [
+      "recyKtKcf7G4B86os"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6: compound name,\n",
+    "Provenance": "HighResMIP [3hrPlev]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recgyKgOmMbUgk4Ce"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "HighResMIP"
+    ],
+    "UID": "f2a303d0-26b8-11e7-8344-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recRfbD4jJW0lvZvr"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 13980.96,
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.ta..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "7",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev7h, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "ta"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_temperature",
+    "variable_root_name": "ta",
+    "units": "",
+    "realm": ""
+  }
+}

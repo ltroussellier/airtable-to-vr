@@ -1,0 +1,97 @@
+{
+  "record_id": "recSkRJT58j0ZZzxQ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.dpco2",
+    "Min Rank": "355",
+    "Physical Parameter": [
+      "recPFeD3szIBE4QL6"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_carbon_dioxide_partial_pressure_difference_between_sea_water_and_air",
+    "Title": "Delta CO2 Partial Pressure",
+    "Description": "Difference in partial pressure of carbon dioxide between sea water and air.  The partial pressure of a dissolved gas in sea water is the partial pressure in air with which it would be in equilibrium. \n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rece3ISIXdShIMuSy"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Difference between atmospheric and oceanic partial pressure of CO2 (positive meaning ocean > atmosphere)\n\nCHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time depth0m CMIP7:longitude latitude time  depth0m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "C4MIP",
+      "CMIP5"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CDRMIP"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "PMIP"
+    ],
+    "CMIP7 Variable Groups": "marine_bgc_baseline",
+    "Rank by File Count": "355",
+    "Rank by Volume": "546",
+    "Rank by Submissions": "481",
+    "UID": "baa0cbc4-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recZxIrzqra8Sxdh2"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.dpco2.tavg-u-hm-sea.mon.GLB",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "depth"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Changes in marine biogeochemical cycles and ecosystem processes, Climate impacts on marine biodiversity and ecosystems",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, picontrol, scenarios_extensions-low-medium-high, historical, scenarios, picontrol",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, scen7-hc-ext, scen7-mc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-lc-ext, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl",
+    "Dimensions": "longitude, latitude, time, depth0m",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "dpco2_tavg-u-hm-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "dpco2"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_carbon_dioxide_partial_pressure_difference_between_sea_water_and_air",
+    "variable_root_name": "dpco2",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "record_id": "recWB4ube9P3LmEdM",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "IfxAnt.areacellg",
+    "Link to Ranking": [
+      "recT2H6mawUutg3V7"
+    ],
+    "Physical Parameter": [
+      "recsmyd4Pys3KKIkB"
+    ],
+    "Title": "Grid-Cell Area for Ice Sheet Variables",
+    "Description": "Cell areas any grid used to report ice sheet variables. These cell areas should be defined to enable exact calculation of area integrals (e.g., of vertical fluxes of energy at the surface and top of the atmosphere)\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recRMFHOdoAy9dCS6"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec5pHnNrXEA58Vzb"
+    ],
+    "UID": "d5b3804a-c78d-11e6-9b25-5404a60d96b5",
+    "Provenance": "ISMIP6 [IfxAnt]",
+    "Temporal Shape": [
+      "recXIpg8AwTuHdcDh"
+    ],
+    "Cell Methods": [
+      "recIzLGVdmcS5FX6J"
+    ],
+    "CMIP7 Variable Groups": [
+      "recnkFJnKj775GQAf"
+    ],
+    "Temporal Sampling Rate": 1,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 0.0684,
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recWZZrkhpc0JNzM6"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recV4Z5CcaAXCAvIq"
+    ],
+    "CMIP7 Frequency": [
+      "recvRILFMdURuv40D"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWGd1fwbr9YhBMA"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "m2"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "rec0KRGZsNEruEeeC",
+      "recoH7846lX43Fmac",
+      "recvmVtoQKim8YTIx",
+      "recOmLZL8jjjrRFHm",
+      "recf0Y1yypl8cpDwp",
+      "recgG3k3qumao8oud",
+      "recOsWqiDvsuMYuun",
+      "recu1khU2L7SmD5BW",
+      "recl1K0BXvgQjMCI8"
+    ],
+    "CMIP7 Compound Name": "land.fx.areacellg_ti-u-hxy-u",
+    "Branded Variable Name": "areacellg_ti-u-hxy-u",
+    "Dimensions": "longitude, latitude"
+  },
+  "resolved_data": {}
+}

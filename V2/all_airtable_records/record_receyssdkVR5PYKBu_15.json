@@ -1,0 +1,123 @@
+{
+  "record_id": "receyssdkVR5PYKBu",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "LImon.hfdsn",
+    "Link to Ranking": [
+      "reciM5vWzHV2Ss0Gu"
+    ],
+    "Physical Parameter": [
+      "recH3UXmenY172NLA"
+    ],
+    "Title": "Downward Heat Flux into Snow Where Land over Land",
+    "Description": "the net downward heat flux from the atmosphere into the snow that lies on land divided by the land area in the grid cell; reported as missing for snow-free land regions or where the land fraction is 0.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recZcwyt1tZ22hvbQ"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "baaed890-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Modeling Realm - CMIP6:land, landIce CMIP7:land, ocean,\n",
+    "Positive Direction": "down",
+    "Provenance": "LImon ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec4nLyaEUpcNukJq"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recVP6dGuro65KCCM",
+      "recE2O3OSNzjbAmGX"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 8.208,
+    "Modelling Realm - Primary": [
+      "reciCWqLml00LpGnx"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      179
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recBIa7RSmbmk1CRS"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recalM5bbhPtOTfFg",
+      "rech22ehBs1tN67u4",
+      "recalM5bbhPtOTfFg"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "recNMLreoG32AhWBZ",
+      "rec5rAW3WG7TiUlRi",
+      "rec8NqodsUftAuRbk",
+      "recFvMwjcm9rDYMni",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec5rAW3WG7TiUlRi"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modelling Realm - Secondary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "CMIP7 Compound Name": "landIce.mon.hfdsn_tavg-u-hxy-lnd",
+    "Branded Variable Name": "hfdsn_tavg-u-hxy-lnd",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recBIa7RSmbmk1CRS",
+    "variable_root_name": "hfdsn",
+    "units": "",
+    "realm": "landice",
+    "cell_methods": "area: mean where land time: mean",
+    "cell_measures": "area: areacella"
+  }
+}

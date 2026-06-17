@@ -1,0 +1,84 @@
+{
+  "record_id": "recGAG5Q4C50G6wt0",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFsubhr.tntscpbl",
+    "Link to Ranking": [
+      "recNLG4HZU4Tszh0q"
+    ],
+    "Physical Parameter": [
+      "recDw9tcGSNWcm0A0"
+    ],
+    "Title": "Tendency of Air Temperature Due to Stratiform Cloud and Precipitation and Boundary Layer Mixing",
+    "Description": "To be specified only in  models which do not separate cloud, precipitation and boundary layer terms.  Includes all boundary layer terms including diffusive ones.\n",
+    "Spatial Shape": [
+      "recSrPQTZScwbjfvk"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recnRMVQiSGJLUk7U"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recXYrYENz7pmWqdT"
+    ],
+    "UID": "a9556ca4-817c-11e6-a4e2-5404a60d96b5",
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:subhrPt CMIP7:subhr,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFsubhr ((isd.003))",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "recGGSOPBeRfyIAxz"
+    ],
+    "CMIP7 Variable Groups": [
+      "recsvDzOfmc6oJGuh"
+    ],
+    "Temporal Sampling Rate": 262800,
+    "Horizontal Mesh": 120,
+    "Vertical Dimension": 60,
+    "Size": 1892.1599999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      364
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recpMlwFaPdxZtuKe"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "rec3UNkvGZdYy4uHP"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.subhr.tntscpbl_tpt-l-hxys-u",
+    "Branded Variable Name": "tntscpbl_tpt-l-hxys-u",
+    "Dimensions": "alevel, site, time1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recpMlwFaPdxZtuKe",
+    "variable_root_name": "tntscpbl",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

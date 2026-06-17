@@ -1,0 +1,106 @@
+{
+  "record_id": "recE4Ah8DeeDIYK3D",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.clmisr",
+    "Link to Ranking": [
+      "receM8EA96akj6OUB"
+    ],
+    "Physical Parameter": [
+      "rec3S37dvMf8DXtix"
+    ],
+    "Title": "Percentage Cloud Cover as Calculated by the MISR Simulator (Including Error Flag)",
+    "Description": "MISR cloud area fraction\n",
+    "Spatial Shape": [
+      "recQJf5ASt8hUngwO"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recwlLyYxrvL2PPM4"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "8b8a51ce-4a5b-11e6-9cd2-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where air,\n",
+    "Provenance": "CFMIP [CFmonExtra]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec1bnMzagHnrQRNb"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recKiqsvydRyg1BkW"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 16,
+    "Size": 919.2959999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      839
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recKtzxk3ZKWMwUX9"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.mon.clmisr_tavg-h16-hxy-air",
+    "Branded Variable Name": "clmisr_tavg-h16-hxy-air",
+    "Dimensions": "longitude, latitude, alt16, tau, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recKtzxk3ZKWMwUX9",
+    "variable_root_name": "clmisr",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: time: mean where air",
+    "cell_measures": "area: areacella"
+  }
+}

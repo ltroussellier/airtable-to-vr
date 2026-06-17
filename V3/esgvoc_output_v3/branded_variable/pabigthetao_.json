@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "pabigthetao_",
+  "type": "branded_variable",
+  "drs_name": "pabigthetao_",
+  "cf_standard_name": "sea_water_added_conservative_temperature",
+  "cf_units": "degC",
+  "cf_sn_status": "approved",
+  "variable_root_name": "pabigthetao",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "A passive tracer in an ocean model whose surface flux does not come from the atmosphere but is imposed externally upon the simulated climate system. The surface flux is expressed as a heat flux and converted to a passive tracer increment as if it were a heat flux being added to conservative temperature. The passive tracer is transported within the ocean as if it were conservative temperature. The passive tracer is zero in the control climate of the model. \n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevel",
+    "time"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "recxdGFHrfcEVyUXq",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.pabigthetao",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

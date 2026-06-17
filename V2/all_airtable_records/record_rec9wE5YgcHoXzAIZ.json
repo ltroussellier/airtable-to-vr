@@ -1,0 +1,102 @@
+{
+  "record_id": "rec9wE5YgcHoXzAIZ",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.phalf",
+    "Link to Ranking": [
+      "rec0iLaggdOI50zAA"
+    ],
+    "Physical Parameter": [
+      "recZGD7kWUu2ZmImn"
+    ],
+    "Title": "Pressure on Model Half-Levels",
+    "Description": "Air pressure on model half-levels\n",
+    "Spatial Shape": [
+      "recOieih8cPZEjBPo"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rechG68ZcbaFKg2xH"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recK05YA5DHiMbB5u"
+    ],
+    "UID": "bab33d04-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:monC CMIP7:mon,\n",
+    "Table Section (CMIP6)": "Amon_oth",
+    "Provenance": "Amon ((isd.003))",
+    "Temporal Shape": [
+      "recSCJKcum2FMH5CY"
+    ],
+    "Cell Methods": [
+      "rec2YgLlBpyK5B0zU"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recKiqsvydRyg1BkW"
+    ],
+    "Temporal Sampling Rate": 12,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 49.248,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      461
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recO5oGjHhHDICG9J"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec7VAfpERND2rLFG",
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec2bttx8QyJR1bOC",
+      "recdjI4C64yHNe5IS",
+      "rectcDhxkK6PHaD8v",
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recg41XRjGaoRQong",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.mon.phalf_tclm-l-hxy-u",
+    "Branded Variable Name": "phalf_tclm-l-hxy-u",
+    "Dimensions": "longitude, latitude, alevhalf, time2"
+  },
+  "resolved_data": {}
+}

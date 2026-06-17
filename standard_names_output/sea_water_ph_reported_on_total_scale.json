@@ -1,0 +1,102 @@
+{
+  "standard_name": {
+    "sea_water_ph_reported_on_total_scale": {
+      "units": "1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "phos": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ols-hxy-sea": {
+              "brand_description": "Near surface negative log10 of hydrogen ion concentration with the concentration expressed as mol H kg-1.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "osurf"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ols",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        },
+        "ph200": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-op20bar-hxy-sea": {
+              "brand_description": "negative log10 of hydrogen ion concentration with the concentration expressed as mol H kg-1.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "op20bar"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "op20bar",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        },
+        "ph": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "negative log10 of hydrogen ion concentration with the concentration expressed as mol H kg-1.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        },
+        "phosSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ols-hxy-sea": {
+              "brand_description": "negative log10 of hydrogen ion concentration with the concentration expressed as mol H kg-1.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "osurf"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ols",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

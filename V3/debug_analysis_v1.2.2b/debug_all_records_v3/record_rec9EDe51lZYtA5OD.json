@@ -1,0 +1,72 @@
+{
+  "record_id": "rec9EDe51lZYtA5OD",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Efx.siltfrac",
+    "Min Rank": "1463",
+    "Physical Parameter": [
+      "recCzmpdaaEEbUm1f"
+    ],
+    "CF Standard Name (from MIP Variables)": "volume_fraction_of_silt_in_soil",
+    "Title": "Silt Fraction",
+    "Description": "Volume fraction of silt in soil\n",
+    "Spatial Shape": [
+      "rec4PzMqaxeaIzKGE"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recmykmEOcWZ9rPLp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recI0zNLshg0PYm41"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LS3MIP [fxLS3MIP]",
+    "Temporal Shape": [
+      "recWkMQsqHF3CzF86"
+    ],
+    "Cell Methods": [
+      "recfYDayRm62sFUsp"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LS3MIP"
+    ],
+    "Rank by File Count": "1619",
+    "Rank by Volume": "1829",
+    "Rank by Submissions": "1463",
+    "UID": "819641f0-f906-11e6-a176-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recUFLshlImy2iWmL"
+    ],
+    "Link to Ranking": [
+      "rec4r2xyNeXdEzZdA"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.4104,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "CMIP7 Compound Name": "atmos...fx.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "6",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, sdepth",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "volume_fraction_of_silt_in_soil",
+    "variable_root_name": "siltfrac",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "record_id": "receRJcyuP7LTH4HU",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.tsl",
+    "Link to Ranking": [
+      "recQtNwhGVqTvI9bq"
+    ],
+    "Physical Parameter": [
+      "recRkidcpsAlfmKIF"
+    ],
+    "Title": "Temperature of Soil",
+    "Description": "Temperature of each soil layer.  Reported as \"missing\" for grid cells occupied entirely by \"sea\".\n",
+    "Spatial Shape": [
+      "recKUKReSHv8BLsnW"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec47TIBdGAR3Escu"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "d227e094-4a9f-11e6-b84e-ac72891c3257",
+    "Provenance": "LS3MIP [LEday]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec4nLyaEUpcNukJq"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rec5ih23k8a66JO70",
+      "recTrQhOkxg1bDDeH"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 6,
+    "Size": 1497.96,
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      197
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recP7aeFSgk2AGigs"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recnv1VejtM2DqnGn",
+      "recYVTdTqNmapVVdt"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "recscY3wCB0kBrM5y",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recIo0rGo3G2sfJSM",
+      "recOTlw4AY0J5Fi6P",
+      "reckpVQitN1RJq1vO",
+      "recdtiHPIhxaj2vNi",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "List of Experiments": [
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recA9dS373yxJMg73",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recEMuumSu3TA2hCo",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O",
+      "recixNj3P46BURPuZ",
+      "reckyttPVobSxEOcv",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recfNAXLDgQjU79NW",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recOmLZL8jjjrRFHm",
+      "recoH7846lX43Fmac",
+      "recPHGA2AdpcR9hwk",
+      "recf0Y1yypl8cpDwp",
+      "recvmVtoQKim8YTIx",
+      "recv0EY1gJNfmtiVk",
+      "recgG3k3qumao8oud",
+      "recOsWqiDvsuMYuun"
+    ],
+    "CMIP7 Compound Name": "land.day.tsl_tavg-l-hxy-lnd",
+    "Branded Variable Name": "tsl_tavg-l-hxy-lnd",
+    "Dimensions": "longitude, latitude, sdepth, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recP7aeFSgk2AGigs",
+    "variable_root_name": "tsl",
+    "units": "",
+    "realm": "recoltosnidfww9js"
+  }
+}

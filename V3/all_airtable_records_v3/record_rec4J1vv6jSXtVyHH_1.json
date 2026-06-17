@@ -1,0 +1,78 @@
+{
+  "record_id": "rec4J1vv6jSXtVyHH",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oyr.expp",
+    "Min Rank": "746",
+    "Physical Parameter": [
+      "reciGyS3lbiaBT2Qb"
+    ],
+    "CF Standard Name (from MIP Variables)": "sinking_mole_flux_of_particulate_organic_phosphorus_in_sea_water",
+    "Title": "Sinking Particulate Organic Phosphorus Flux",
+    "Description": "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.   'Sinking' is the gravitational settling of particulate matter suspended in a liquid. A sinking flux is positive downwards and is calculated relative to the movement of the surrounding fluid.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec4iDxAbcIUCK2qe"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recLkCHAP4sz4DjdD"
+    ],
+    "Processing Note": "Those who wish to record vertical velocities and vertical fluxes on ocean half-levels may do so. If using CMOR3 you will be required to specify artificial bounds (e.g. located at full model levels) to avoid an error exit.\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "down",
+    "Provenance": "Oyr ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5",
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1365",
+    "Rank by Volume": "746",
+    "Rank by Submissions": "1463",
+    "UID": "ba9ead44-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "recDR8O8qHw0jB0kj"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 34.199999999999996,
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem...yr.",
+    "Table Section (CMIP6)": "Oyr_3dtr",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sinking_mole_flux_of_particulate_organic_phosphorus_in_sea_water",
+    "variable_root_name": "expp",
+    "units": "",
+    "realm": ""
+  }
+}

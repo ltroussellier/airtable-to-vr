@@ -1,0 +1,91 @@
+{
+  "record_id": "recaEoCjwO3KBMx2U",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.co2",
+    "Min Rank": "259",
+    "Physical Parameter": [
+      "recV85EZ7tD9v1Ni6"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_fraction_of_carbon_dioxide_in_air",
+    "Title": "Mole Fraction of CO2",
+    "Description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.\n",
+    "Spatial Shape": [
+      "recAJTPKQTjvOpsr8"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec2ZlMmpB0BNZT2U"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "For some simulations (e.g., prescribed concentration pi-control run), this will not vary from one year to the next, and so report instead the variable described in the next table entry.  If spatially uniform, omit this field, but report Total Atmospheric Mass of CO2 (see the table entry after the next one).  Are these the preferred units or should it be a unitless fraction?  Should this field be reported instead on model levels?  Or should we also require either the vertically integrated mole fraction (or mass?) of this species or the vertically integrated globally averaged mole fraction (or mass?)?\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol mol-1 CMIP7:null,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:time: mean CMIP7:area: time: mean where air,\n",
+    "Provenance": "Amon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP",
+      "CMIP",
+      "CMIP5",
+      "PMIP"
+    ],
+    "CMIP7 Variable Groups": "REJECTED-CFMIP_baseline, ref_earth_system, CFMIP-monthly",
+    "Rank by File Count": "327",
+    "Rank by Volume": "259",
+    "Rank by Submissions": "593",
+    "UID": "baab23da-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rectTJRG7QiYzQLbI"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 155.952,
+    "Units (from Physical Parameter)": [
+      "mol mol-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modeling Realm - Secondary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP7 Compound Name": "atmos.co2.tavg-p19-hxy-air.mon.GLB",
+    "Conditional": true,
+    "Table Section (CMIP6)": "Amon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "19",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Rapid Evaluation Framework, \"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "fast-track, deck, deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, plev19, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "co2_tavg-p19-hxy-air",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "co2"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_fraction_of_carbon_dioxide_in_air",
+    "variable_root_name": "co2",
+    "units": "",
+    "realm": ""
+  }
+}

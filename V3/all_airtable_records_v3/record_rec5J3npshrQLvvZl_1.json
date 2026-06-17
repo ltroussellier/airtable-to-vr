@@ -1,0 +1,71 @@
+{
+  "record_id": "rec5J3npshrQLvvZl",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.zg",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recMz4uOAC8skoKzp"
+    ],
+    "CF Standard Name (from MIP Variables)": "geopotential_height",
+    "Title": "Geopotential Height",
+    "Description": "Geopotential is the sum of the specific gravitational potential energy relative to the geoid and the specific centripetal potential energy. Geopotential height is the geopotential divided by the standard acceleration due to gravity. It is numerically similar to the altitude (or geometric height) and not to the quantity with standard name height, which is relative to the surface.\n",
+    "Spatial Shape": [
+      "recEA2Ck7lYZ9vsDg"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6: compound name,\n",
+    "Provenance": "HighResMIP [Amon_diag]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "reczxK3SCSq1vFJiH"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "HighResMIP"
+    ],
+    "UID": "8bafe740-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recmSdIULryHVajM9"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 221.61599999999999,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.zg..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "27",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev27, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "zg"
+  },
+  "resolved_data": {
+    "cf_standard_name": "geopotential_height",
+    "variable_root_name": "zg",
+    "units": "",
+    "realm": ""
+  }
+}

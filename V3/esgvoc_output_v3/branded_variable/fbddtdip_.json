@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "fbddtdip_",
+  "type": "branded_variable",
+  "drs_name": "fbddtdip_",
+  "cf_standard_name": "tendency_of_ocean_mole_content_of_dissolved_inorganic_phosphorus_due_to_biological_processes",
+  "cf_units": "mol m-2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "fbddtdip",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "vertical integral of net biological terms in time rate of change of phosphorus\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "olayer100m"
+  ],
+  "cell_methods": "recKzuX76gEb2JnHA",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Omon.fbddtdip",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

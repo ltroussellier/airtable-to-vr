@@ -1,0 +1,75 @@
+{
+  "record_id": "recLneucBvkzlNCnN",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.aerssabnd",
+    "Min Rank": "1305",
+    "Physical Parameter": [
+      "recdbL7Ix1Zl7oXHh"
+    ],
+    "CF Standard Name (from MIP Variables)": "single_scattering_albedo_in_air_due_to_ambient_aerosol_particles",
+    "Title": "Aerosol Level Single Scattering Albedo for Each Band",
+    "Description": "The single scattering albedo is the fraction of radiation in an incident light beam scattered by the particles of an aerosol reference volume for a given wavelength. It is the ratio of the scattering and the extinction coefficients of the aerosol particles in the reference volume. \n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Extra Dimensions": [
+      "recMweL4rT3XGepIs"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude alevel spectband time1 CMIP7:longitude latitude alevel time1 spectband,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "RFMIP [aero_irf]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "RFMIP"
+    ],
+    "Rank by File Count": "1817",
+    "Rank by Volume": "1305",
+    "Rank by Submissions": "1599",
+    "UID": "7b302336-a220-11e6-a33f-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recyX9Zo10wcOs5TA"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1198368,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "CMIP7 Compound Name": "atmos...3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevel, spectband, time1",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "single_scattering_albedo_in_air_due_to_ambient_aerosol_particles",
+    "variable_root_name": "aerssabnd",
+    "units": "",
+    "realm": ""
+  }
+}

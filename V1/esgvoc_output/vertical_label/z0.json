@@ -1,0 +1,7 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "z0",
+  "type": "vertical_label",
+  "regex": "^z0$",
+  "description": "Vertical label: z0"
+}

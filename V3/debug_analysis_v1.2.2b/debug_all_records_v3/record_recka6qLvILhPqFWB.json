@@ -1,0 +1,71 @@
+{
+  "record_id": "recka6qLvILhPqFWB",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlevPt.taUTLSadd",
+    "Physical Parameter": [
+      "rec47TdCBmmxnw5xe"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_temperature",
+    "Title": "6 hourly instantaneous temperature in additional levels within the UTLS region",
+    "Description": "6 hourly instantaneous temperature at 2 additional pressure levels in the UTLS region (175 and 225 hPa)\n",
+    "Spatial Shape": [
+      "recN2wo4q8OuTtLLM"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recXhFyLStem4QvlA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rechKRUz4jAswJ6Vd"
+    ],
+    "Processing Note": "\n",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recGEN8vTgVCovQPt"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recEXEZ4QOYwo6mIA"
+    ],
+    "Theme": [
+      "Impacts & adaptation"
+    ],
+    "Impacts & adaptation author team review": "In progress",
+    "Cross-thematic group review comment": "Processing note should be more specific: \"Subset of plev27 within the UTLS region\". The comment \"UTLS variables\" says the spatial shape lacks dimensions. It has them, but they are the wrong levels (XY-3Pu). Does a new plev grid (175 and 225 hPa) need to be defined? Or should 3Pu be replaced with a 5-level grid, combining these variables? [JA]\n\n",
+    "CMIP7 Variable Groups": "aviation_impacts_additional",
+    "UID": "83bbfc4c-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Created": "2024-09-13T18:58:38.000Z",
+    "Size": 4993.2,
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "CMIP7 Compound Name": "atmos..ti-u-hxy-u.6hr.",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "5",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Dimensions": "longitude, latitude, plev5u, time1",
+    "Status": "Rejected",
+    "Branded Variable Name": "taUTLSadd_ti-u-hxy-u"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_temperature",
+    "variable_root_name": "taUTLSadd",
+    "units": "",
+    "realm": ""
+  }
+}

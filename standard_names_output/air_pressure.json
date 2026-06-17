@@ -1,0 +1,78 @@
+{
+  "standard_name": {
+    "air_pressure": {
+      "units": "Pa",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "pfullSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tclm-al-hxy-u": {
+              "brand_description": "Air pressure on model levels\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time2"
+              ],
+              "cell_methods": "area: mean time: mean within years time: mean over years",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tclm",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "pfull": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "The atmospheric pressure at the model layer midpoints for all times and levels in the associated output variables\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "phalf": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-alh-hs-u": {
+              "brand_description": "Air pressure on model half-levels\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "alevhalf",
+                "site",
+                "time1"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "alh",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

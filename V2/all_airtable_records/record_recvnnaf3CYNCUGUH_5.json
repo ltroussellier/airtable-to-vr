@@ -1,0 +1,89 @@
+{
+  "record_id": "recvnnaf3CYNCUGUH",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.jpdftaureliqmodis",
+    "Link to Ranking": [
+      "recbjlo73lobiBMgA"
+    ],
+    "Physical Parameter": [
+      "recrihFmQ4XmyuYRQ"
+    ],
+    "Title": "MODIS Optical Thickness-Particle Size Joint Distribution, Liquid",
+    "Description": "MODIS Optical Thickness-Particle Size joint distribution, liquid\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recwlLyYxrvL2PPM4"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "8b8a5c50-4a5b-11e6-9cd2-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude effectRadLi tau time CMIP7:longitude latitude time effectRadLi tau,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFMIP [CFmonExtra]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recOgbCD2OwYsnbJi"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 57.455999999999996,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1230
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recBZgFtFi9Jz6Rit"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.mon.jpdftaureliqmodis_tavg-u-hxy-u",
+    "Branded Variable Name": "jpdftaureliqmodis_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, effectRadLi, tau, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recBZgFtFi9Jz6Rit",
+    "variable_root_name": "jpdftaureliqmodis",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: time: mean",
+    "cell_measures": "area: areacella"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "record_id": "recJP2wLKl4zAiRnl",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFsubhr.tntscpbl",
+    "Min Rank": "364",
+    "Physical Parameter": [
+      "rec60WcV4EOSe0jZr"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_air_temperature_due_to_stratiform_cloud_and_precipitation_and_boundary_layer_mixing",
+    "Title": "Tendency of Air Temperature Due to Stratiform Cloud and Precipitation and Boundary Layer Mixing",
+    "Description": "To be specified only in  models which do not separate cloud, precipitation and boundary layer terms.  Includes all boundary layer terms including diffusive ones.\n",
+    "Spatial Shape": [
+      "recggLMrS4AGjFZXo"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recx54SUeoVKSCnkb"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNk1shTc8o7WtPq"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:subhrPt CMIP7:subhr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:K s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFsubhr ((isd.003))",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recw2P7dIoSLBoQMB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "CMIP7 Variable Groups": "cfmip_subhr, CFMIP_cfSites",
+    "Rank by File Count": "1265",
+    "Rank by Volume": "364",
+    "Rank by Submissions": "1069",
+    "UID": "a9556ca4-817c-11e6-a4e2-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recbz2ZCDbDopspbN"
+    ],
+    "Link to Ranking": [
+      "recQWT5BqQRrk2Ehy"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1892.1599999999999,
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.tntscpbl.tpt-l-hxys-u.subhr.GLB",
+    "Temporal Sampling Rate": "262800",
+    "Horizontal Mesh": "120",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "alevel, site, time1",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "tntscpbl_tpt-l-hxys-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tntscpbl"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_air_temperature_due_to_stratiform_cloud_and_precipitation_and_boundary_layer_mixing",
+    "variable_root_name": "tntscpbl",
+    "units": "",
+    "realm": ""
+  }
+}

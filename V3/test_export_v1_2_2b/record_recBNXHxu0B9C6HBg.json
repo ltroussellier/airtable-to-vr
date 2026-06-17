@@ -1,0 +1,77 @@
+{
+  "record_id": "recBNXHxu0B9C6HBg",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oyr.pbsi",
+    "Min Rank": "678",
+    "Physical Parameter": [
+      "recEatwvUggV8sWHZ"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_mole_concentration_of_silicon_in_sea_water_due_to_biological_production",
+    "Title": "Biogenic Silicon Production",
+    "Description": "'Mole concentration' means number of moles per unit volume, also called \"molarity\", and is used in the construction mole\\_concentration\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.  A chemical or biological species denoted by X may be described by a single term such as 'nitrogen' or a phrase such as 'nox\\_expressed\\_as\\_nitrogen'. The specification of a physical process by the phrase due\\_to\\_process means that the quantity named is a  single term in a sum of terms which together compose the general quantity  named by omitting the phrase.  \"tendency\\_of\\_X\" means derivative of X with respect to time.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec4iDxAbcIUCK2qe"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recLkCHAP4sz4DjdD"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-3 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Oyr ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5",
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "Rank by File Count": "917",
+    "Rank by Volume": "678",
+    "Rank by Submissions": "956",
+    "UID": "ba9e984a-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "rec4WK8SwUgiS2OT9"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 34.199999999999996,
+    "Units (from Physical Parameter)": [
+      "mol m-3 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem...yr.",
+    "Table Section (CMIP6)": "Oyr_3dtr",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_mole_concentration_of_silicon_in_sea_water_due_to_biological_production",
+    "variable_root_name": "pbsi",
+    "units": "",
+    "realm": ""
+  }
+}

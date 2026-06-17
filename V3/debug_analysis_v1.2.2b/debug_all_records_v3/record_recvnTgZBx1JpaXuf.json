@@ -1,0 +1,63 @@
+{
+  "record_id": "recvnTgZBx1JpaXuf",
+  "status": "invalid",
+  "validation_issues": [
+    "missing_cf_standard_name"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "day.turbidity",
+    "CF Standard Name (from MIP Variables)": "sea_water_turbidity",
+    "Title": "turbidity",
+    "Description": "turbidity of coastal runoff\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reccQJrfggwyzyuuF"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Impacts & adaptation"
+    ],
+    "CMIP7 Variable Groups": "fish_model_day",
+    "UID": "83bbfbce-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-16T08:09:06.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "units"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem...day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Junk"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "",
+    "variable_root_name": "turbidity",
+    "units": "",
+    "realm": ""
+  }
+}

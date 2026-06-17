@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "integral_wrt_time_of_mole_stomatal_uptake_of_ozone": {
+      "units": "mol m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "pod0": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tsum-u-hxy-u": {
+              "brand_description": "Accumulated stomatal ozone flux over the threshold of 0 mol m-2 s-1; Computation: Time Integral of (hourly above canopy ozone concentration \\* stomatal conductance \\* Rc/(Rb+Rc) )\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean time: sum",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tsum",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

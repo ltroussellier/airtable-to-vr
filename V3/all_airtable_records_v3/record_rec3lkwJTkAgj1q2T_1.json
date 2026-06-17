@@ -1,0 +1,86 @@
+{
+  "record_id": "rec3lkwJTkAgj1q2T",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.hflsLut",
+    "Min Rank": "1069",
+    "Physical Parameter": [
+      "recWaKYlPeSsUJAKm"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_upward_latent_heat_flux",
+    "Title": "Latent Heat Flux on Land-Use Tile",
+    "Description": "The surface called \"surface\" means the lower boundary of the atmosphere. \"Upward\" indicates a vector component which is positive when directed upward (negative downward). The surface latent heat flux is the exchange of heat between the surface and the air on account of evaporation (including sublimation). In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "recVCnmShdwvU82wX"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude landUse time CMIP7:longitude latitude time landUse,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "up",
+    "Provenance": "LUMIP [Lmon_Lut]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec21IG54SX56WBv8"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LUMIP"
+    ],
+    "CMIP7 Variable Groups": "landuse",
+    "Rank by File Count": "1188",
+    "Rank by Volume": "1218",
+    "Rank by Submissions": "1069",
+    "UID": "d22dbe2e-4a9f-11e6-b84e-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recLi4amk4rKk31vr"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 32.832,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "land.hfls.tavg-u-hxy-lus.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Land use change",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, lmip",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, land-hist",
+    "Dimensions": "longitude, latitude, landUse, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "hfls_tavg-u-hxy-lus",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "hfls"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_upward_latent_heat_flux",
+    "variable_root_name": "hflsLut",
+    "units": "",
+    "realm": ""
+  }
+}

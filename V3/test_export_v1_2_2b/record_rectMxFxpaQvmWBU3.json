@@ -1,0 +1,77 @@
+{
+  "record_id": "rectMxFxpaQvmWBU3",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.cMisc",
+    "Min Rank": "1063",
+    "Physical Parameter": [
+      "recyFp1DMxetAkVbN"
+    ],
+    "CF Standard Name (from MIP Variables)": "miscellaneous_living_matter_mass_content_of_carbon",
+    "Title": "Carbon Mass in Other Living Compartments on Land",
+    "Description": "Carbon Mass in Other Living Compartments on Land\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LS3MIP [LCmon]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5",
+      "LS3MIP"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1063",
+    "Rank by Volume": "1493",
+    "Rank by Submissions": "1159",
+    "UID": "d2293d68-4a9f-11e6-b84e-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recJsCD3wt4RyXLq0"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "CMIP7 Compound Name": "land...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "miscellaneous_living_matter_mass_content_of_carbon",
+    "variable_root_name": "cMisc",
+    "units": "",
+    "realm": ""
+  }
+}

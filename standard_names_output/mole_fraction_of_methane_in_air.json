@@ -1,0 +1,96 @@
+{
+  "standard_name": {
+    "mole_fraction_of_methane_in_air": {
+      "units": "mol mol-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "ch4Clim": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tclm-p19-hxy-air": {
+              "brand_description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time2"
+              ],
+              "cell_methods": "area: mean where air time: mean within years time: mean over years",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tclm",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmoschem"
+            }
+          }
+        },
+        "ch4": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p19-hxy-air": {
+              "brand_description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmoschem"
+            }
+          }
+        },
+        "ch4globalClim": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tclm-u-hm-air": {
+              "brand_description": "Global Mean Mole Fraction of CH4\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "time2"
+              ],
+              "cell_methods": "height: area: time: mean (with all samples weighted by the number of moles of air in the sample)",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tclm",
+              "vertical_label": "u",
+              "horizontal_label": "hm",
+              "area_label": "air",
+              "realm": "atmoschem"
+            }
+          }
+        },
+        "ch4global": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hm-air": {
+              "brand_description": "Global Mean Mole Fraction of CH4\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "time"
+              ],
+              "cell_methods": "height: area: time: mean (with all samples weighted by the number of moles of air in the sample)",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hm",
+              "area_label": "air",
+              "realm": "atmoschem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

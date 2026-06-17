@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "evspsbl_",
+  "type": "branded_variable",
+  "drs_name": "evspsbl_",
+  "cf_standard_name": "water_evapotranspiration_flux",
+  "cf_units": "kg m-2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "evspsbl",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "at surface; flux of water into the atmosphere due to conversion of both liquid and solid phases to vapor (from underlying surface and vegetation)\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time1"
+  ],
+  "cell_methods": "recLPFxYCEJjiqxpU",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "CF3hr.evspsbl",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

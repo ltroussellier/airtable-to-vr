@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "hxy",
+  "type": "horizontal_label",
+  "drs_name": "hxy",
+  "description": "Horizontal label: hxy",
+  "label": "hxy"
+}

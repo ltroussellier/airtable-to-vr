@@ -1,0 +1,85 @@
+{
+  "record_id": "recJWRlVYrSQc1DYV",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "AERmon.pod0",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recauupmtrknK4oFJ"
+    ],
+    "CF Standard Name (from MIP Variables)": "integral_wrt_time_of_mole_stomatal_uptake_of_ozone",
+    "Title": "Phytotoxic Ozone Dose",
+    "Description": "Accumulated stomatal ozone flux over the threshold of 0 mol m-2 s-1; Computation: Time Integral of (hourly above canopy ozone concentration \\* stomatal conductance \\* Rc/(Rb+Rc) )\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8PrPg7U6V50s1D"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "AERmon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recfq9CqTb6R2U1l5"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recQjp0xiCmE0uREK"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "AerChemMIP"
+    ],
+    "CMIP7 Variable Groups": "aerchemmip_2d_monthly",
+    "UID": "01d364ca-c792-11e6-aa58-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "reccxN6sou3W6Gy85"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "mol m-2"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "aerosol.pod0.tsum-u-hxy-u.mon.GLB",
+    "Table Section (CMIP6)": "AERmon-oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Understanding the role of atmospheric composition for air quality and climate change",
+    "Experiment Groups (from Opportunity)": "aerchemmip, deck, fast-track, historical, scenarios",
+    "List of Experiments": "hist-piAer, hist-piAQ, piClim-CH4, esm-scen7-vlho-AQ, piClim-aer, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, time",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/63",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "pod0_tsum-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "pod0"
+  },
+  "resolved_data": {
+    "cf_standard_name": "integral_wrt_time_of_mole_stomatal_uptake_of_ozone",
+    "variable_root_name": "pod0",
+    "units": "",
+    "realm": ""
+  }
+}

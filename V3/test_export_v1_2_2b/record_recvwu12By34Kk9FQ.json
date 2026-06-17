@@ -1,0 +1,92 @@
+{
+  "record_id": "recvwu12By34Kk9FQ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eyr.vegFrac",
+    "Min Rank": "636",
+    "Physical Parameter": [
+      "rec4yj8Th50vf6fga"
+    ],
+    "CF Standard Name (from MIP Variables)": "area_fraction",
+    "Title": "Total Vegetated Percentage Cover",
+    "Description": "Percentage of grid cell that is covered by vegetation.This SHOULD be the sum of tree, grass (natural and pasture), crop and shrub fractions.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recnf7w657uihwK3x"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recwNELZxd5JxjLty"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recLkCHAP4sz4DjdD"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time typeveg CMIP7:longitude latitude time  typeveg,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean where land over all_area_types time: mean CMIP7:area: time: mean,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n",
+    "Provenance": "DCPP [DCPP-year]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "DCPP"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP"
+    ],
+    "CMIP7 Variable Groups": "DCPP_Wider, land",
+    "Rank by File Count": "636",
+    "Rank by Volume": "1738",
+    "Rank by Submissions": "692",
+    "UID": "fb01828e-be37-11e6-bac1-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "rectUypepT5UHwQjg"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.6839999999999999,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "land.vegFrac.tavg-u-hxy-u.yr.GLB",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "area_type"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes",
+    "Experiment Groups (from Opportunity)": "dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps",
+    "List of Experiments": "dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim",
+    "Dimensions": "longitude, latitude, time, typeveg",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "vegFrac_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "vegFrac"
+  },
+  "resolved_data": {
+    "cf_standard_name": "area_fraction",
+    "variable_root_name": "vegFrac",
+    "units": "",
+    "realm": ""
+  }
+}

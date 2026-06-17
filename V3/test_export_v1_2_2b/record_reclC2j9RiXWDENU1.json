@@ -1,0 +1,86 @@
+{
+  "record_id": "reclC2j9RiXWDENU1",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.cfadLidarsr532",
+    "Min Rank": "882",
+    "Physical Parameter": [
+      "recrGgfLOHazi1d9Y"
+    ],
+    "CF Standard Name (from MIP Variables)": "histogram_of_backscattering_ratio_in_air_over_height_above_reference_ellipsoid",
+    "Title": "CALIPSO Scattering Ratio CFAD",
+    "Description": "CALIPSO Scattering Ratio\n",
+    "Spatial Shape": [
+      "rec7IZ96iKsfUAoc6"
+    ],
+    "Extra Dimensions": [
+      "recUe4A02m9D3NaFe"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where air, \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n",
+    "Provenance": "CFMIP [CFmonExtra]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "CFMIP_cosp_extra",
+    "Rank by File Count": "1650",
+    "Rank by Volume": "882",
+    "Rank by Submissions": "1069",
+    "UID": "8b8a4c56-4a5b-11e6-9cd2-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recIFz40DzFMpfYFQ"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 4924.8,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.cfadLidarsr532.tavg-h40-hxy-air.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "40",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, alt40, scatratio, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "cfadLidarsr532_tavg-h40-hxy-air",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "cfadLidarsr532"
+  },
+  "resolved_data": {
+    "cf_standard_name": "histogram_of_backscattering_ratio_in_air_over_height_above_reference_ellipsoid",
+    "variable_root_name": "cfadLidarsr532",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "record_id": "rec0mmouY67YWldbL",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oyr.graz",
+    "Min Rank": "565",
+    "Physical Parameter": [
+      "recVEy8OxCbXyGNRu"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_mole_concentration_of_particulate_organic_matter_expressed_as_carbon_in_sea_water_due_to_grazing_of_phytoplankton",
+    "Title": "Total Grazing of Phytoplankton by Zooplankton",
+    "Description": "Total grazing of phytoplankton by zooplankton defined as tendency of moles of carbon per cubic metre.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec4iDxAbcIUCK2qe"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recLkCHAP4sz4DjdD"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-3 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Oyr ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CMIP5"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "Rank by File Count": "565",
+    "Rank by Volume": "582",
+    "Rank by Submissions": "839",
+    "UID": "ba9f0e4c-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "recdYmB2wqBXJ7niC"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 34.199999999999996,
+    "Units (from Physical Parameter)": [
+      "mol m-3 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.graz..yr.",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "graz"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_mole_concentration_of_particulate_organic_matter_expressed_as_carbon_in_sea_water_due_to_grazing_of_phytoplankton",
+    "variable_root_name": "graz",
+    "units": "",
+    "realm": ""
+  }
+}

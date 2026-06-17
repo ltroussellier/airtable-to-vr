@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "jo3_",
+  "type": "branded_variable",
+  "drs_name": "jo3_",
+  "cf_standard_name": "photolysis_rate_of_ozone",
+  "cf_units": "s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "jo3",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "zonal mean; hence YZT\n",
+  "dimensions": [
+    "latitude",
+    "plev39",
+    "time"
+  ],
+  "cell_methods": "rec0LZ3kztZluVFST",
+  "cell_measures": "",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "EmonZ.jo3",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

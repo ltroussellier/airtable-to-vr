@@ -1,0 +1,31 @@
+{
+  "standard_name": {
+    "sea_floor_depth_below_geoid": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "deptho": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-u-hxy-sea": {
+              "brand_description": "Ocean bathymetry. Reported here is the sea floor depth for present day relative to z=0 geoid. Reported as missing for land grid cells.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude"
+              ],
+              "cell_methods": "area: mean where sea",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

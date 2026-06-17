@@ -1,0 +1,80 @@
+{
+  "record_id": "reciM8qkPkwHOfwy0",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.zhalfo",
+    "Min Rank": "291",
+    "Physical Parameter": [
+      "recuy2kDCgOvNV5oe"
+    ],
+    "CF Standard Name (from MIP Variables)": "depth_below_geoid",
+    "Title": "Depth Below Geoid of Interfaces Between Ocean Layers",
+    "Description": "Depth below geoid\n",
+    "Spatial Shape": [
+      "rec7yqH9QMCpDQIBO"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "This 3-d time dependent field should only be saved for models where it cannot be calculated from the vertical coordinate information stored in the file. CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude olevhalf time CMIP7:time, CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean where sea time: mean CMIP7:area: mean where sea time: mean within years time: mean over years,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP",
+      "CMIP",
+      "CMIP5",
+      "DAMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "291",
+    "Rank by Volume": "412",
+    "Rank by Submissions": "788",
+    "UID": "5a4c1f6c-c77d-11e6-8a33-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recjIFwfSptDlsvOT"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 410.4,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "CMIP7 Compound Name": "ocean...mon.",
+    "Table Section (CMIP6)": "Omon_3d",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevhalf, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "depth_below_geoid",
+    "variable_root_name": "zhalfo",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "record_id": "rec2ImXSIKjAjm0YJ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.fddtdic",
+    "Min Rank": "716",
+    "Physical Parameter": [
+      "recX1iyom96BNb9e5"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_ocean_mole_content_of_dissolved_inorganic_carbon",
+    "Title": "Rate of Change of Net Dissolved Inorganic Carbon",
+    "Description": "\"Content\" indicates a quantity per unit area.  \"tendency\\_of\\_X\" means derivative of X with respect to time. \"Dissolved inorganic carbon\" describes a family of chemical species in solution, including carbon dioxide, carbonic acid and the carbonate and bicarbonate anions. \"Dissolved inorganic carbon\" is the term used in standard names for all species belonging to the family that are represented within a given model. The list of individual species that are included in a quantity having a group chemical standard name can vary between models.  Where possible, the data variable should be accompanied by a complete description of the species represented, for example, by using a comment attribute.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recfCOdh3SoJrTxsA"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "integral over upper 100 m only.\nCHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time olayer100m CMIP7:longitude latitude time  olayer100m,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recKzuX76gEb2JnHA"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "C4MIP",
+      "CMIP5"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP"
+    ],
+    "Rank by File Count": "716",
+    "Rank by Volume": "818",
+    "Rank by Submissions": "1069",
+    "UID": "baa123da-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recfrNA9tLnnABYCc"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem...mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "depth"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, olayer100m",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_ocean_mole_content_of_dissolved_inorganic_carbon",
+    "variable_root_name": "fddtdic",
+    "units": "",
+    "realm": ""
+  }
+}

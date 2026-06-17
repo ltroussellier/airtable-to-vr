@@ -1,0 +1,75 @@
+{
+  "record_id": "recjUqtZD9DxT0Q84",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.solbnd",
+    "Min Rank": "1149",
+    "Physical Parameter": [
+      "reciDvk5ljmHwplEr"
+    ],
+    "CF Standard Name (from MIP Variables)": "toa_incoming_shortwave_flux",
+    "Title": "TOA Solar Irradiance for Each Band",
+    "Description": "Solar irradiance at a horizontal surface at top of atmosphere.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "recMweL4rT3XGepIs"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude spectband time1 CMIP7:longitude latitude time1 spectband,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "RFMIP [aero_irf]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recGEN8vTgVCovQPt"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "RFMIP"
+    ],
+    "Rank by File Count": "1566",
+    "Rank by Volume": "1149",
+    "Rank by Submissions": "1463",
+    "UID": "7b301b5c-a220-11e6-a33f-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recXmXqRsrSEX8boc"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 19972.8,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "atmos...3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, spectband, time1",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "toa_incoming_shortwave_flux",
+    "variable_root_name": "solbnd",
+    "units": "",
+    "realm": ""
+  }
+}

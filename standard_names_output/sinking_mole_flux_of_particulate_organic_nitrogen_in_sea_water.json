@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "sinking_mole_flux_of_particulate_organic_nitrogen_in_sea_water": {
+      "units": "mol m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "epn100": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-d100m-hxy-sea": {
+              "brand_description": "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.   'Sinking' is the gravitational settling of particulate matter suspended in a liquid. A sinking flux is positive downwards and is calculated relative to the movement of the surrounding fluid.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "depth100m"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "d100m",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

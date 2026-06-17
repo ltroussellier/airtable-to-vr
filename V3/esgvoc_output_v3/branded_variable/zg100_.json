@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "zg100_",
+  "type": "branded_variable",
+  "drs_name": "zg100_",
+  "cf_standard_name": "geopotential_height",
+  "cf_units": "m",
+  "cf_sn_status": "approved",
+  "variable_root_name": "zg100",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Geopotential height on the 100 hPa surface\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "p100"
+  ],
+  "cell_methods": "recj82upWagLqGWER",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "AERday.zg100",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

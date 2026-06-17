@@ -1,0 +1,70 @@
+{
+  "record_id": "recM4cucUhUtiqvcM",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.n2o",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recM2DWUkT3q5pm87"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_fraction_of_nitrous_oxide_in_air",
+    "Title": "Mole Fraction of N2O",
+    "Description": "N2O volume mixing ratio\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol mol-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "RFMIP [aero_irf]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "RFMIP"
+    ],
+    "UID": "7b307e08-a220-11e6-a33f-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recMTR99zniWHOtsh"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 119836.79999999999,
+    "Units (from Physical Parameter)": [
+      "mol mol-1"
+    ],
+    "CMIP7 Compound Name": "atmos.n2o..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevel, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "n2o"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_fraction_of_nitrous_oxide_in_air",
+    "variable_root_name": "n2o",
+    "units": "",
+    "realm": ""
+  }
+}

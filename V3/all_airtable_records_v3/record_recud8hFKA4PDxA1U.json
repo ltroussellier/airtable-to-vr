@@ -1,0 +1,78 @@
+{
+  "record_id": "recud8hFKA4PDxA1U",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.phalf",
+    "Min Rank": "525",
+    "Physical Parameter": [
+      "rec9zP0Mj67JiulRW"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_pressure",
+    "Title": "Pressure on Model Half-Levels",
+    "Description": "Air pressure on model half-levels\n",
+    "Spatial Shape": [
+      "recgfBKgP5fAzAPDO"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckCAe99sVsEpuTK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "provide this field for models in which the pressure cannot be calculated from the vertical coordinate information stored already for each variable.  Thus, the pressures are needed for height or theta-coordinate models, for example, but not sigma- or eta-coordinate models.\n\nCHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:Pa CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CF3hr ((isd.003))",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CFMIP"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "RFMIP"
+    ],
+    "CMIP7 Variable Groups": "cfmip_3hr",
+    "Rank by File Count": "1516",
+    "Rank by Volume": "525",
+    "Rank by Submissions": "1463",
+    "UID": "bab34628-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "rec9d8jC2yaVW8Vsq"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 119836.79999999999,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "atmos.phalf..3hr.",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevhalf, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "phalf"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_pressure",
+    "variable_root_name": "phalf",
+    "units": "",
+    "realm": ""
+  }
+}

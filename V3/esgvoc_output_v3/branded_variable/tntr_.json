@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "tntr_",
+  "type": "branded_variable",
+  "drs_name": "tntr_",
+  "cf_standard_name": "tendency_of_air_temperature_due_to_radiative_heating",
+  "cf_units": "K s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "tntr",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Model levels or plev\\_27\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "plev27",
+    "time1"
+  ],
+  "cell_methods": "recgyKgOmMbUgk4Ce",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "E1hr.tntr",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

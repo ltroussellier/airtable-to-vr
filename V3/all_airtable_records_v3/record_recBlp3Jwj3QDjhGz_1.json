@@ -1,0 +1,77 @@
+{
+  "record_id": "recBlp3Jwj3QDjhGz",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.rsdcsbnd",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recUGwufeGefyRgpG"
+    ],
+    "CF Standard Name (from MIP Variables)": "downwelling_shortwave_flux_in_air_assuming_clear_sky",
+    "Title": "Downwelling Clear-Sky Shortwave Radiation at Each Level for Each Band",
+    "Description": "Calculated with aerosols but without clouds. This is a standard clear-sky calculation\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rec7wqN9JO80dJLik"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where crops time: maximum, CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude alevhalf spectband time1 CMIP7:longitude latitude time  height2m,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null, CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude alevhalf spectband time1 CMIP7:longitude latitude time height2m,\n",
+    "Positive Direction": "down",
+    "Provenance": "RFMIP [aero_irf]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recob5edAUZgh8jPS"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "RFMIP"
+    ],
+    "UID": "7b3059dc-a220-11e6-a33f-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recdn5agK28WOMsP7"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos...3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, height2m",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "downwelling_shortwave_flux_in_air_assuming_clear_sky",
+    "variable_root_name": "rsdcsbnd",
+    "units": "",
+    "realm": ""
+  }
+}

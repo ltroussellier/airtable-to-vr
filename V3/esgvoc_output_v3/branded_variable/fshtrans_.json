@@ -1,0 +1,26 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "fshtrans_",
+  "type": "branded_variable",
+  "drs_name": "fshtrans_",
+  "cf_standard_name": "ocean_heat_transport_across_line",
+  "cf_units": "W",
+  "cf_sn_status": "approved",
+  "variable_root_name": "fshtrans",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "The heat transport through the Florida Straits, from the coast of Florida to the Bahamas at 26.7N.\n",
+  "dimensions": [
+    "oline"
+  ],
+  "cell_methods": "recppqC575nzhrnXJ",
+  "cell_measures": "rec5XdFZJqmV9cmq8",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Oday.fshtrans",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

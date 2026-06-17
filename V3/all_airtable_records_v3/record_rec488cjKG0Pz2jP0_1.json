@@ -1,0 +1,75 @@
+{
+  "record_id": "rec488cjKG0Pz2jP0",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.albdiffbnd",
+    "Min Rank": "1599",
+    "Physical Parameter": [
+      "recVfLltN05DHvNCd"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_diffuse_shortwave_hemispherical_reflectance",
+    "Title": "Diffuse Surface Albedo for Each Band",
+    "Description": "The fraction of the surface diffuse downwelling shortwave radiation flux which is reflected. If the diffuse radiation is isotropic, this term is equivalent to the integral of surface bidirectional reflectance over all incident angles and over all outgoing angles in the hemisphere above the surface. Reported in spectral frequency bands.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "recMweL4rT3XGepIs"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude spectband time1 CMIP7:longitude latitude time1 spectband,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "RFMIP [aero_irf]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recGEN8vTgVCovQPt"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "RFMIP"
+    ],
+    "Rank by File Count": "1799",
+    "Rank by Volume": "1740",
+    "Rank by Submissions": "1599",
+    "UID": "7b301206-a220-11e6-a33f-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recz1cXgUZQBHP06r"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 19972.8,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "CMIP7 Compound Name": "atmos...3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, spectband, time1",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_diffuse_shortwave_hemispherical_reflectance",
+    "variable_root_name": "albdiffbnd",
+    "units": "",
+    "realm": ""
+  }
+}

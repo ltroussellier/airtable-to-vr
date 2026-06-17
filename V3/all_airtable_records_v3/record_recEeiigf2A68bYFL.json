@@ -1,0 +1,68 @@
+{
+  "record_id": "recEeiigf2A68bYFL",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.wetnoy",
+    "Physical Parameter": [
+      "recMMKiceOyzXUBXm"
+    ],
+    "CF Standard Name (from MIP Variables)": "minus_tendency_of_atmosphere_mass_content_of_noy_expressed_as_nitrogen_due_to_wet_deposition",
+    "Title": "3-hourly Wet Deposition Rate of NOy",
+    "Description": "3-hourly Wet Deposition Rate of NOy\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recHwMqwlLHC0aSSU"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recInWKHDZNyJyvGx"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNkVbuX1rp308tb"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "rec5XdFZJqmV9cmq8"
+    ],
+    "Theme": [
+      "Impacts & adaptation"
+    ],
+    "Cross-thematic group review comment": "FOC - Have requested clarification from proposer whether surface fluxes are being requested or column integrals of the wet deposition fluxes. I would then suggest adding a processing note to make this more clear. ",
+    "UID": "83bbfc5e-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Created": "2024-09-18T03:27:24.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "Modeling Realm - Secondary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP7 Compound Name": "atmosChem.wetnoy..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "wetnoy"
+  },
+  "resolved_data": {
+    "cf_standard_name": "minus_tendency_of_atmosphere_mass_content_of_noy_expressed_as_nitrogen_due_to_wet_deposition",
+    "variable_root_name": "wetnoy",
+    "units": "",
+    "realm": ""
+  }
+}

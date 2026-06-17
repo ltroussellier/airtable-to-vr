@@ -1,0 +1,27 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "rsu_",
+  "type": "branded_variable",
+  "drs_name": "rsu_",
+  "cf_standard_name": "upwelling_shortwave_flux_in_air",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "rsu",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Fluxes are requested at all levels\n",
+  "dimensions": [
+    "alevhalf",
+    "spectband"
+  ],
+  "cell_methods": "recTDdIgvBP9Nno7Z",
+  "cell_measures": "",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Efx.rsu",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

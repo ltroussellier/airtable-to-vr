@@ -1,0 +1,72 @@
+{
+  "record_id": "recue6YDS1uUaPADK",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Efx.fldcapacity",
+    "Min Rank": "1539",
+    "Physical Parameter": [
+      "reca1buGV1IGPgImx"
+    ],
+    "CF Standard Name (from MIP Variables)": "volume_fraction_of_condensed_water_in_soil_at_field_capacity",
+    "Title": "Field Capacity",
+    "Description": "Field Capacity\n",
+    "Spatial Shape": [
+      "rec4PzMqaxeaIzKGE"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recmykmEOcWZ9rPLp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recI0zNLshg0PYm41"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LS3MIP [fxLS3MIP]",
+    "Temporal Shape": [
+      "recWkMQsqHF3CzF86"
+    ],
+    "Cell Methods": [
+      "recfYDayRm62sFUsp"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LS3MIP"
+    ],
+    "Rank by File Count": "1539",
+    "Rank by Volume": "1818",
+    "Rank by Submissions": "1681",
+    "UID": "f2fabe42-c38d-11e6-abc1-1b922e5e1118",
+    "CMIP7 Frequency": [
+      "recUFLshlImy2iWmL"
+    ],
+    "Link to Ranking": [
+      "rectCSpEXGdNHnhUh"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.4104,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "CMIP7 Compound Name": "land...fx.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "6",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, sdepth",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "volume_fraction_of_condensed_water_in_soil_at_field_capacity",
+    "variable_root_name": "fldcapacity",
+    "units": "",
+    "realm": ""
+  }
+}

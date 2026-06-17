@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "land_ice_vertical_mean_x_velocity": {
+      "units": "m s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "xvelmean": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-is": {
+              "brand_description": "The vertical mean land ice velocity is the average from the bedrock to the surface of the ice\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where ice_sheet",
+              "cell_measures": "area: areacellg",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "is",
+              "realm": "landice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

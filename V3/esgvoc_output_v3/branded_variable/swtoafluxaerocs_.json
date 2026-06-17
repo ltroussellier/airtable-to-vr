@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "swtoafluxaerocs_",
+  "type": "branded_variable",
+  "drs_name": "swtoafluxaerocs_",
+  "cf_standard_name": "toa_outgoing_shortwave_flux_due_to_volcanic_ambient_aerosol_particles_assuming_clear_sky",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "swtoafluxaerocs",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "downwelling shortwave flux due to volcanic aerosols at TOA under clear sky to be diagnosed through double radiation call\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time1"
+  ],
+  "cell_methods": "recLPFxYCEJjiqxpU",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "6hrPlevPt.swtoafluxaerocs",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

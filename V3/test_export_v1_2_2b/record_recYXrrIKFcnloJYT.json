@@ -1,0 +1,88 @@
+{
+  "record_id": "recYXrrIKFcnloJYT",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "EmonZ.vtem",
+    "Min Rank": "440",
+    "Physical Parameter": [
+      "recfuunn6JEIbRUHB"
+    ],
+    "CF Standard Name (from MIP Variables)": "northward_transformed_eulerian_mean_air_velocity",
+    "Title": "Transformed Eulerian Mean Northward Wind",
+    "Description": "Transformed Eulerian Mean Diagnostics v\\*, meridional component of the residual meridional circulation (v\\*, w\\*) derived from 6 hr or higher frequency data fields (use instantaneous daily fields or 12 hr fields if the 6 hr data are not available).\n",
+    "Spatial Shape": [
+      "rec3ANEmWx0SvZauH"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recWFuDgNrl93qktQ"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: mean time: mean CMIP7:longitude: time: mean where air,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m s-1 CMIP7:null,\n",
+    "Provenance": "HighResMIP [Amon_sparc]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec0LZ3kztZluVFST"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "DCPP"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "HighResMIP"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DAMIP",
+      "DynVarMIP",
+      "PAMIP"
+    ],
+    "CMIP7 Variable Groups": "dynvar_basic, DCPP_Wider",
+    "Rank by File Count": "824",
+    "Rank by Volume": "1502",
+    "Rank by Submissions": "440",
+    "UID": "feeadf5c-96ec-11e6-b81e-c9e268aff03a",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec4IJS9XHaBD9LlX"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.8423999999999999,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.vtem.tavg-p39-hy-air.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "180",
+    "Vertical Dimension": "39",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Atmospheric dynamics and variability , Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes",
+    "Experiment Groups (from Opportunity)": "dynvar, dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, scen7-hc, historical, scen7-mc, g7-1p5K-sai, piControl, esm-hist, esm-piControl, esm-scen7-hc, esm-scen7-mc, scen7-lc, scen7-mlc, esm-scen7-lc, esm-scen7-mlc, scen7-hc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext, dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim",
+    "Dimensions": "latitude, plev39, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "vtem_tavg-p39-hy-air",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "vtem"
+  },
+  "resolved_data": {
+    "cf_standard_name": "northward_transformed_eulerian_mean_air_velocity",
+    "variable_root_name": "vtem",
+    "units": "",
+    "realm": ""
+  }
+}

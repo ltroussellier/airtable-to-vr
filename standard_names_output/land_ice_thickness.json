@@ -1,0 +1,31 @@
+{
+  "standard_name": {
+    "land_ice_thickness": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "lithk": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-u-hxy-u": {
+              "brand_description": "This variable identifies the thickness of a prescribed ice sheet. This information is relevant to better understand how different models treat ice. For models where an ice sheet is just orography + an ice sheet mask, the value should be set to zero. For models that explicitly resolve an ice sheet thickness, the thickness of the ice sheet should be provided.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude"
+              ],
+              "cell_methods": "area: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "landice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

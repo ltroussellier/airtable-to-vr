@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "ice_cloud_area_fraction_in_atmosphere_layer": {
+      "units": "%",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "clcalipsoice": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h40-hxy-air": {
+              "brand_description": "CALIPSO Ice Cloud Fraction\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alt40",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h40",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "standard_name": {
+    "volume_extinction_coefficient_in_air_due_to_ambient_aerosol_particles": {
+      "units": "m-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "ec550aer": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-al-hxy-u": {
+              "brand_description": "Aerosol Extinction @550nm\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1",
+                "lambda550nm"
+              ],
+              "cell_methods": "area: mean (weighted by downwelling solar radiation) time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

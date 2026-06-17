@@ -1,0 +1,90 @@
+{
+  "record_id": "recKJO4ukOFfplBeD",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.cfadLidarsr532",
+    "Link to Ranking": [
+      "rec0sr8FwNifdZfIt"
+    ],
+    "Physical Parameter": [
+      "recDmQrXE8qkRlj0O"
+    ],
+    "Title": "CALIPSO Scattering Ratio CFAD",
+    "Description": "CALIPSO Scattering Ratio\n",
+    "Spatial Shape": [
+      "recosYH4xS2jDwzrH"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recwlLyYxrvL2PPM4"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "8b8a4c56-4a5b-11e6-9cd2-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where air, \n",
+    "Provenance": "CFMIP [CFmonExtra]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec1bnMzagHnrQRNb"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recOgbCD2OwYsnbJi"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 40,
+    "Size": 4924.8,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      882
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recZC5HvWLlmlj8Ta"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.mon.cfadLidarsr532_tavg-h40-hxy-air",
+    "Branded Variable Name": "cfadLidarsr532_tavg-h40-hxy-air",
+    "Dimensions": "longitude, latitude, alt40, scatratio, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recZC5HvWLlmlj8Ta",
+    "variable_root_name": "cfadLidarsr532",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: time: mean where air",
+    "cell_measures": "area: areacella"
+  }
+}

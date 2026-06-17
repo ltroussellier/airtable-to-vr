@@ -1,0 +1,115 @@
+{
+  "record_id": "recZ8Xa86KWgI33Lm",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "fx.lithk",
+    "Physical Parameter": [
+      "recf6kwuiAbvEAPuf"
+    ],
+    "Title": "Ice sheet thickness",
+    "Description": "This variable identifies the thickness of a prescribed ice sheet. This information is relevant to better understand how different models treat ice. For models where an ice sheet is just orography + an ice sheet mask, the value should be set to zero. For models that explicitly resolve an ice sheet thickness, the thickness of the ice sheet should be provided.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recnpLEmmqbB0RgFN"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec5pHnNrXEA58Vzb"
+    ],
+    "UID": "83bbfb97-7f07-11ef-9308-b1dd71e64bec",
+    "Temporal Shape": [
+      "recXIpg8AwTuHdcDh"
+    ],
+    "Cell Methods": [
+      "rec6Jq4DH9laveVjY"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rec8ckdeT58G171xi"
+    ],
+    "Temporal Sampling Rate": 1,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 0.0684,
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recEbi4Izjg4MvGxW"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recnv1VejtM2DqnGn"
+    ],
+    "CMIP7 Frequency": [
+      "recvRILFMdURuv40D"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "recscY3wCB0kBrM5y",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recIo0rGo3G2sfJSM"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recixNj3P46BURPuZ",
+      "reckyttPVobSxEOcv",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recfNAXLDgQjU79NW",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "recOmLZL8jjjrRFHm",
+      "recoH7846lX43Fmac",
+      "recPHGA2AdpcR9hwk",
+      "recf0Y1yypl8cpDwp",
+      "recvmVtoQKim8YTIx",
+      "recv0EY1gJNfmtiVk",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo"
+    ],
+    "Modelling Realm - Secondary": [
+      "reciCWqLml00LpGnx"
+    ],
+    "CMIP7 Compound Name": "land.fx.lithk_ti-u-hxy-u",
+    "Branded Variable Name": "lithk_ti-u-hxy-u",
+    "Dimensions": "longitude, latitude"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recEbi4Izjg4MvGxW",
+    "variable_root_name": "lithk",
+    "units": "",
+    "realm": "recoltosnidfww9js"
+  }
+}

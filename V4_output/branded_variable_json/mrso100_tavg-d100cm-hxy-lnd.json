@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "mrso100_tavg-d100cm-hxy-lnd",
+  "type": "branded_variable",
+  "drs_name": "mrso100_tavg-d100cm-hxy-lnd",
+  "cf_standard_name": "rec20EqkSNbDvm2Lh",
+  "cf_units": "kg m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "mrso100",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-d100cm-hxy-lnd",
+  "description": "Soil moisture at 3hr but for 0-1m\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "sdepth100cm"
+  ],
+  "cell_methods": "area: mean where land time: mean",
+  "cell_measures": "area: areacella",
+  "history": ": registered",
+  "realm": "recszlsuvtwfcz9lw",
+  "temporal_label": "tavg",
+  "vertical_label": "d100cm",
+  "horizontal_label": "hxy",
+  "area_label": "lnd",
+  "bn_status": "accepted",
+  "positive_direction": ""
+}

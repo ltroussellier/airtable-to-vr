@@ -1,0 +1,31 @@
+{
+  "standard_name": {
+    "convection_time_fraction": {
+      "units": "1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "ci": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hs-u": {
+              "brand_description": "Fraction of time that convection occurs in the grid cell .\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "site",
+                "time1"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "record_id": "recPWr9j6Vf4TA9lY",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlev.ps",
+    "Physical Parameter": [
+      "recXYnb988bP3HEHb"
+    ],
+    "Title": "Surface Air Pressure",
+    "Description": "Surface pressure, not mean sea level pressure\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recm7fjp0bz1Cr32r"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recbq2Z0ddzTV9x9V"
+    ],
+    "UID": "83bbfc5a-7f07-11ef-9308-b1dd71e64bec",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recklvdKXabmyCe3v"
+    ],
+    "Temporal Sampling Rate": 14600,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 998.64,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recnBwyuiygqHlhqU"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recV4Z5CcaAXCAvIq"
+    ],
+    "CMIP7 Frequency": [
+      "recHDPtKNvCIl29Hn"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWGd1fwbr9YhBMA"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "rec0KRGZsNEruEeeC",
+      "recoH7846lX43Fmac",
+      "recvmVtoQKim8YTIx",
+      "recOmLZL8jjjrRFHm",
+      "recf0Y1yypl8cpDwp",
+      "recgG3k3qumao8oud",
+      "recOsWqiDvsuMYuun",
+      "recu1khU2L7SmD5BW",
+      "recl1K0BXvgQjMCI8"
+    ],
+    "CMIP7 Compound Name": "atmos.6hr.ps_tavg-u-hxy-u",
+    "Branded Variable Name": "ps_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, time"
+  },
+  "resolved_data": {}
+}

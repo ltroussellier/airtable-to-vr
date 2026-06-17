@@ -1,0 +1,88 @@
+{
+  "record_id": "recUeHtmA86yWAfng",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.tasmaxCrop",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recni6IPaiCWC3UxL"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_temperature",
+    "Title": "Daily Maximum Near-Surface Air Temperature over Crop Tile",
+    "Description": "maximum near-surface (usually, 2 meter) air temperature (add cell\\_method attribute \"time: max\")\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rec7wqN9JO80dJLik"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time height2m CMIP7:longitude latitude time  height2m,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean where crops time: maximum CMIP7:area: mean where crops time: maximum, area: mean where sea time: maximum,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:K CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "VIACSAB [viacsabExtra]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recob5edAUZgh8jPS"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recSPzmsE5jXzme8M"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "CMIP7 Variable Groups": "AgTile",
+    "UID": "2eb1ab6e-b64e-11e6-b9ee-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recDMPQGrSCc8Yjes"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "CMIP7 Compound Name": "atmos.tasmax.tstat-h2m-hxy-crp.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Agriculture and Food System Impacts",
+    "Experiment Groups (from Opportunity)": "deck, scenarios, historical, dcpp, irrmip-nonfasttrack, highresmip2-ia",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, hist-noirr, hist-irr, amip-irr, amip-noirr, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time, height2m",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "tasmax_tstat-h2m-hxy-crp",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tasmax"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_temperature",
+    "variable_root_name": "tasmaxCrop",
+    "units": "",
+    "realm": ""
+  }
+}

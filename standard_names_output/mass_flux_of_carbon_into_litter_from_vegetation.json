@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "mass_flux_of_carbon_into_litter_from_vegetation": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "fVegLitter": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics. \"Vegetation\" means any living plants e.g. trees, shrubs, grass. \"Litter\" is dead plant material in or above the soil. It is distinct from coarse wood debris. The precise distinction between \"fine\" and \"coarse\" is model dependent. The sum of the quantities with standard names mass\\_flux\\_of\\_carbon\\_into\\_litter\\_from\\_vegetation\\_due\\_to\\_mortality and mass\\_flux\\_of\\_carbon\\_into\\_litter\\_from\\_vegetation\\_due\\_to\\_senescence is mass\\_flux\\_of\\_carbon\\_into\\_litter\\_from\\_vegetation.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where land time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "land"
+            }
+          }
+        }
+      }
+    }
+  }
+}

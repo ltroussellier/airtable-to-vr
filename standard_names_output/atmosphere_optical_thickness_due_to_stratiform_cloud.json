@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "atmosphere_optical_thickness_due_to_stratiform_cloud": {
+      "units": "1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "dtaus": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-al-hxy-scl": {
+              "brand_description": "This is the in-cloud optical depth obtained by considering only the cloudy portion of the grid cell.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+              ],
+              "cell_methods": "area: mean where stratiform_cloud time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "scl",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

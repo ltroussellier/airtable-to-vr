@@ -1,0 +1,85 @@
+{
+  "record_id": "recZFZyfGwl2jl5D0",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hrPt.sfcWind",
+    "Min Rank": "548",
+    "Physical Parameter": [
+      "recPclqThSb3BCTVS"
+    ],
+    "CF Standard Name (from MIP Variables)": "wind_speed",
+    "Title": "Near-Surface Wind Speed",
+    "Description": "This is the mean of the speed, not the speed computed from the mean u and v components of wind\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recefo0wPwPsMZbLN"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recT5B7TbJt1zYcVu"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "normally, the the wind  should be reported at the 10 meter height\nCHANGE SINCE CMIP6: compound name,\n",
+    "Provenance": "CFMIP (CMIP5)",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recGexXbTyKuX1o6m"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "cfmip_3hr",
+    "Rank by File Count": "1087",
+    "Rank by Volume": "548",
+    "Rank by Submissions": "956",
+    "UID": "e0ab6f28-4b7f-11e7-903f-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recVLCAt4edECDXq4"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.sfcWind..3hr.",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time1, height10m",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "sfcWind"
+  },
+  "resolved_data": {
+    "cf_standard_name": "wind_speed",
+    "variable_root_name": "sfcWind",
+    "units": "",
+    "realm": ""
+  }
+}

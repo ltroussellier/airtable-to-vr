@@ -1,0 +1,30 @@
+{
+  "standard_name": {
+    "global_average_thermosteric_sea_level_change": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "zostoga": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hm-sea": {
+              "brand_description": "Global Average Thermosteric Sea Level Change\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hm",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

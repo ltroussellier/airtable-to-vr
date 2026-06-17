@@ -1,0 +1,71 @@
+{
+  "record_id": "recEoUQtxkVP8puYO",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hr.ua",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recoZFqIbM0HDZf5h"
+    ],
+    "CF Standard Name (from MIP Variables)": "eastward_wind",
+    "Title": "Eastward Wind",
+    "Description": "Pressure levels (3)\n",
+    "Spatial Shape": [
+      "recxjo3T8qgdutrxH"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recgaMbMOhCao3mR3"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recubFAMTAWyFMsVB"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where air time: point,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m s-1 CMIP7:null,\n",
+    "Provenance": "HighResMIP [1hr_energy]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recgyKgOmMbUgk4Ce"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "HighResMIP"
+    ],
+    "UID": "8bb134b0-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "reciPhcxeakNVntJ9"
+    ],
+    "Link to Ranking": [
+      "rec6FB9CA4n7A6e5k"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 17975.52,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.ua..1hr.",
+    "Temporal Sampling Rate": "87600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "3",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev3, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "ua"
+  },
+  "resolved_data": {
+    "cf_standard_name": "eastward_wind",
+    "variable_root_name": "ua",
+    "units": "",
+    "realm": ""
+  }
+}

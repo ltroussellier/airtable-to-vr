@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "fgo2_",
+  "type": "branded_variable",
+  "drs_name": "fgo2_",
+  "cf_standard_name": "surface_downward_mole_flux_of_molecular_oxygen",
+  "cf_units": "mol m-2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "fgo2",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Gas exchange flux of O2 (positive into ocean)\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "depth0m"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Omon.fgo2",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

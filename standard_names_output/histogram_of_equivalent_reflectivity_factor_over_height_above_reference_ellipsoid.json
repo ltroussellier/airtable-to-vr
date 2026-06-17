@@ -1,0 +1,34 @@
+{
+  "standard_name": {
+    "histogram_of_equivalent_reflectivity_factor_over_height_above_reference_ellipsoid": {
+      "units": "1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "cfadDbze94": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h40-hxy-air": {
+              "brand_description": "CloudSat Radar Reflectivity\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alt40",
+                "dbze",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h40",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

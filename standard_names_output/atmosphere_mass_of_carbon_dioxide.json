@@ -1,0 +1,30 @@
+{
+  "standard_name": {
+    "atmosphere_mass_of_carbon_dioxide": {
+      "units": "kg",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "co2mass": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hm-u": {
+              "brand_description": "Total atmospheric mass of Carbon Dioxide\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "time"
+              ],
+              "cell_methods": "height: sum (through atmospheric column) area: sum time: mean",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hm",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

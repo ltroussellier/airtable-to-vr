@@ -1,0 +1,27 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "topg_tavg-u-hxy-gis",
+  "type": "branded_variable",
+  "drs_name": "topg_tavg-u-hxy-gis",
+  "cf_standard_name": "bedrock_altitude",
+  "cf_units": "m",
+  "cf_sn_status": "approved",
+  "variable_root_name": "topg",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-u-hxy-gis",
+  "description": "The bedrock topography beneath the land ice\n",
+  "dimensions": [
+    "xgre",
+    "ygre"
+  ],
+  "cell_methods": "recUULmxT4GgUTTN7",
+  "cell_measures": "recFDsYPuBGlCkbXO",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "IfxGre.topg",
+  "temporal_label": "tavg",
+  "vertical_label": "u",
+  "horizontal_label": "hxy",
+  "area_label": "gis",
+  "bn_status": "accepted"
+}

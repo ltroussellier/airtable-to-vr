@@ -1,0 +1,89 @@
+{
+  "record_id": "recfPg1ygd1GiDl5q",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFday.mc",
+    "Link to Ranking": [
+      "recpXzr6CsesStOm1"
+    ],
+    "Physical Parameter": [
+      "rec6V4S1XNnWj3ZYP"
+    ],
+    "Title": "Convective Mass Flux",
+    "Description": "The net mass flux should represent the difference between the updraft and downdraft components.  This is calculated as the convective mass flux divided by the area of the whole grid cell (not just the area of the cloud).\n",
+    "Spatial Shape": [
+      "recOieih8cPZEjBPo"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recfne8Igf9dMzRgk"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "bab1197a-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "Report on model half-levels (i.e., model layer bounds and not standard pressures).\n",
+    "Table Section (CMIP6)": "CFday_3d",
+    "Positive Direction": "up",
+    "Provenance": "CFday ((isd.003))",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rectvkedOSMM5ZHgG"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 14979.599999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      178
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recOj31nsZKERxSf3"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "atmos.day.mc_tavg-l-hxy-u",
+    "Branded Variable Name": "mc_tavg-l-hxy-u",
+    "Dimensions": "longitude, latitude, alevhalf, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recOj31nsZKERxSf3",
+    "variable_root_name": "mc",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

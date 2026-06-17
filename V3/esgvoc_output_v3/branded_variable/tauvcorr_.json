@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "tauvcorr_",
+  "type": "branded_variable",
+  "drs_name": "tauvcorr_",
+  "cf_standard_name": "downward_y_stress_correction_at_sea_water_surface",
+  "cf_units": "N m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "tauvcorr",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "This is the stress on the liquid ocean from overlying atmosphere, sea ice, ice shelf, etc.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "rec8ykaAPjEhV6ukO",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Omon.tauvcorr",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

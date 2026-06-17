@@ -1,0 +1,30 @@
+{
+  "standard_name": {
+    "sea_water_mass": {
+      "units": "kg",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "masso": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hm-sea": {
+              "brand_description": "Total mass of liquid sea water. For Boussinesq models, report this diagnostic as Boussinesq reference density times total volume.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "time"
+              ],
+              "cell_methods": "area: sum where sea time: mean",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hm",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

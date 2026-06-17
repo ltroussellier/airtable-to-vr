@@ -1,0 +1,139 @@
+{
+  "record_id": "recMq9bSaTIUitE1U",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "fx.sftlkf",
+    "Physical Parameter": [
+      "recsILOthXaQiDiGW"
+    ],
+    "Title": "Fraction of the Grid Cell Occupied by Lake",
+    "Description": "Fraction of horizontal land grid cell area occupied by lake.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recLrvlYVwvnfK2x4"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recnpLEmmqbB0RgFN"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec5pHnNrXEA58Vzb"
+    ],
+    "UID": "83bbfb96-7f07-11ef-9308-b1dd71e64bec",
+    "Processing Note": "New area type 'lake\\_and\\_inland\\_sea': <https://github.com/cf-convention/vocabularies/issues/65>\n",
+    "Temporal Shape": [
+      "recXIpg8AwTuHdcDh"
+    ],
+    "Cell Methods": [
+      "rec6Jq4DH9laveVjY"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rec8ckdeT58G171xi",
+      "rec5ih23k8a66JO70",
+      "recShNqywjCW7qq93"
+    ],
+    "Temporal Sampling Rate": 1,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 0.0684,
+    "CF Standard Name (from Coordinates)": [
+      "area_type"
+    ],
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "reci5kbc2narxBUWR"
+    ],
+    "Physical Parameter Status": [
+      "New"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recnv1VejtM2DqnGn",
+      "recnv1VejtM2DqnGn",
+      "rech22ehBs1tN67u4"
+    ],
+    "CMIP7 Frequency": [
+      "recvRILFMdURuv40D"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "recscY3wCB0kBrM5y",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recIo0rGo3G2sfJSM",
+      "reckpVQitN1RJq1vO",
+      "recscY3wCB0kBrM5y",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recIo0rGo3G2sfJSM",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "recNMLreoG32AhWBZ",
+      "rec5rAW3WG7TiUlRi",
+      "rec8NqodsUftAuRbk",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "New",
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recixNj3P46BURPuZ",
+      "reckyttPVobSxEOcv",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recfNAXLDgQjU79NW",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recYIKwPXy28RI0Sm",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "recOmLZL8jjjrRFHm",
+      "recoH7846lX43Fmac",
+      "recPHGA2AdpcR9hwk",
+      "recf0Y1yypl8cpDwp",
+      "recvmVtoQKim8YTIx",
+      "recv0EY1gJNfmtiVk",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O"
+    ],
+    "CMIP7 Compound Name": "land.fx.sftlkf_ti-u-hxy-u",
+    "Branded Variable Name": "sftlkf_ti-u-hxy-u",
+    "Dimensions": "longitude, latitude, typelkins"
+  },
+  "resolved_data": {
+    "cf_standard_name": "reci5kbc2narxBUWR",
+    "variable_root_name": "sftlkf",
+    "units": "",
+    "realm": "recoltosnidfww9js"
+  }
+}

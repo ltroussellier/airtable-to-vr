@@ -1,0 +1,82 @@
+{
+  "record_id": "rec2yYFVNYJE1rndd",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "fx.lat",
+    "Link to Ranking": [
+      "recnzmAYfcPGc0nLy"
+    ],
+    "Physical Parameter": [
+      "recZxzEVdH7y98Boq"
+    ],
+    "Title": "Latitude",
+    "Description": "Latitude is positive northward; its units of degree\\_north (or equivalent) indicate this explicitly. In a latitude-longitude system defined with respect to a rotated North Pole, the standard name of grid\\_latitude should be used instead of latitude. Grid latitude is positive in the grid-northward direction, but its units should be plain degree.\n",
+    "Spatial Shape": [
+      "recyiV7tiyj2EcZKR"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recnpLEmmqbB0RgFN"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec5pHnNrXEA58Vzb"
+    ],
+    "UID": "a9561136-817c-11e6-a4e2-5404a60d96b5",
+    "Processing Note": "the above comment also applies to latitude.\nCHANGE SINCE CMIP6: compound name,\n",
+    "Provenance": "CFsubhr ((isd.003))",
+    "Temporal Shape": [
+      "recXIpg8AwTuHdcDh"
+    ],
+    "Cell Methods": [
+      "recuKkYm9ElaaVyCF"
+    ],
+    "CMIP7 Variable Groups": [
+      "recsvDzOfmc6oJGuh"
+    ],
+    "Temporal Sampling Rate": 1,
+    "Horizontal Mesh": 120,
+    "Vertical Dimension": 1,
+    "Size": 0.00011999999999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "rec10t2JDfl7nFAKq"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "recvRILFMdURuv40D"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "degrees_north"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.fx.lat_ti-u-hxys-u",
+    "Branded Variable Name": "lat_ti-u-hxys-u",
+    "Dimensions": "site"
+  },
+  "resolved_data": {}
+}

@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "hfevapds_tavg-u-hxy-ifs",
+  "type": "branded_variable",
+  "drs_name": "hfevapds_tavg-u-hxy-ifs",
+  "cf_standard_name": "temperature_flux_due_to_evaporation_expressed_as_heat_flux_out_of_sea_water",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "hfevapds",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-u-hxy-ifs",
+  "description": "This is defined as \"where ice\\_free\\_sea over sea\"\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recpcXfGAvixJyYvw",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Omon.hfevapds",
+  "temporal_label": "tavg",
+  "vertical_label": "u",
+  "horizontal_label": "hxy",
+  "area_label": "ifs",
+  "bn_status": "accepted"
+}

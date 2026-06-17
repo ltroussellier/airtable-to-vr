@@ -1,0 +1,89 @@
+{
+  "record_id": "rec2oIHSIix3zRcM7",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.co2massCLim",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recV85EZ7tD9v1Ni6"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_fraction_of_carbon_dioxide_in_air",
+    "Title": "Total Atmospheric Mass of CO2",
+    "Description": "Total atmospheric mass of Carbon Dioxide\n",
+    "Spatial Shape": [
+      "recoDb6p8Qjm7VaLZ"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec2ZlMmpB0BNZT2U"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec3ufFr1BKCMhQP4"
+    ],
+    "Processing Note": "Report only for simulations (e.g., prescribed concentration pi-control run), in which the CO2 does not vary from one year to the next. Report 12 monthly values, starting with January, even if the values do not vary seasonally.  When calling CMOR, identify this variable as co2massClim, not co2mass.  If CO2 is spatially nonuniform, omit this field, but report Mole Fraction of CO2 (see the table entry before the previous one).\nCHANGE SINCE CMIP6: compound name,\n",
+    "Provenance": "Amon ((isd.003))",
+    "Temporal Shape": [
+      "recLkfM3DEviZi55e"
+    ],
+    "Cell Methods": [
+      "recUXt8M7G6lMz5Wr"
+    ],
+    "Comments": [
+      "recnJHVsBJj7TYWHM"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP",
+      "CMIP",
+      "CMIP5",
+      "PMIP"
+    ],
+    "CMIP7 Variable Groups": "DAMIP_monthly, DCPP_Essential, marine_bgc_baseline, REJECTED-CFMIP_baseline, CFMIP-monthly",
+    "UID": "a92e1244-817c-11e6-a4e2-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "reck5TJsav7BbXxqL"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1.2e-05,
+    "Units (from Physical Parameter)": [
+      "mol mol-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modeling Realm - Secondary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP7 Compound Name": "atmos.co2.tclm-u-hm-u.mon.GLB",
+    "Conditional": true,
+    "Table Section (CMIP6)": "Amon_oth",
+    "Disambiguation": "massCLim",
+    "Temporal Sampling Rate": "12",
+    "Horizontal Mesh": "1",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Detection and Attribution, Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes, Changes in marine biogeochemical cycles and ecosystem processes, Climate impacts on marine biodiversity and ecosystems, \"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "damip_experiment_group, dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps, historical, scenarios, picontrol, scenarios_extensions-low-medium-high, historical, scenarios, picontrol, deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, amip-piForcing, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, historical, dcppB-forecast-cmip6, piClim-anthro, piControl, dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, scen7-hc-ext, scen7-mc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-lc-ext, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "time2",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "co2_tclm-u-hm-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "co2"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_fraction_of_carbon_dioxide_in_air",
+    "variable_root_name": "co2massCLim",
+    "units": "",
+    "realm": ""
+  }
+}

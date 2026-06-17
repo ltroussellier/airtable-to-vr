@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "sea_ice_y_transport": {
+      "units": "kg s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "sidmasstrany": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-u": {
+              "brand_description": "Y-component of the sea-ice drift-induced transport of snow and sea ice mass.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "--MODEL",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "seaice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

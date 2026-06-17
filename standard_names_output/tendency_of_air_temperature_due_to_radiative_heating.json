@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "tendency_of_air_temperature_due_to_radiative_heating": {
+      "units": "K s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "tntr": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-al-hs-u": {
+              "brand_description": "Tendency of Air Temperature due to Radiative Heating\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "alevel",
+                "site",
+                "time1"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "al",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

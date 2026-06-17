@@ -1,0 +1,191 @@
+{
+  "standard_name": {
+    "sea_water_potential_temperature": {
+      "units": "degC",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "thetaot300": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-d300m-hxy-sea": {
+              "brand_description": "Upper 300m, 2D field\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "olayer300m"
+              ],
+              "cell_methods": "area: depth: time: mean where sea",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "d300m",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "thetao": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "Diagnostic should be contributed even for models using conservative temperature as prognostic field.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "thetaot": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "Vertically averaged ocean temperature\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: depth: time: mean where sea",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "thetaoga": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hm-sea": {
+              "brand_description": "Diagnostic should be contributed even for models using conservative temperature as prognostic field\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hm",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "thetaot2000": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-d2000m-hxy-sea": {
+              "brand_description": "Upper 2000m, 2D field\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "olayer2000m"
+              ],
+              "cell_methods": "area: depth: time: mean where sea",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "d2000m",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "thetaoSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "Diagnostic should be contributed even for models using conservative temperature as prognostic field.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "thetaot700": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-d700m-hxy-sea": {
+              "brand_description": "Upper 700m, 2D field\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "olayer700m"
+              ],
+              "cell_methods": "area: depth: time: mean where sea",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "d700m",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "thetao200": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-op20bar-hxy-sea": {
+              "brand_description": "Diagnostic should be contributed even for models using conservative temperature as prognostic field.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "op20bar"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "op20bar",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

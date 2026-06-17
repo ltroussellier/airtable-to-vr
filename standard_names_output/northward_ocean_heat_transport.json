@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "northward_ocean_heat_transport": {
+      "units": "W",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "hfbasin": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hyb-sea": {
+              "brand_description": "Contains contributions from all physical processes affecting the northward heat transport, including resolved advection, parameterized advection, lateral diffusion, etc. Diagnosed here as a function of latitude and basin.   Use Celsius for temperature scale.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "latitude",
+                "basin",
+                "time"
+              ],
+              "cell_methods": "depth: longitude: sum where sea (along a zig-zag grid path spanning a basin) where sea time: mean",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hyb",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

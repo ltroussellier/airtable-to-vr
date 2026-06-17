@@ -1,0 +1,108 @@
+{
+  "record_id": "recVmEA6yv2mpgiI7",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "IyrGre.lim",
+    "Link to Ranking": [
+      "reczaTn8Ha7qKgNyE"
+    ],
+    "Physical Parameter": [
+      "recpe5ihZHOOx8Sqp"
+    ],
+    "Title": "Ice Sheet Mass",
+    "Description": "Greenland\n",
+    "Spatial Shape": [
+      "rec1URvYOSxkjW2Vy"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec2RyC8WdUJuyCgF"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recc8bqJ92peHil1C"
+    ],
+    "UID": "d5b3f98a-c78d-11e6-9b25-5404a60d96b5",
+    "Processing Note": "CHANGE SINCE CMIP6 in Modeling Realm - CMIP6:landIce CMIP7:ocean,\n",
+    "Provenance": "ISMIP6 [IyrGre]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recTQ1kDgwmRXkn0J"
+    ],
+    "CMIP7 Variable Groups": [
+      "rechqZcXbZlJWMCi9"
+    ],
+    "Temporal Sampling Rate": 10,
+    "Horizontal Mesh": 1,
+    "Vertical Dimension": 1,
+    "Size": 9.999999999999999e-06,
+    "Modelling Realm - Primary": [
+      "reciCWqLml00LpGnx"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1741
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recYyoBJgw3GJLQJ1"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recV4Z5CcaAXCAvIq"
+    ],
+    "CMIP7 Frequency": [
+      "recXiJRKz8CffdqG2"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWGd1fwbr9YhBMA"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "rec0KRGZsNEruEeeC",
+      "recoH7846lX43Fmac",
+      "recvmVtoQKim8YTIx",
+      "recOmLZL8jjjrRFHm",
+      "recf0Y1yypl8cpDwp",
+      "recgG3k3qumao8oud",
+      "recOsWqiDvsuMYuun",
+      "recu1khU2L7SmD5BW",
+      "recl1K0BXvgQjMCI8"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "landIce.yr.lim_tavg-u-hm-is",
+    "Branded Variable Name": "lim_tavg-u-hm-is",
+    "Dimensions": "time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recYyoBJgw3GJLQJ1",
+    "variable_root_name": "lim",
+    "units": "",
+    "realm": "recicwqlml00lpgnx"
+  }
+}

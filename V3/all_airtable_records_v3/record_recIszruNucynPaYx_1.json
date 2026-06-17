@@ -1,0 +1,73 @@
+{
+  "record_id": "recIszruNucynPaYx",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.vegHeightPasture",
+    "Min Rank": "1499",
+    "Physical Parameter": [
+      "rechiAV7QY5oIwdyK"
+    ],
+    "CF Standard Name (from MIP Variables)": "canopy_height",
+    "Title": "Height of Pastures",
+    "Description": "Vegetation height averaged over the pasture fraction of a grid cell.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean where pastures (comment: mask=pastureFrac) CMIP7:area: time: mean where pastures (mask=pastureFrac),\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m CMIP7:null,\n",
+    "Provenance": "C4MIP [C_LandT2]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rectpWcjNzWSWEhvo"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "C4MIP"
+    ],
+    "Rank by File Count": "1499",
+    "Rank by Volume": "1654",
+    "Rank by Submissions": "1765",
+    "UID": "e707a4e6-aa7f-11e6-9a4a-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec0uoevly2klFnbX"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "land...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "canopy_height",
+    "variable_root_name": "vegHeightPasture",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "standard_name": {
+    "land_ice_basal_temperature": {
+      "units": "K",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "litempbotgr": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-gis": {
+              "brand_description": "quantity averaged over grounded ice sheet\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where grounded_ice_sheet (mask=sfgrlf)",
+              "cell_measures": "area: areacellg",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "gis",
+              "realm": "landice"
+            }
+          }
+        },
+        "litempbotfl": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-fis": {
+              "brand_description": "quantity averaged over floating ice shelf\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where floating_ice_shelf (mask=sftflf)",
+              "cell_measures": "area: areacellg",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "fis",
+              "realm": "landice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

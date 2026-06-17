@@ -1,0 +1,82 @@
+{
+  "record_id": "recm7hfIin5lCxtNp",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oyr.phydiat",
+    "Min Rank": "683",
+    "Physical Parameter": [
+      "recKnKsa2N5Ob7rH8"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_concentration_of_diatoms_expressed_as_carbon_in_sea_water",
+    "Title": "Mole Concentration of Diatoms Expressed as Carbon in Sea Water",
+    "Description": "carbon from the diatom phytoplankton component concentration alone\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec4iDxAbcIUCK2qe"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recLkCHAP4sz4DjdD"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-3 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Oyr ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CMIP5",
+      "PMIP"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "683",
+    "Rank by Volume": "697",
+    "Rank by Submissions": "956",
+    "UID": "ba9ddd7e-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "recgZ5JBbv1IU4qWe"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 34.199999999999996,
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.phydiat..yr.",
+    "Table Section (CMIP6)": "Oyr_3dtr",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "phydiat"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_concentration_of_diatoms_expressed_as_carbon_in_sea_water",
+    "variable_root_name": "phydiat",
+    "units": "",
+    "realm": ""
+  }
+}

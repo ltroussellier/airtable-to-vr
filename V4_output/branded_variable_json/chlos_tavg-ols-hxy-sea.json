@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "chlos_tavg-ols-hxy-sea",
+  "type": "branded_variable",
+  "drs_name": "chlos_tavg-ols-hxy-sea",
+  "cf_standard_name": "recgod4UixwjXNtmD",
+  "cf_units": "kg m-3",
+  "cf_sn_status": "approved",
+  "variable_root_name": "chlos",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-ols-hxy-sea",
+  "description": "sum of chlorophyll from all phytoplankton group concentrations.  In most models this is equal to chldiat+chlmisc, that is the sum of \"Diatom Chlorophyll Mass Concentration\" plus \"Other Phytoplankton Chlorophyll Mass Concentration\"\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "osurf"
+  ],
+  "cell_methods": "area: mean where sea time: mean",
+  "cell_measures": "area: areacello",
+  "history": ": registered",
+  "realm": "recaj7btdsyppa6j2",
+  "temporal_label": "tavg",
+  "vertical_label": "ols",
+  "horizontal_label": "hxy",
+  "area_label": "sea",
+  "bn_status": "accepted",
+  "positive_direction": ""
+}

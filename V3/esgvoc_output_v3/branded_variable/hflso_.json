@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "hflso_",
+  "type": "branded_variable",
+  "drs_name": "hflso_",
+  "cf_standard_name": "surface_downward_latent_heat_flux",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "hflso",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "This is defined as with the cell methods string: where ice\\_free\\_sea over sea\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recqAwUY8gDlo8Zam",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Omon.hflso",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

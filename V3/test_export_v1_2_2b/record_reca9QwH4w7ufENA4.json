@@ -1,0 +1,73 @@
+{
+  "record_id": "reca9QwH4w7ufENA4",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hr.prc",
+    "Min Rank": "182",
+    "Physical Parameter": [
+      "receqwm7ezIdEc2j5"
+    ],
+    "CF Standard Name (from MIP Variables)": "convective_precipitation_flux",
+    "Title": "Convective Precipitation",
+    "Description": "Convective precipitation flux\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recgaMbMOhCao3mR3"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec69t92SVfwHuF4X"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "HighResMIP [1hrLev]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "HighResMIP"
+    ],
+    "Rank by File Count": "575",
+    "Rank by Volume": "182",
+    "Rank by Submissions": "622",
+    "UID": "8baec3f6-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "reciPhcxeakNVntJ9"
+    ],
+    "Link to Ranking": [
+      "recnZww5SvtiuZC0w"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 5991.84,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.prc..1hr.",
+    "Temporal Sampling Rate": "87600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "prc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "convective_precipitation_flux",
+    "variable_root_name": "prc",
+    "units": "",
+    "realm": ""
+  }
+}

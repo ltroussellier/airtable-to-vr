@@ -1,0 +1,79 @@
+{
+  "record_id": "recSZbM9JecAWRuDf",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.zg",
+    "Min Rank": "59",
+    "Physical Parameter": [
+      "recMz4uOAC8skoKzp"
+    ],
+    "CF Standard Name (from MIP Variables)": "geopotential_height",
+    "Title": "Geopotential Height",
+    "Description": "Geopotential is the sum of the specific gravitational potential energy relative to the geoid and the specific centripetal potential energy. Geopotential height is the geopotential divided by the standard acceleration due to gravity. It is numerically similar to the altitude (or geometric height) and not to the quantity with standard name height, which is relative to the surface.\n",
+    "Spatial Shape": [
+      "recAJTPKQTjvOpsr8"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m CMIP7:null,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:time: mean CMIP7:area: time: mean where air,\n",
+    "Provenance": "DynVarMIP [DYVR_daily_d]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DAMIP",
+      "DynVarMIP"
+    ],
+    "Rank by File Count": "230",
+    "Rank by Volume": "59",
+    "Rank by Submissions": "258",
+    "UID": "8b8fbf42-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recNKT9dffkHlMAMQ"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 4743.54,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.zg.tavg-p19-hxy-air.day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "19",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev19, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "zg_tavg-p19-hxy-air",
+    "ESM-BCV 1.4": [
+      "recDdC3Q5dOapCYZO"
+    ],
+    "variableRootDD (from Physical Parameter)": "zg"
+  },
+  "resolved_data": {
+    "cf_standard_name": "geopotential_height",
+    "variable_root_name": "zg",
+    "units": "",
+    "realm": ""
+  }
+}

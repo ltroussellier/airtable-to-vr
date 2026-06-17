@@ -1,0 +1,84 @@
+{
+  "record_id": "recBoWcmLMUQ5Z5MB",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.vtendnogw",
+    "Min Rank": "940",
+    "Physical Parameter": [
+      "recgubX83qUyY7PtS"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_northward_wind_due_to_nonorographic_gravity_wave_drag",
+    "Title": "Northward Acceleration Due to Non-Orographic Gravity Wave Drag",
+    "Description": "Tendency of northward wind induced by the parameterized non-orographic gravity wave drag\n",
+    "Spatial Shape": [
+      "recAJTPKQTjvOpsr8"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "This is the total tendency due to parameterized non-orographic gravity wave drag, which is the sum of all possible components of the parameterization (where applicable). We ask that in the Essential Model Documentation modelling centers specify the parameterization scheme used and the specific values of its tunable parameters used for the simulation, and a specification of the part of the gravity wave spectrum that is targeted by the parameterization (e.g., minimally, the effective resolution of the model).\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m s-2 CMIP7:null,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:time: mean CMIP7:area: time: mean where air,\n",
+    "Provenance": "DynVarMIP [DYVR_monthly_d]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Cross-thematic group review comment": "JA: ok. Processing note updated as agreed with Petr.",
+    "Priority 2 (CMIP6 - OLD": [
+      "DynVarMIP"
+    ],
+    "CMIP7 Variable Groups": "dynvar_advanced",
+    "Rank by File Count": "1461",
+    "Rank by Volume": "940",
+    "Rank by Submissions": "1463",
+    "UID": "8b97bfda-4a5b-11e6-9cd2-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recS2zr2mMszpJvmB"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 155.952,
+    "Units (from Physical Parameter)": [
+      "m s-2"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.vtendnogw.tavg-p19-hxy-air.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "19",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Atmospheric dynamics and variability ",
+    "Experiment Groups (from Opportunity)": "dynvar",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, scen7-hc, historical, scen7-mc, g7-1p5K-sai, piControl, esm-hist, esm-piControl, esm-scen7-hc, esm-scen7-mc, scen7-lc, scen7-mlc, esm-scen7-lc, esm-scen7-mlc, scen7-hc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext",
+    "Dimensions": "longitude, latitude, plev19, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "vtendnogw_tavg-p19-hxy-air",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "vtendnogw"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_northward_wind_due_to_nonorographic_gravity_wave_drag",
+    "variable_root_name": "vtendnogw",
+    "units": "",
+    "realm": ""
+  }
+}

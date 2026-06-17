@@ -1,0 +1,84 @@
+{
+  "record_id": "recVrp9V7GQt7njLQ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFday.mc",
+    "Min Rank": "178",
+    "Physical Parameter": [
+      "rec1Z2aL6erLMPQHU"
+    ],
+    "CF Standard Name (from MIP Variables)": "atmosphere_net_upward_convective_mass_flux",
+    "Title": "Convective Mass Flux",
+    "Description": "The net mass flux should represent the difference between the updraft and downdraft components.  This is calculated as the convective mass flux divided by the area of the whole grid cell (not just the area of the cloud).\n",
+    "Spatial Shape": [
+      "recgfBKgP5fAzAPDO"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recOo8PgsrU39GpXO"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "Report on model half-levels (i.e., model layer bounds and not standard pressures).\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "up",
+    "Provenance": "CFday ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "CMIP7 Variable Groups": "cfmip_daily, CFMIP_daily_3D",
+    "Rank by File Count": "760",
+    "Rank by Volume": "178",
+    "Rank by Submissions": "564",
+    "UID": "bab1197a-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recRofOfYfrOwA4Qt"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 14979.599999999999,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.mc.tavg-l-hxy-u.day.GLB",
+    "Table Section (CMIP6)": "CFday_3d",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, alevhalf, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "mc_tavg-l-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "mc"
+  },
+  "resolved_data": {
+    "cf_standard_name": "atmosphere_net_upward_convective_mass_flux",
+    "variable_root_name": "mc",
+    "units": "",
+    "realm": ""
+  }
+}

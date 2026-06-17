@@ -1,0 +1,79 @@
+{
+  "record_id": "recoWBIlFVqII0428",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFsubhr.clt",
+    "Min Rank": "1136",
+    "Physical Parameter": [
+      "recI3SgZ2eTD8wjtZ"
+    ],
+    "CF Standard Name (from MIP Variables)": "cloud_area_fraction",
+    "Title": "Total Cloud Cover Percentage",
+    "Description": "for the whole atmospheric column, as seen from the surface or the top of the atmosphere. Include both large-scale and convective cloud.\n",
+    "Spatial Shape": [
+      "rec7Lk3SNdOoDkLtc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recx54SUeoVKSCnkb"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNk1shTc8o7WtPq"
+    ],
+    "Processing Note": "This table includes the 2-D variables listed in the \"Amon\" spreadsheet, omitting, however, the daily maximum and minimum temperatures.  All variables should be reported as synoptic fields, not daily means.\nCHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:subhrPt CMIP7:subhr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFsubhr ((isd.003))",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recw2P7dIoSLBoQMB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "CMIP7 Variable Groups": "cfmip_subhr, CFMIP_cfSites",
+    "Rank by File Count": "1533",
+    "Rank by Volume": "1136",
+    "Rank by Submissions": "1159",
+    "UID": "80098e0a-f906-11e6-a176-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recbz2ZCDbDopspbN"
+    ],
+    "Link to Ranking": [
+      "reci4igoeIBbELKlr"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 31.535999999999998,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "CMIP7 Compound Name": "atmos.clt.tpt-u-hxys-u.subhr.GLB",
+    "Temporal Sampling Rate": "262800",
+    "Horizontal Mesh": "120",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "site, time1",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "clt_tpt-u-hxys-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "clt"
+  },
+  "resolved_data": {
+    "cf_standard_name": "cloud_area_fraction",
+    "variable_root_name": "clt",
+    "units": "",
+    "realm": ""
+  }
+}

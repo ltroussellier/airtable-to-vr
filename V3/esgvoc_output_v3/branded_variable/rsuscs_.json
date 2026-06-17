@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "rsuscs_",
+  "type": "branded_variable",
+  "drs_name": "rsuscs_",
+  "cf_standard_name": "surface_upwelling_shortwave_flux_in_air_assuming_clear_sky",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "rsuscs",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "This is a 3-hour mean flux.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recikI5axFizPaxLg",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "3hr.rsuscs",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

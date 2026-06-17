@@ -1,0 +1,84 @@
+{
+  "record_id": "reca5L8OFm0kQQuwy",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.ts",
+    "Min Rank": "562",
+    "Physical Parameter": [
+      "recIlGUXAQkHdi2Zk"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_temperature",
+    "Title": "Surface Temperature",
+    "Description": "Surface temperature (skin for open ocean)\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckCAe99sVsEpuTK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:K CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "RFMIP [aero_irf]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP",
+      "RFMIP"
+    ],
+    "CMIP7 Variable Groups": "cfmip_3hr, transport_impacts_essential",
+    "Rank by File Count": "1145",
+    "Rank by Volume": "562",
+    "Rank by Submissions": "692",
+    "UID": "7b309c62-a220-11e6-a33f-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "rectn6IgPY1tqDXgS"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "CMIP7 Compound Name": "atmos.ts.tpt-u-hxy-u.3hr.GLB",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Impacts of climate change on transport infrastructure",
+    "Experiment Groups (from Opportunity)": "impact_climserv_core_expt, scenarios",
+    "List of Experiments": "hist-aer, hist-GHG, hist-nat, dcppB-forecast-cmip6, land-hist, g7-1p5K-sai, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "ts_tpt-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "ts"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_temperature",
+    "variable_root_name": "ts",
+    "units": "",
+    "realm": ""
+  }
+}

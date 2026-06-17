@@ -1,0 +1,50 @@
+{
+  "standard_name": {
+    "sea_ice_area": {
+      "units": "1e6 km2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "siareas": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hm-u": {
+              "brand_description": "Total integrated area of sea ice in the Southern Hemisphere (where siconc > 0). Does not include grid cells partially covered by land.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "time"
+              ],
+              "cell_methods": "area: sum time: mean",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hm",
+              "area_label": "u",
+              "realm": "seaice"
+            }
+          }
+        },
+        "siarean": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hm-u": {
+              "brand_description": "Total integrated area of sea ice in the Northern Hemisphere (where siconc > 0). Does not include grid cells partially covered by land.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "time"
+              ],
+              "cell_methods": "area: sum time: mean",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hm",
+              "area_label": "u",
+              "realm": "seaice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

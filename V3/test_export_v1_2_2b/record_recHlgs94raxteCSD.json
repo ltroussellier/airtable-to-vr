@@ -1,0 +1,80 @@
+{
+  "record_id": "recHlgs94raxteCSD",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "EmonZ.tntrlcs",
+    "Min Rank": "727",
+    "Physical Parameter": [
+      "recU6s7xes2z4Axoy"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_air_temperature_due_to_longwave_heating_assuming_clear_sky",
+    "Title": "Tendency of Air Temperature Due to Clear Sky Longwave Radiative Heating",
+    "Description": "zonal mean; hence YZT\n",
+    "Spatial Shape": [
+      "rec3ANEmWx0SvZauH"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recWFuDgNrl93qktQ"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: mean time: mean CMIP7:longitude: time: mean where air,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:K s-1 CMIP7:null,\n",
+    "Provenance": "DynVarMIP [DYVR_monthly_b]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec0LZ3kztZluVFST"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DynVarMIP"
+    ],
+    "CMIP7 Variable Groups": "dynvar_advanced",
+    "Rank by File Count": "1174",
+    "Rank by Volume": "1520",
+    "Rank by Submissions": "727",
+    "UID": "11ecc1d8-c14f-11e6-bb78-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec2N5k4hPZzfoAfW"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.8423999999999999,
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.tntrlcs.tavg-p39-hy-air.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "180",
+    "Vertical Dimension": "39",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Atmospheric dynamics and variability ",
+    "Experiment Groups (from Opportunity)": "dynvar",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, scen7-hc, historical, scen7-mc, g7-1p5K-sai, piControl, esm-hist, esm-piControl, esm-scen7-hc, esm-scen7-mc, scen7-lc, scen7-mlc, esm-scen7-lc, esm-scen7-mlc, scen7-hc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext",
+    "Dimensions": "latitude, plev39, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "tntrlcs_tavg-p39-hy-air",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tntrlcs"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_air_temperature_due_to_longwave_heating_assuming_clear_sky",
+    "variable_root_name": "tntrlcs",
+    "units": "",
+    "realm": ""
+  }
+}

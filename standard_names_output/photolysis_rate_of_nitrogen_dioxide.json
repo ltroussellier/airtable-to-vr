@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "photolysis_rate_of_nitrogen_dioxide": {
+      "units": "s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "jno2": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "Photolysis rate of nitrogen dioxide (NO2)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

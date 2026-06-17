@@ -1,0 +1,75 @@
+{
+  "record_id": "recbUdS8p0dF1OXud",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.tSoilPools",
+    "Min Rank": "1188",
+    "Physical Parameter": [
+      "recB1MFjQDPhDPtNB"
+    ],
+    "CF Standard Name (from MIP Variables)": "soil_pool_carbon_decay_rate",
+    "Title": "Turnover Rate of Each Model Soil Carbon Pool",
+    "Description": "defined as 1/(turnover time) for each soil pool. Use the same pools reported under cSoilPools\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "recTpmnBt0XgYcPfk"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude soilpools time CMIP7:longitude latitude time soilpools,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "C4MIP [C_LandT2]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "C4MIP"
+    ],
+    "Rank by File Count": "1314",
+    "Rank by Volume": "1188",
+    "Rank by Submissions": "1463",
+    "UID": "e70723c2-aa7f-11e6-9a4a-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recO63vw2WFTERIhT"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 41.04,
+    "Units (from Physical Parameter)": [
+      "s-1"
+    ],
+    "CMIP7 Compound Name": "land...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, soilpools, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "soil_pool_carbon_decay_rate",
+    "variable_root_name": "tSoilPools",
+    "units": "",
+    "realm": ""
+  }
+}

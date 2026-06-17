@@ -1,0 +1,74 @@
+{
+  "record_id": "recnp8ATaAj12yO8u",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oyr.chldiat",
+    "Min Rank": "599",
+    "Physical Parameter": [
+      "recEyIRhtrAQe3bVc"
+    ],
+    "CF Standard Name (from MIP Variables)": "mass_concentration_of_diatoms_expressed_as_chlorophyll_in_sea_water",
+    "Title": "Mass Concentration of Diatoms Expressed as Chlorophyll in Sea Water",
+    "Description": "chlorophyll from diatom phytoplankton component concentration alone\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec4iDxAbcIUCK2qe"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recLkCHAP4sz4DjdD"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-3 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Oyr ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5"
+    ],
+    "Rank by File Count": "1121",
+    "Rank by Volume": "599",
+    "Rank by Submissions": "1069",
+    "UID": "ba9e36b6-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "recWvbqJjxEtXaQmo"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 34.199999999999996,
+    "Units (from Physical Parameter)": [
+      "kg m-3"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.chldiat..yr.",
+    "Table Section (CMIP6)": "Oyr_3dtr",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "chldiat"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mass_concentration_of_diatoms_expressed_as_chlorophyll_in_sea_water",
+    "variable_root_name": "chldiat",
+    "units": "",
+    "realm": ""
+  }
+}

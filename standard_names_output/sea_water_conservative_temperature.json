@@ -1,0 +1,77 @@
+{
+  "standard_name": {
+    "sea_water_conservative_temperature": {
+      "units": "degC",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "bigthetao": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "Diagnostic should be contributed only for models using conservative temperature as prognostic field.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "bigthetaoga": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hm-sea": {
+              "brand_description": "Diagnostic should be contributed only for models using conservative temperature as prognostic field.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hm",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "bigthetao200": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-op20bar-hxy-sea": {
+              "brand_description": "Diagnostic should be contributed even for models using conservative temperature as prognostic field.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "op20bar"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "op20bar",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

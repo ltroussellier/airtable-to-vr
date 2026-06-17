@@ -1,0 +1,74 @@
+{
+  "record_id": "rec7YMvRzlOAvrE3P",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "SImon.sfdsi",
+    "Min Rank": "481",
+    "Physical Parameter": [
+      "recXAWkridQc7gkzI"
+    ],
+    "CF Standard Name (from MIP Variables)": "downward_sea_ice_basal_salt_flux",
+    "Title": "Downward Sea Ice Basal Salt Flux",
+    "Description": "This field is physical, and it arises since sea ice has a nonzero salt content, so it exchanges salt with the liquid ocean upon melting and freezing.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recLgOItHueLmo9Qh"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recwnM4lTIKq2LtSn"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Depreciated as it has been replaced by identical variable SImon.siflsaltbot. \n",
+    "Positive Direction": "down",
+    "Provenance": "SIMIP [seaicemon]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec2nYzi5rllz6HUn"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "SIMIP"
+    ],
+    "Rank by File Count": "831",
+    "Rank by Volume": "1126",
+    "Rank by Submissions": "481",
+    "UID": "7143517e-faa7-11e6-bfb7-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec1NDp99nNL9GTjG"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "seaIce.sfdsi..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "sfdsi"
+  },
+  "resolved_data": {
+    "cf_standard_name": "downward_sea_ice_basal_salt_flux",
+    "variable_root_name": "sfdsi",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "standard_name": {
+    "root_depth": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "rootd": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-u-hxy-lnd": {
+              "brand_description": "report the maximum soil depth reachable by plant roots (if defined in model), i.e., the maximum soil depth from which they can extract moisture; report as \"missing\" where the land fraction is 0.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude"
+              ],
+              "cell_methods": "area: mean where land",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "land"
+            }
+          }
+        }
+      }
+    }
+  }
+}

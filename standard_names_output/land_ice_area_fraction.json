@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "land_ice_area_fraction": {
+      "units": "%",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "sftgif": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-u": {
+              "brand_description": "This is needed in case the ice sheet area changes in time\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacellg",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "land"
+            }
+          }
+        }
+      }
+    }
+  }
+}

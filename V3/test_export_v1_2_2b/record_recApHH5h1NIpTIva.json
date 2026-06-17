@@ -1,0 +1,79 @@
+{
+  "record_id": "recApHH5h1NIpTIva",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Esubhr.tas",
+    "Min Rank": "1270",
+    "Physical Parameter": [
+      "reccZFphgzh8sN3yC"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_temperature",
+    "Title": "Near-Surface Air Temperature",
+    "Description": "near-surface (usually, 2 meter) air temperature\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rec7wqN9JO80dJLik"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec7qKm4LVU8UDu8D"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNk1shTc8o7WtPq"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time1 height2m CMIP7:longitude latitude time1  height2m, \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:K CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "HighResMIP [1ts]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "HighResMIP"
+    ],
+    "Rank by File Count": "1826",
+    "Rank by Volume": "1270",
+    "Rank by Submissions": "1681",
+    "UID": "8bb166b0-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recbz2ZCDbDopspbN"
+    ],
+    "Link to Ranking": [
+      "recO3Ezh60m1dAkyW"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 17975.52,
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "CMIP7 Compound Name": "atmos.tas..subhr.",
+    "Temporal Sampling Rate": "262800",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time1, height2m",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "tas"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_temperature",
+    "variable_root_name": "tas",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "record_id": "recfWdVUNPPR2fZwr",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.sduo",
+    "Physical Parameter": [
+      "reckQc9DQ9SND8HoE"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_surface_wave_stokes_drift_eastward_velocity",
+    "Title": "Eastward Surface Stokes Drift",
+    "Description": "The eastward component of the net drift velocity of ocean water caused by surface wind-sea waves. The Stokes drift velocity could be defined as the difference between the\u00a0average\u00a0Lagrangian\u00a0flow velocity\u00a0of a fluid parcel, and the average Eulerian flow velocity\u00a0of the\u00a0fluid\u00a0at a fixed position.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Comments": [
+      "recXHxOrH4kitfD4Q"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "CMIP7 Variable Groups": "sfc_waves",
+    "UID": "80ab7426-a698-11ef-914a-613c0433d878",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2025-02-26T07:54:18.000Z",
+    "Size": 0,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "Modeling Realm - Secondary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP7 Compound Name": "ocean.sduo.tavg-u-hxy-sea.mon.GLB",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Effects and Feedbacks of Wind-Driven Ocean Surface Waves Coupled Within Earth System Models",
+    "Experiment Groups (from Opportunity)": "deck, scenarios, historical, fast-track, scenarios_extensions",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, abrupt-127k, scen7-vlloc, 1pctCO2-bgc, 1pctCO2-rad, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, esm-flat10-cdr, esm-flat10-zec, scen7-hc, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, dcppB-forecast-cmip6, land-hist, scen7-vlhoc, scen7-mlc, scen7-mc, g7-1p5K-sai, piClim-aer, piClim-histaer, piClim-histall, piClim-CH4, esm-scen7-vlho-AQ, scen7-lc, esm-flat10, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, piClim-NOX, piClim-SO2, piClim-ODS, piClim-N2O, esm-scen7-vlho-Aer, esm-scen7-h-AQ, esm-scen7-h-Aer, scen7-hc-ext, scen7-hc-ext-os, scen7-vlloc-ext, scen7-vlhoc-ext, esm-scen7-hc-ext-os, esm-scen7-vlloc-ext, esm-scen7-vlhoc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "Branded Variable Name": "sduo_tavg-u-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "sduo"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_surface_wave_stokes_drift_eastward_velocity",
+    "variable_root_name": "sduo",
+    "units": "",
+    "realm": ""
+  }
+}

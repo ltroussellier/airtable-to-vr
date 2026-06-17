@@ -1,0 +1,68 @@
+{
+  "record_id": "recezYCj18XpK3uQH",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.wetnh3",
+    "Physical Parameter": [
+      "recZawUTqmWdR1j18"
+    ],
+    "CF Standard Name (from MIP Variables)": "minus_tendency_of_atmosphere_mass_content_of_ammonia_due_to_wet_deposition",
+    "Title": "3-hourly Wet Deposition Rate of NH3",
+    "Description": "3-hourly Wet Deposition Rate of NH3\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recHwMqwlLHC0aSSU"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recInWKHDZNyJyvGx"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNkVbuX1rp308tb"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "rec5XdFZJqmV9cmq8"
+    ],
+    "Theme": [
+      "Impacts & adaptation"
+    ],
+    "Cross-thematic group review comment": "FOC - Have requested clarification from proposer whether surface fluxes are being requested or column integrals of the wet deposition fluxes. I would then suggest adding a processing note to make this more clear. ",
+    "UID": "83bbfc60-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Created": "2024-09-18T03:19:31.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "Modeling Realm - Secondary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP7 Compound Name": "atmosChem.wetnh3..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "wetnh3"
+  },
+  "resolved_data": {
+    "cf_standard_name": "minus_tendency_of_atmosphere_mass_content_of_ammonia_due_to_wet_deposition",
+    "variable_root_name": "wetnh3",
+    "units": "",
+    "realm": ""
+  }
+}

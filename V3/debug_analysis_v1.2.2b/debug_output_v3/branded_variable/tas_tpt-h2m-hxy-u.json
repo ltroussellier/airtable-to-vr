@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "tas_tpt-h2m-hxy-u",
+  "type": "branded_variable",
+  "drs_name": "tas_tpt-h2m-hxy-u",
+  "cf_standard_name": "air_temperature",
+  "cf_units": "K",
+  "cf_sn_status": "approved",
+  "variable_root_name": "tas",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tpt-h2m-hxy-u",
+  "description": "This is sampled synoptically.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time1",
+    "height2m"
+  ],
+  "cell_methods": "recLPFxYCEJjiqxpU",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "3hr.tas",
+  "temporal_label": "tpt",
+  "vertical_label": "h2m",
+  "horizontal_label": "hxy",
+  "area_label": "u",
+  "bn_status": "accepted"
+}

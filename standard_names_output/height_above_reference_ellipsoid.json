@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "height_above_reference_ellipsoid": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "zfull": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-al-hxy-u": {
+              "brand_description": "Provide only if altitude of full model levels is fixed\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel"
+              ],
+              "cell_methods": "area: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

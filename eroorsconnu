@@ -1,0 +1,25 @@
+Issue : 
+=> dans la DR API => utilsation des uuid (issues de la colonne uuid de la ligne voulu : pas le recordId, pas un truc lisibe)
+
+=> pour l'instnat dans le CV ya pas cet uuid
+
+la DR API 
+input => export de la Airtable 
+output => fichier avec les uuids + un fichier structure 
+
+=> Comment gaelle sait quoi prendre dans le CV, si ya pas cet uuid n'est pas dans le CV 
+
+Guillaume dit : ces uuids sont liées à la DR de CMIP7 => donc pas trans-projet donc pas dans 
+
+Gaelle dit :  est ce qu'il faut que je connaisse des trucs pour determiner les autres genre frequence-region-variable => pour determiner un autre id ?   
+
+
+
+Problem remonté par gaelle : Pourquoi dans les descriptions des variables => il y a des descriptions qui dependent de la frequence, et/ou de la région 
+erreurs trouvées : 
+description => une/tout majuscule et une aute une/tout minuscule
+
+https://github.com/CMIP-Data-Request/CMIP7_DReq_Software/issues/82
+
+
+# unicité des branded : dans les var : zg

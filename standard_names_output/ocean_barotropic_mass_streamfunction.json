@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "ocean_barotropic_mass_streamfunction": {
+      "units": "kg s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "msftbarot": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "Streamfunction or its approximation for free surface models. See OMDP document for details.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

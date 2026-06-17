@@ -1,0 +1,56 @@
+{
+  "standard_name": {
+    "atmosphere_downdraft_convective_mass_flux": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "mcdSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-alh-hxy-u": {
+              "brand_description": "Calculated as the convective mass flux divided by the area of the whole grid cell (not just the area of the cloud).\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevhalf",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "alh",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "mcd": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-alh-hxy-u": {
+              "brand_description": "Calculated as the convective mass flux divided by the area of the whole grid cell (not just the area of the cloud).\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevhalf",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "alh",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

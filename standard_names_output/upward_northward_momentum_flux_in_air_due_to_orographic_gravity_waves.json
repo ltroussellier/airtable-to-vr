@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "upward_northward_momentum_flux_in_air_due_to_orographic_gravity_waves": {
+      "units": "Pa",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "tauvogw": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p19-hxy-air": {
+              "brand_description": "Vertical flux of meridional momentum within the orographic gravity wave parameterization\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "record_id": "recCVVZTbhdUGnF8v",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.tntrs",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recPwKOuXwCdw9brD"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_air_temperature_due_to_shortwave_heating",
+    "Title": "Tendency of Air Temperature Due to Shortwave Radiative Heating",
+    "Description": "Heating rate due to shortwave radiative flux\n",
+    "Spatial Shape": [
+      "recEA2Ck7lYZ9vsDg"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6: compound name (was Emon.tntrs27),\n",
+    "Provenance": "HighResMIP [Amon_diag]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "reczxK3SCSq1vFJiH"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "HighResMIP"
+    ],
+    "CMIP7 Variable Groups": "REJECTED-CFMIP_baseline",
+    "UID": "8bafd07a-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recjtmH4iQt2RG74a"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 221.61599999999999,
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "aerosol.tntrs..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "27",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev27, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "tntrs"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_air_temperature_due_to_shortwave_heating",
+    "variable_root_name": "tntrs",
+    "units": "",
+    "realm": ""
+  }
+}

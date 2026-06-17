@@ -1,0 +1,79 @@
+{
+  "record_id": "recQCmIiPFQ0fqeKT",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.dmlt",
+    "Min Rank": "1401",
+    "Physical Parameter": [
+      "recvTrh3pD4i5uA5O"
+    ],
+    "CF Standard Name (from MIP Variables)": "depth_at_shallowest_isotherm_defined_by_soil_temperature",
+    "Title": "Depth to Soil Thaw",
+    "Description": "depth\\_of\\_subsurface\\_melting\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recUTDHJKfpEANK8U"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean where unfrozen_soil CMIP7:area: time: mean where unfrozen_soil (at the surface, but frozen below zero isotherm), \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m CMIP7:null,\n",
+    "Provenance": "LS3MIP [LWday]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec2Xchu2KuGPhBzp"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LS3MIP"
+    ],
+    "Rank by File Count": "1704",
+    "Rank by Volume": "1497",
+    "Rank by Submissions": "1401",
+    "UID": "d228e610-4a9f-11e6-b84e-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recfYsR522Ll0fuAo"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "land...day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "soil_temperature"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, stempzero",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "depth_at_shallowest_isotherm_defined_by_soil_temperature",
+    "variable_root_name": "dmlt",
+    "units": "",
+    "realm": ""
+  }
+}

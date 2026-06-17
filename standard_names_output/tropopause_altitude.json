@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "tropopause_altitude": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "ztp": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-u": {
+              "brand_description": "2D monthly mean thermal tropopause calculated using WMO tropopause definition on 3d temperature\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

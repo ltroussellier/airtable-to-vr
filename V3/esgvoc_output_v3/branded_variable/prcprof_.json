@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "prcprof_",
+  "type": "branded_variable",
+  "drs_name": "prcprof_",
+  "cf_standard_name": "convective_rainfall_flux",
+  "cf_units": "kg m-2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "prcprof",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "alevhalf",
+    "time1"
+  ],
+  "cell_methods": "recLPFxYCEJjiqxpU",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "CF3hr.prcprof",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

@@ -1,0 +1,74 @@
+{
+  "record_id": "rec84GWS0I2kANnEq",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "EmonZ.sltbasin",
+    "Min Rank": "463",
+    "Physical Parameter": [
+      "recDLnUlUDWMvNYSC"
+    ],
+    "CF Standard Name (from MIP Variables)": "northward_ocean_salt_transport",
+    "Title": "Northward Ocean Salt Transport",
+    "Description": "function of latitude, basin\n",
+    "Spatial Shape": [
+      "recqRWhcszcN9wxYj"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recWFuDgNrl93qktQ"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "For models which do not have a Cartesian lat-long grid, this transport should be approximated as the transport across zig-zag paths corresponding to latitudes with spacing between latitudes appropriate to the model's resolution.\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: sum (comment: basin sum [along zig-zag grid path]) depth: sum time: mean CMIP7:longitude: sum (basin sum [along zig-zag grid path]) depth: sum time: mean,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg s-1 CMIP7:null,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: sum (comment: basin sum [along zig-zag grid path]) depth: sum time: mean CMIP7:depth: longitude: sum where sea (along a zig-zag grid path spanning a basin)  time: mean,\n",
+    "Provenance": "DCPP [DCPP-mon]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpQntI8Rj92dKKQ"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "PAMIP"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "PMIP"
+    ],
+    "Rank by File Count": "463",
+    "Rank by Volume": "1698",
+    "Rank by Submissions": "653",
+    "UID": "f2b4239a-26b8-11e7-8344-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recLirgRa52ZT15S2"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.0008399999999999999,
+    "Units (from Physical Parameter)": [
+      "kg s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean.sltbasin..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "7",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "latitude, basin, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "sltbasin"
+  },
+  "resolved_data": {
+    "cf_standard_name": "northward_ocean_salt_transport",
+    "variable_root_name": "sltbasin",
+    "units": "",
+    "realm": ""
+  }
+}

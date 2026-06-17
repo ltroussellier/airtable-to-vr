@@ -1,0 +1,75 @@
+{
+  "record_id": "recmHquOW0E4Aa3po",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.rsdscsdiff",
+    "Min Rank": "1230",
+    "Physical Parameter": [
+      "recbPl1TWtyPeHZrv"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_diffuse_downwelling_shortwave_flux_in_air_assuming_clear_sky",
+    "Title": "Surface Diffuse Downwelling Clear Sky Shortwave Radiation",
+    "Description": "Surface downwelling solar irradiance from diffuse radiation for UV calculations in clear sky conditions\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "down",
+    "Provenance": "GeoMIP [aeroGeo]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "GeoMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1344",
+    "Rank by Volume": "1271",
+    "Rank by Submissions": "1230",
+    "UID": "7aff68f4-a220-11e6-a33f-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recqnLizNc1Q7pyo4"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "atmos.rsdscsdiff..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "rsdscsdiff"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_diffuse_downwelling_shortwave_flux_in_air_assuming_clear_sky",
+    "variable_root_name": "rsdscsdiff",
+    "units": "",
+    "realm": ""
+  }
+}

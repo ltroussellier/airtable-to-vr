@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "sfdsi_",
+  "type": "branded_variable",
+  "drs_name": "sfdsi_",
+  "cf_standard_name": "downward_sea_ice_basal_salt_flux",
+  "cf_units": "kg m-2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "sfdsi",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "This field is physical, and it arises since sea ice has a nonzero salt content, so it exchanges salt with the liquid ocean upon melting and freezing.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "rec2nYzi5rllz6HUn",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "SImon.sfdsi",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

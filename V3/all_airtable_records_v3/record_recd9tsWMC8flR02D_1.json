@@ -1,0 +1,77 @@
+{
+  "record_id": "recd9tsWMC8flR02D",
+  "status": "invalid",
+  "validation_issues": [
+    "missing_cf_standard_name"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.albic",
+    "CF Standard Name (from MIP Variables)": "surface_albedo",
+    "Title": "Surface Albedo of ice-covered Surface",
+    "Description": "This describes the albedo of any surface covered by ice, land and ocean\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79",
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Comments": [
+      "recd6DlHdYZNiTzyO"
+    ],
+    "Theme": [
+      "Land & land-ice",
+      "Ocean & sea-ice",
+      "Earth System"
+    ],
+    "Earth system author team review": "In progress",
+    "Land & land-ice author team review": "In progress",
+    "Ocean & sea-ice author team review": "Reject",
+    "CMIP7 Variable Groups": "paleo_cryosphere",
+    "UID": "83bbfba6-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-12T14:03:06.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Modeling Realm - Secondary": [
+      "recLgOItHueLmo9Qh",
+      "rec5hM5nmOwUTOQdi",
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP7 Compound Name": "land...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Junk"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "",
+    "variable_root_name": "albic",
+    "units": "",
+    "realm": ""
+  }
+}

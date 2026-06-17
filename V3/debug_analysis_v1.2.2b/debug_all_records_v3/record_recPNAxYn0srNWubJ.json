@@ -1,0 +1,80 @@
+{
+  "record_id": "recPNAxYn0srNWubJ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.jpdftaureicemodis",
+    "Min Rank": "1295",
+    "Physical Parameter": [
+      "recibecsP7zHWiZF4"
+    ],
+    "CF Standard Name (from MIP Variables)": "modis_cloud_area_fraction",
+    "Title": "MODIS Joint Distribution of Optical Thickness and Particle Size, Ice",
+    "Description": "MODIS Optical Thickness-Particle Size joint  distribution, ice\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "rectlPDGF4ZuLefL4",
+      "recTnfQ7oouQjzvOa"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude effectRadIc tau time1 CMIP7:longitude latitude time1 effectRadIc tau,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFMIP [CF3hr_sim_new]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recgVanzd8TEzLTUW"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "Rank by File Count": "1752",
+    "Rank by Volume": "1620",
+    "Rank by Submissions": "1295",
+    "UID": "f26cb7e4-26b8-11e7-8344-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recJ8ACfvRu96ZpXu"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 13980.96,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "CMIP7 Compound Name": "atmos.jpdftaureicemodis..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, effectRadIc, tau, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "jpdftaureicemodis"
+  },
+  "resolved_data": {
+    "cf_standard_name": "modis_cloud_area_fraction",
+    "variable_root_name": "jpdftaureicemodis",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "record_id": "recFukDIzQD8mh6XV",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.hus",
+    "Link to Ranking": [
+      "recbfwcWpWe3qsodc"
+    ],
+    "Physical Parameter": [
+      "rec8czxWzUO5iA5DK"
+    ],
+    "Title": "Specific Humidity",
+    "Description": "Specific Humidity\n",
+    "Spatial Shape": [
+      "rec7t0p4F9Q03ikzG"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec2JKMdI1irv2NlY"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "reckgSJhfHIu1cI92"
+    ],
+    "UID": "6140a2aa-aa6a-11e6-9736-5404a60d96b5",
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "RFMIP [aero_irf]",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "rece7qIER1NrJWyUp"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recCxLt3uhPVptTfA"
+    ],
+    "Temporal Sampling Rate": 29200,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 119836.79999999999,
+    "Conditional": true,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      130
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recHDIY6vtdALLrR8"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec6Yl6lvYzv7Nf25"
+    ],
+    "CMIP7 Frequency": [
+      "recnBLEvRzVlg0ZzR"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4"
+    ],
+    "CMIP7 Compound Name": "atmos.3hr.hus_tpt-l-hxy-u",
+    "Branded Variable Name": "hus_tpt-l-hxy-u",
+    "Dimensions": "longitude, latitude, alevel, time1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recHDIY6vtdALLrR8",
+    "variable_root_name": "hus",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

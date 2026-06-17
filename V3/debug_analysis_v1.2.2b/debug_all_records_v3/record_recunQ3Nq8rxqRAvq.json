@@ -1,0 +1,77 @@
+{
+  "record_id": "recunQ3Nq8rxqRAvq",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "AERday.wetnh4",
+    "Physical Parameter": [
+      "rec2PRh5kUWxCzD63"
+    ],
+    "CF Standard Name (from MIP Variables)": "minus_tendency_of_atmosphere_mass_content_of_ammonium_dry_aerosol_particles_due_to_wet_deposition",
+    "Title": "Daily Wet Deposition Rate of NH4",
+    "Description": "Daily Wet Deposition Rate of NH4 at surface. Vertically integrated throughout the column to the surface.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recHwMqwlLHC0aSSU"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recLnHphNQpwrwCkB"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Impacts & adaptation"
+    ],
+    "Cross-thematic group review comment": "TB: cell measures in my understanding can be area: or volume: Tried to look this up but not sure",
+    "CMIP7 Variable Groups": "ISIMIP_deposition_variables",
+    "UID": "83bbfc2e-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-18T03:21:14.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "Modeling Realm - Secondary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP7 Compound Name": "atmosChem.wetnh4.tavg-u-hxy-u.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Bias-adjustment for impacts modeling and analysis",
+    "Experiment Groups (from Opportunity)": "historical, damip_experiment_group, deck, scenarios, dcpp",
+    "List of Experiments": "esm-hist, historical, 1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, amip-piForcing, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, historical, dcppB-forecast-cmip6, piClim-anthro, piControl, 1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, dcppB-forecast-cmip6",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "Branded Variable Name": "wetnh4_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "wetnh4"
+  },
+  "resolved_data": {
+    "cf_standard_name": "minus_tendency_of_atmosphere_mass_content_of_ammonium_dry_aerosol_particles_due_to_wet_deposition",
+    "variable_root_name": "wetnh4",
+    "units": "",
+    "realm": ""
+  }
+}

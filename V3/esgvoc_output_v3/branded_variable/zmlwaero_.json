@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "zmlwaero_",
+  "type": "branded_variable",
+  "drs_name": "zmlwaero_",
+  "cf_standard_name": "tendency_of_air_temperature_due_to_longwave_heating_from_volcanic_ambient_aerosol_particles",
+  "cf_units": "K s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "zmlwaero",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "longwave heating rate due to volcanic aerosols to be diagnosed through double radiation call, zonal average values required\n",
+  "dimensions": [
+    "latitude",
+    "alevel",
+    "time1"
+  ],
+  "cell_methods": "recwqOux1egZJBOlm",
+  "cell_measures": "",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "E6hrZ.zmlwaero",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

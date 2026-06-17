@@ -1,0 +1,73 @@
+{
+  "record_id": "recjS3YoNAWLRUM8o",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Esubhr.prw",
+    "Min Rank": "815",
+    "Physical Parameter": [
+      "recfhPQHvfBSrJKxF"
+    ],
+    "CF Standard Name (from MIP Variables)": "atmosphere_mass_content_of_water_vapor",
+    "Title": "Water Vapor Path",
+    "Description": "vertically integrated through the atmospheric column\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec7qKm4LVU8UDu8D"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNk1shTc8o7WtPq"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:subhrPt CMIP7:subhr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "HighResMIP [1ts]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "HighResMIP"
+    ],
+    "Rank by File Count": "1755",
+    "Rank by Volume": "815",
+    "Rank by Submissions": "1681",
+    "UID": "8bb191e4-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recbz2ZCDbDopspbN"
+    ],
+    "Link to Ranking": [
+      "recp2joWhXJFarWOe"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 17975.52,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "CMIP7 Compound Name": "atmos.prw..subhr.",
+    "Temporal Sampling Rate": "262800",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "prw"
+  },
+  "resolved_data": {
+    "cf_standard_name": "atmosphere_mass_content_of_water_vapor",
+    "variable_root_name": "prw",
+    "units": "",
+    "realm": ""
+  }
+}

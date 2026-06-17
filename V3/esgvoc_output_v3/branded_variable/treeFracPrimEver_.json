@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "treeFracPrimEver_",
+  "type": "branded_variable",
+  "drs_name": "treeFracPrimEver_",
+  "cf_standard_name": "area_fraction",
+  "cf_units": "%",
+  "cf_sn_status": "approved",
+  "variable_root_name": "treeFracPrimEver",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "fraction of entire grid cell  that is covered by primary evergreen trees.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "typepever"
+  ],
+  "cell_methods": "recRBME78TqHTqDbC",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Lmon.treeFracPrimEver",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

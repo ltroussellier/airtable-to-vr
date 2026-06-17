@@ -1,0 +1,106 @@
+{
+  "record_id": "recoDKWmXQVcqo8zB",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "EdayZ.ua",
+    "Link to Ranking": [
+      "recYTlhnP4FqydGee"
+    ],
+    "Physical Parameter": [
+      "recdnmULAoUFsIHPn"
+    ],
+    "Title": "Eastward Wind",
+    "Description": "zonal mean; hence YZT\n",
+    "Spatial Shape": [
+      "recfH2nZZ0YU1uYGV"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recbMiFGIgKY51Avn"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recMpOsKLqpsfVggP"
+    ],
+    "UID": "8b8fab9c-4a5b-11e6-9cd2-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: mean time: mean CMIP7:longitude: time: mean where air,\n",
+    "Provenance": "DynVarMIP [DYVR_daily_b]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recNbFBsQpWnoQus8"
+    ],
+    "CMIP7 Variable Groups": [
+      "rec1DPmxjBGEN2YJS"
+    ],
+    "Temporal Sampling Rate": 3650,
+    "Horizontal Mesh": 180,
+    "Vertical Dimension": 39,
+    "Size": 25.622999999999998,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      382
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recnMNiDS8wm5BIGg"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "reck8ztzUawHQbDYk"
+    ],
+    "CMIP7 Frequency": [
+      "recHpYmFyqi0iYER6"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recFK0Tvw8OHhMJxi"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "List of Experiments": [
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recm5z2AQBFUz3KGb",
+      "recYIKwPXy28RI0Sm",
+      "reco8hRl7ZPMzUx14",
+      "recA9dS373yxJMg73",
+      "recg41XRjGaoRQong",
+      "rechhoOdy6FTRYhSN",
+      "recCOFxrigPKNw6IH",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recX1h4cJFpESOUYk",
+      "recBl38sIXE3wAI3M",
+      "recAWXufdKC343bDO",
+      "recKla8fYlWsDnBJP",
+      "recrHmwJ1SrFxtBbc",
+      "recu1khU2L7SmD5BW",
+      "recgG3k3qumao8oud",
+      "rec7VEmDR78WOLlhL",
+      "rec0KRGZsNEruEeeC",
+      "recl1K0BXvgQjMCI8",
+      "recOsWqiDvsuMYuun",
+      "recEMuumSu3TA2hCo"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.day.ua_tavg-p39-hy-air",
+    "Branded Variable Name": "ua_tavg-p39-hy-air",
+    "Dimensions": "latitude, plev39, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recnMNiDS8wm5BIGg",
+    "variable_root_name": "ua",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "longitude: time: mean where air",
+    "cell_measures": ""
+  }
+}

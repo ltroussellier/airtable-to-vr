@@ -1,0 +1,65 @@
+{
+  "record_id": "recn0Fh93G5GkJSUz",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.tsl",
+    "Physical Parameter": [
+      "rec0paBCrHfYJHRCZ"
+    ],
+    "CF Standard Name (from MIP Variables)": "soil_temperature",
+    "Title": "Temperature of soil (in single-near-surface layer)",
+    "Description": "Temperature of soil (in single-near-surface layer)\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recInWKHDZNyJyvGx"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNkVbuX1rp308tb"
+    ],
+    "Positive Direction": "down",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Land & land-ice"
+    ],
+    "UID": "80ab71fe-a698-11ef-914a-613c0433d878",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Created": "2024-11-14T03:30:00.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "CMIP7 Compound Name": "land.tsl..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "tsl"
+  },
+  "resolved_data": {
+    "cf_standard_name": "soil_temperature",
+    "variable_root_name": "tsl",
+    "units": "",
+    "realm": ""
+  }
+}

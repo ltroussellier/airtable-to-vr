@@ -1,0 +1,52 @@
+{
+  "standard_name": {
+    "depth": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "depthsl": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-u-hxy-u": {
+              "brand_description": "Total (cumulative) thickness of all soil layers. This is the sum of individual thicknesses of all soil layers.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude"
+              ],
+              "cell_methods": "area: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "land"
+            }
+          }
+        },
+        "depthl": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-u-hxy-u": {
+              "brand_description": "Depth of lakes, if this quantity is present in the model. If computed via volume and area, then this is lake volume divided by lake area.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude"
+              ],
+              "cell_methods": "area: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "land"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "record_id": "recEHZjJbEQ6vCZYv",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "IyrAnt.sftgif",
+    "Link to Ranking": [
+      "receO60xWPkYWjDjA"
+    ],
+    "Physical Parameter": [
+      "recqrdRz7Aw4lOFEn"
+    ],
+    "Title": "Land Ice Area Percentage",
+    "Description": "This is needed in case the ice sheet area changes in time\n",
+    "Spatial Shape": [
+      "rec4ERFQgE8nFxLWz"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec5klVzV8yg3hBIR"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recc8bqJ92peHil1C"
+    ],
+    "UID": "d5b46000-c78d-11e6-9b25-5404a60d96b5",
+    "Provenance": "ISMIP6 [IyrAnt]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recHHf3wLkWMEkXdS"
+    ],
+    "CMIP7 Variable Groups": [
+      "recnkFJnKj775GQAf"
+    ],
+    "Temporal Sampling Rate": 10,
+    "Horizontal Mesh": 40000,
+    "Vertical Dimension": 1,
+    "Size": 0.39999999999999997,
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recQiwk9rfsU5HHmP"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recV4Z5CcaAXCAvIq"
+    ],
+    "CMIP7 Frequency": [
+      "recXiJRKz8CffdqG2"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWGd1fwbr9YhBMA"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "rec0KRGZsNEruEeeC",
+      "recoH7846lX43Fmac",
+      "recvmVtoQKim8YTIx",
+      "recOmLZL8jjjrRFHm",
+      "recf0Y1yypl8cpDwp",
+      "recgG3k3qumao8oud",
+      "recOsWqiDvsuMYuun",
+      "recu1khU2L7SmD5BW",
+      "recl1K0BXvgQjMCI8"
+    ],
+    "CMIP7 Compound Name": "land.yr.sftgif_tavg-u-hxy-u",
+    "Branded Variable Name": "sftgif_tavg-u-hxy-u",
+    "Dimensions": "xant, yant, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recQiwk9rfsU5HHmP",
+    "variable_root_name": "sftgif",
+    "units": "",
+    "realm": "recoltosnidfww9js"
+  }
+}

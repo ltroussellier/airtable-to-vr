@@ -1,0 +1,75 @@
+{
+  "record_id": "recZisQvuD6vjkxjo",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hr.rsus",
+    "Physical Parameter": [
+      "recO8f7x8pKLbrTnS"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_upwelling_shortwave_flux_in_air",
+    "Title": "Surface upwelling shortwave radiation",
+    "Description": "Surface upwelling shortwave radiation\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recgaMbMOhCao3mR3"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recubFAMTAWyFMsVB"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Impacts & adaptation"
+    ],
+    "Impacts & adaptation author team review": "In progress",
+    "Cross-thematic group review comment": "CA: Why is the cell-method only time:poiny and has no information about area? [CA: follow up with proposer] changes to area: time: mean",
+    "CMIP7 Variable Groups": "urban_impacts_additional",
+    "UID": "83bbfbc1-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "reciPhcxeakNVntJ9"
+    ],
+    "Created": "2024-09-14T22:50:29.000Z",
+    "Size": 5991.84,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "atmos.rsus.tavg-u-hxy-u.1hr.GLB",
+    "Temporal Sampling Rate": "87600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Vulnerability of urban systems, infrastructure and populations\"",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, highresmip2-ia",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "Branded Variable Name": "rsus_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "rsus"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_upwelling_shortwave_flux_in_air",
+    "variable_root_name": "rsus",
+    "units": "",
+    "realm": ""
+  }
+}

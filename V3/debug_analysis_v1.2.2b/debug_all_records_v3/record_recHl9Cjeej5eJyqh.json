@@ -1,0 +1,79 @@
+{
+  "record_id": "recHl9Cjeej5eJyqh",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.rlntds",
+    "Min Rank": "548",
+    "Physical Parameter": [
+      "recvEKOA05clffwuq"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_net_downward_longwave_flux",
+    "Title": "Surface Net Downward Longwave Radiation",
+    "Description": "This is defined as \"where ice\\_free\\_sea over sea\"\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Report on native horizontal grid.\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "down",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recqAwUY8gDlo8Zam"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "PMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "902",
+    "Rank by Volume": "761",
+    "Rank by Submissions": "548",
+    "UID": "1ded891c-b00c-11e6-bdc9-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recIJ6MA8ovEjep1t"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "ocean...mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_net_downward_longwave_flux",
+    "variable_root_name": "rlntds",
+    "units": "",
+    "realm": ""
+  }
+}

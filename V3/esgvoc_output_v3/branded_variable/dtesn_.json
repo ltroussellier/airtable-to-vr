@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "dtesn_",
+  "type": "branded_variable",
+  "drs_name": "dtesn_",
+  "cf_standard_name": "change_over_time_in_thermal_energy_content_of_ice_and_snow_on_land",
+  "cf_units": "J m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "dtesn",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recK5h5qF1LqdRUw4",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Eday.dtesn",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

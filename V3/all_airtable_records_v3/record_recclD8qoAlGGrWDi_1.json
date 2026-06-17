@@ -1,0 +1,80 @@
+{
+  "record_id": "recclD8qoAlGGrWDi",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.clmcalipso",
+    "Min Rank": "1159",
+    "Physical Parameter": [
+      "recB7Mjg01gLuMkxh"
+    ],
+    "CF Standard Name (from MIP Variables)": "cloud_area_fraction_in_atmosphere_layer",
+    "Title": "CALIPSO Mid Level Cloud Cover Percentage",
+    "Description": "CALIPSO Mid Level Cloud Fraction\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recM142NxF1Sviavb"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:area: mean where air time: point, \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n",
+    "Provenance": "CFMIP [CF3hr_sim_new]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recgyKgOmMbUgk4Ce"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "Rank by File Count": "1740",
+    "Rank by Volume": "1737",
+    "Rank by Submissions": "1159",
+    "UID": "8b8ac30c-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recIsllN7WixyBAWi"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.clcalipso..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "air_pressure"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time1, p560",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "clcalipso"
+  },
+  "resolved_data": {
+    "cf_standard_name": "cloud_area_fraction_in_atmosphere_layer",
+    "variable_root_name": "clmcalipso",
+    "units": "",
+    "realm": ""
+  }
+}

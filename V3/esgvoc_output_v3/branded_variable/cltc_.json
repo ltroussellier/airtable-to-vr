@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "cltc_",
+  "type": "branded_variable",
+  "drs_name": "cltc_",
+  "cf_standard_name": "convective_cloud_area_fraction",
+  "cf_units": "%",
+  "cf_sn_status": "approved",
+  "variable_root_name": "cltc",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "For the whole atmospheric column, as seen from the surface or the top of the atmosphere. Includes only convective cloud.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time1"
+  ],
+  "cell_methods": "recLPFxYCEJjiqxpU",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "CF3hr.cltc",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

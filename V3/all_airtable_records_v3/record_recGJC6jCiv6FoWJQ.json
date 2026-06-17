@@ -1,0 +1,75 @@
+{
+  "record_id": "recGJC6jCiv6FoWJQ",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.intppnano",
+    "Physical Parameter": [
+      "recWzTJ3owJA96DNT"
+    ],
+    "CF Standard Name (from MIP Variables)": "net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_nanophytoplankton",
+    "Title": "Net Primary Organic Carbon Production by Nanophytoplankton",
+    "Description": "Vertically integrated total primary (organic carbon) production by nanophytoplankton.\n\n",
+    "Spatial Shape": [
+      "reckvHBTLxjE66EtW"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recSyjdrYoAr76Hdr"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Earth System",
+      "Ocean & sea-ice"
+    ],
+    "CMIP7 Variable Groups": "marine_bgc_fishmip",
+    "UID": "83bbfb4f-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-24T08:54:26.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.intppnano.tavg-u-hxy-sea.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Climate impacts on marine biodiversity and ecosystems, Changes in marine biogeochemical cycles and ecosystem processes",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, picontrol, historical, scenarios, picontrol, scenarios_extensions-low-medium-high",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-piControl, piControl, scen7-hc-ext, scen7-mc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-lc-ext",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "Branded Variable Name": "intppnano_tavg-u-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "intppnano"
+  },
+  "resolved_data": {
+    "cf_standard_name": "net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_nanophytoplankton",
+    "variable_root_name": "intppnano",
+    "units": "",
+    "realm": ""
+  }
+}

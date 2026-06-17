@@ -1,0 +1,34 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "air_temperature",
+  "type": "variable_registry",
+  "drs_name": "air_temperature",
+  "cf_standard_name": "air_temperature",
+  "units": "K",
+  "sn_status": "approved",
+  "variable_roots": [
+    {
+      "variable_root_name": "ta",
+      "var_def_qualifier": "",
+      "branded_variables": [
+        "ta_tavg-p19-hxy-air",
+        "ta_tpt-p19-hxy-air"
+      ]
+    },
+    {
+      "variable_root_name": "tas",
+      "var_def_qualifier": "",
+      "branded_variables": [
+        "tas_tavg-h2m-hxy-u"
+      ]
+    },
+    {
+      "variable_root_name": "tasmax",
+      "var_def_qualifier": "",
+      "branded_variables": [
+        "tasmax_tstat-h2m-hxy-u"
+      ]
+    }
+  ],
+  "description": "Air Temperature registry"
+}

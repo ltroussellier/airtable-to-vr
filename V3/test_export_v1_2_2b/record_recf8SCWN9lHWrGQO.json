@@ -1,0 +1,67 @@
+{
+  "record_id": "recf8SCWN9lHWrGQO",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Odec.msftyz",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recqclWxTpiL7LcRM"
+    ],
+    "CF Standard Name (from MIP Variables)": "ocean_y_overturning_mass_streamfunction",
+    "Title": "Ocean Y Overturning Mass Streamfunction",
+    "Description": "Overturning mass streamfunction arising from all advective mass transport processes, resolved and parameterized.\n",
+    "Spatial Shape": [
+      "recXxlzrtmZD80Ikk"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8V3mckONBDqVvp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectHjXyV1w1WxoU0"
+    ],
+    "Processing Note": "Function of Y, Z, basin. For a model with a cartesian latxlon grid, this is the same as the \"Ocean Meridional Overturning Mass Streamfunction\" (msftmz) and should in this case be omitted. \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Odec",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recBX9pMXdx1y9asO"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "UID": "d4ba5dca-1026-11e8-9d87-1c4d70487308",
+    "CMIP7 Frequency": [
+      "recL1Cc1KX7qeYwxD"
+    ],
+    "Link to Ranking": [
+      "recnZOHh5X5IcSIhs"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.049999999999999996,
+    "Units (from Physical Parameter)": [
+      "kg s-1"
+    ],
+    "CMIP7 Compound Name": "ocean.msftyz..dec.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "1000",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "gridlatitude, olevel, basin, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "msftyz"
+  },
+  "resolved_data": {
+    "cf_standard_name": "ocean_y_overturning_mass_streamfunction",
+    "variable_root_name": "msftyz",
+    "units": "",
+    "realm": ""
+  }
+}

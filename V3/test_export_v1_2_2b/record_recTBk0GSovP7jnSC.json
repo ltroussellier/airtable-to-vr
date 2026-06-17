@@ -1,0 +1,77 @@
+{
+  "record_id": "recTBk0GSovP7jnSC",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.rsdscs",
+    "Min Rank": "161",
+    "Physical Parameter": [
+      "recJMUnit2WUBfUzz"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_downwelling_shortwave_flux_in_air_assuming_clear_sky",
+    "Title": "Surface Downwelling Clear-Sky Shortwave Radiation",
+    "Description": "This is a 3-hour mean flux.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recInWKHDZNyJyvGx"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNkVbuX1rp308tb"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "down",
+    "Provenance": "3hr ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "CMIP5",
+      "RFMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "543",
+    "Rank by Volume": "234",
+    "Rank by Submissions": "161",
+    "UID": "bab612cc-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "rece2LYgyDkemWGSF"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "atmos.rsdscs..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "rsdscs"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_downwelling_shortwave_flux_in_air_assuming_clear_sky",
+    "variable_root_name": "rsdscs",
+    "units": "",
+    "realm": ""
+  }
+}

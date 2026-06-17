@@ -1,0 +1,73 @@
+{
+  "standard_name": {
+    "cell_x_length": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "dxvo": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-u-hxy-u": {
+              "brand_description": "The linear extent of the cell in the x direction of the horizontal grid centered at v-points (points for velocity in the y-direction). Not applicable to unstructured grids.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude"
+              ],
+              "cell_methods": "area: point",
+              "cell_measures": "--MODEL",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "ocean"
+            }
+          }
+        },
+        "dxto": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-u-hxy-u": {
+              "brand_description": "The linear extent of the cell in the x direction of the horizontal grid centered at t-points (points for tracers such as temperature, salinity, etc.). Not applicable to unstructured grids.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude"
+              ],
+              "cell_methods": "area: point",
+              "cell_measures": "--MODEL",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "ocean"
+            }
+          }
+        },
+        "dxuo": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-u-hxy-u": {
+              "brand_description": "The linear extent of the cell in the x direction of the horizontal grid centered at u-points (points for velocity in the x-direction). Not applicable to unstructured grids.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude"
+              ],
+              "cell_methods": "area: point",
+              "cell_measures": "--MODEL",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

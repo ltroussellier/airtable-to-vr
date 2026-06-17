@@ -1,0 +1,75 @@
+{
+  "record_id": "recI1drZDFPfxXY7O",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.od550so4so",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recGy5GiqfsliFTp4"
+    ],
+    "CF Standard Name (from MIP Variables)": "stratosphere_optical_thickness_due_to_sulfate_ambient_aerosol_particles",
+    "Title": "Stratospheric Optical Depth at 550nm (Sulphate Only) 2D-Field (Stratosphere Only)",
+    "Description": "Stratospheric aerosol AOD due to sulfate aerosol at a wavelength of 550 nanometres.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recVQ30MzTql01p6s"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time lambda550nm CMIP7:longitude latitude time  lambda550nm,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "PMIP [PMIP-aero-02]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "PMIP"
+    ],
+    "UID": "6f6bc796-9acb-11e6-b7ee-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec4HC3ANXf3gS69I"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "CMIP7 Compound Name": "atmos...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "radiation_wavelength"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, lambda550nm",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "stratosphere_optical_thickness_due_to_sulfate_ambient_aerosol_particles",
+    "variable_root_name": "od550so4so",
+    "units": "",
+    "realm": ""
+  }
+}

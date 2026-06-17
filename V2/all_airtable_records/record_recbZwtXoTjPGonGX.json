@@ -1,0 +1,108 @@
+{
+  "record_id": "recbZwtXoTjPGonGX",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "ImonAnt.libmassbfgr",
+    "Link to Ranking": [
+      "recchzPXCeUyRYrRS"
+    ],
+    "Physical Parameter": [
+      "recYvFyVqZ52flPs1"
+    ],
+    "Title": "Basal Specific Mass Balance Flux of Grounded Ice Sheet",
+    "Description": "quantity averaged over grounded ice sheet\n",
+    "Spatial Shape": [
+      "rec4ERFQgE8nFxLWz"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec80e8jYp485IVSh"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "d5b3477e-c78d-11e6-9b25-5404a60d96b5",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean where grounded_ice_sheet (comment: mask=sfgrlf) CMIP7:area: time: mean where grounded_ice_sheet (comment: mask=sfgrlf), area: sum time: mean where grounded_ice_sheet (comment: mask=sfgrlf),\n \nCHANGE SINCE CMIP6 in Modeling Realm - CMIP6:landIce CMIP7:ocean,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean where grounded_ice_sheet (comment: mask=sfgrlf) CMIP7:area: time: mean where grounded_ice_sheet (mask=sfgrlf),\n",
+    "Provenance": "ISMIP6 [ImonAnt]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recaMXT5kqRt0pCMD"
+    ],
+    "Cell Measures": [
+      "recHHf3wLkWMEkXdS"
+    ],
+    "CMIP7 Variable Groups": [
+      "recnkFJnKj775GQAf"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 40000,
+    "Vertical Dimension": 1,
+    "Size": 4.8,
+    "Modelling Realm - Primary": [
+      "reciCWqLml00LpGnx"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recv6XfhvHZimON19"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recV4Z5CcaAXCAvIq"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWGd1fwbr9YhBMA"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "rec0KRGZsNEruEeeC",
+      "recoH7846lX43Fmac",
+      "recvmVtoQKim8YTIx",
+      "recOmLZL8jjjrRFHm",
+      "recf0Y1yypl8cpDwp",
+      "recgG3k3qumao8oud",
+      "recOsWqiDvsuMYuun",
+      "recu1khU2L7SmD5BW",
+      "recl1K0BXvgQjMCI8"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "landIce.mon.libmassbfgr_tavg-u-hxy-gis",
+    "Branded Variable Name": "libmassbfgr_tavg-u-hxy-gis",
+    "Dimensions": "xant, yant, time"
+  },
+  "resolved_data": {}
+}

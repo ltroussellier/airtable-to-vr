@@ -1,0 +1,81 @@
+{
+  "record_id": "recPKXgLKkRYxV3dp",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Esubhr.tntrs",
+    "Link to Ranking": [
+      "recANRnGuIj93DtEw"
+    ],
+    "Physical Parameter": [
+      "rec55igXUzq74mdyB"
+    ],
+    "Title": "Tendency of Air Temperature Due to Shortwave Radiative Heating",
+    "Description": "alevel site time1\n",
+    "Spatial Shape": [
+      "recSrPQTZScwbjfvk"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec6FdpYnGqGsBCVX"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recXYrYENz7pmWqdT"
+    ],
+    "UID": "8b89f314-4a5b-11e6-9cd2-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:subhrPt CMIP7:subhr,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "CFMIP [CFsubhr_new]",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "recGGSOPBeRfyIAxz"
+    ],
+    "CMIP7 Variable Groups": [
+      "recsvDzOfmc6oJGuh"
+    ],
+    "Temporal Sampling Rate": 262800,
+    "Horizontal Mesh": 120,
+    "Vertical Dimension": 60,
+    "Size": 1892.1599999999999,
+    "Modelling Realm - Primary": [
+      "recGgxfgkwvaQoyro"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1681
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recLsW4X86bvuKAjY"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recFUvI0icw1CNhMW"
+    ],
+    "CMIP7 Frequency": [
+      "rec3UNkvGZdYy4uHP"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recyq4SnYD529LYx7",
+      "rectcDhxkK6PHaD8v"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "K s-1"
+    ],
+    "List of Experiments": [
+      "recIrv9AWfTc8FAfy",
+      "recNa3QqOYLxQGJpv",
+      "recIlao0Af7v2WVGs",
+      "recSeIqQqCQe71Qg7",
+      "recgdvtIcsJjGxTwb"
+    ],
+    "CMIP7 Compound Name": "aerosol.subhr.tntrs_tpt-l-hxys-u",
+    "Branded Variable Name": "tntrs_tpt-l-hxys-u",
+    "Dimensions": "alevel, site, time1"
+  },
+  "resolved_data": {}
+}

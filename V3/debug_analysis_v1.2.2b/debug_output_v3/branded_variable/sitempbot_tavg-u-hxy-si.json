@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "sitempbot_tavg-u-hxy-si",
+  "type": "branded_variable",
+  "drs_name": "sitempbot_tavg-u-hxy-si",
+  "cf_standard_name": "sea_ice_basal_temperature",
+  "cf_units": "K",
+  "cf_sn_status": "approved",
+  "variable_root_name": "sitempbot",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-u-hxy-si",
+  "description": "Mean temperature at the base of the sea ice, NOT the temperature within lowermost sea-ice model layer.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "rec2nYzi5rllz6HUn",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "SIday.sitempbot",
+  "temporal_label": "tavg",
+  "vertical_label": "u",
+  "horizontal_label": "hxy",
+  "area_label": "si",
+  "bn_status": "accepted"
+}

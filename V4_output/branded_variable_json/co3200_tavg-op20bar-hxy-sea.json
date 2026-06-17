@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "co3200_tavg-op20bar-hxy-sea",
+  "type": "branded_variable",
+  "drs_name": "co3200_tavg-op20bar-hxy-sea",
+  "cf_standard_name": "recSon1fMXoGdEpkz",
+  "cf_units": "mol m-3",
+  "cf_sn_status": "approved",
+  "variable_root_name": "co3200",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-op20bar-hxy-sea",
+  "description": "Mole concentration (number of moles per unit volume: molarity) of the carbonate anion (CO3).\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "op20bar"
+  ],
+  "cell_methods": "area: mean where sea time: mean",
+  "cell_measures": "area: areacello",
+  "history": ": registered",
+  "realm": "recaj7btdsyppa6j2",
+  "temporal_label": "tavg",
+  "vertical_label": "op20bar",
+  "horizontal_label": "hxy",
+  "area_label": "sea",
+  "bn_status": "accepted",
+  "positive_direction": ""
+}

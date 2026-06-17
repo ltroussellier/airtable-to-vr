@@ -1,0 +1,86 @@
+{
+  "record_id": "recrCiVc4rrXZFjcj",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.irrLut",
+    "Min Rank": "874",
+    "Physical Parameter": [
+      "recSjhIucljH4ti9D"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_downward_mass_flux_of_water_due_to_irrigation",
+    "Title": "Irrigation Flux Including any Irrigation for Crops, Trees, Pasture, or Urban Lawns",
+    "Description": "Mass flux of water due to irrigation.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "recVCnmShdwvU82wX"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude landUse time CMIP7:longitude latitude time landUse,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "down",
+    "Provenance": "LUMIP [Lmon_Lut]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec21IG54SX56WBv8"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LUMIP"
+    ],
+    "CMIP7 Variable Groups": "AgTile, landuse",
+    "Rank by File Count": "874",
+    "Rank by Volume": "1547",
+    "Rank by Submissions": "1230",
+    "UID": "3e26abc2-b89b-11e6-be04-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recbP64fU08t82Z3L"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 32.832,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "land.irr.tavg-u-hxy-lus.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Agriculture and Food System Impacts, Land use change",
+    "Experiment Groups (from Opportunity)": "deck, scenarios, historical, dcpp, irrmip-nonfasttrack, highresmip2-ia, historical, scenarios, lmip",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, hist-noirr, hist-irr, amip-irr, amip-noirr, hist-1950, highresSST-pxxkpat, highres-future-xxx, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, land-hist",
+    "Dimensions": "longitude, latitude, landUse, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "irr_tavg-u-hxy-lus",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "irr"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_downward_mass_flux_of_water_due_to_irrigation",
+    "variable_root_name": "irrLut",
+    "units": "",
+    "realm": ""
+  }
+}

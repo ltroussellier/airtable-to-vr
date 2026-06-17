@@ -1,0 +1,87 @@
+{
+  "record_id": "recylSnZfG2y9MX1U",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.phycos",
+    "Min Rank": "463",
+    "Physical Parameter": [
+      "recehD8fGQqYNMwfH"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_concentration_of_phytoplankton_expressed_as_carbon_in_sea_water",
+    "Title": "Sea Surface Phytoplankton Carbon Concentration",
+    "Description": "sum of phytoplankton organic carbon component concentrations at the sea surface\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recRcscycoMRHxCPV"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-3 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Oday ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CMIP5"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "C4MIP"
+    ],
+    "CMIP7 Variable Groups": "DCPP_Wider",
+    "Rank by File Count": "1321",
+    "Rank by Volume": "463",
+    "Rank by Submissions": "1069",
+    "UID": "baa165e8-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "rec2nsqKyMzK376F8"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "ocnBgchem.phyco.tavg-z0m-hxy-sea.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes",
+    "Experiment Groups (from Opportunity)": "dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps",
+    "List of Experiments": "dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim",
+    "Dimensions": "longitude, latitude, time",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/65",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "phyco_tavg-z0m-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "phyco"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_concentration_of_phytoplankton_expressed_as_carbon_in_sea_water",
+    "variable_root_name": "phycos",
+    "units": "",
+    "realm": ""
+  }
+}

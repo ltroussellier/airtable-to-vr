@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "tnt_",
+  "type": "branded_variable",
+  "drs_name": "tnt_",
+  "cf_standard_name": "tendency_of_air_temperature",
+  "cf_units": "K s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "tnt",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Tendency of Air Temperature\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "alevel",
+    "time1"
+  ],
+  "cell_methods": "recLPFxYCEJjiqxpU",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Esubhr.tnt",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

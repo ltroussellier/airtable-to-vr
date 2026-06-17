@@ -1,0 +1,83 @@
+{
+  "record_id": "recdOXVnVpkqzuPzj",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.loadso4",
+    "Min Rank": "622",
+    "Physical Parameter": [
+      "rectlttxiMQM40DCp"
+    ],
+    "CF Standard Name (from MIP Variables)": "atmosphere_mass_content_of_sulfate_dry_aerosol_particles",
+    "Title": "Load of SO4",
+    "Description": "The total dry mass of sulfate aerosol particles per unit area.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "GeoMIP [aeroGeo]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "GeoMIP",
+      "VIACSAB"
+    ],
+    "CMIP7 Variable Groups": "DAMIP_monthly",
+    "Rank by File Count": "1004",
+    "Rank by Volume": "999",
+    "Rank by Submissions": "622",
+    "UID": "6f3716fe-9acb-11e6-b7ee-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recungn6gPvjda3RS"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "CMIP7 Compound Name": "atmos.loadso4.tavg-u-hxy-u.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Detection and Attribution",
+    "Experiment Groups (from Opportunity)": "damip_experiment_group",
+    "List of Experiments": "1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, amip-piForcing, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, historical, dcppB-forecast-cmip6, piClim-anthro, piControl",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "loadso4_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "loadso4"
+  },
+  "resolved_data": {
+    "cf_standard_name": "atmosphere_mass_content_of_sulfate_dry_aerosol_particles",
+    "variable_root_name": "loadso4",
+    "units": "",
+    "realm": ""
+  }
+}

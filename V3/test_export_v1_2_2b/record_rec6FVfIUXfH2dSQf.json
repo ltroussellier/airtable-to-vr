@@ -1,0 +1,90 @@
+{
+  "record_id": "rec6FVfIUXfH2dSQf",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CFday.clisccp",
+    "Min Rank": "273",
+    "Physical Parameter": [
+      "recpM7xcg0uKSE5TL"
+    ],
+    "CF Standard Name (from MIP Variables)": "isccp_cloud_area_fraction",
+    "Title": "ISCCP Cloud Area Percentage",
+    "Description": "Percentage cloud cover in optical depth categories.\n",
+    "Spatial Shape": [
+      "recLtudL7wadnHVj9"
+    ],
+    "Extra Dimensions": [
+      "recTnfQ7oouQjzvOa"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recOo8PgsrU39GpXO"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "dimensions. 7 levels x 7 tau. CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where air, \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n",
+    "Provenance": "CFday ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recgVanzd8TEzLTUW"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "CMIP7 Variable Groups": "cfmip_daily, CFMIP_daily_3D",
+    "Rank by File Count": "715",
+    "Rank by Volume": "273",
+    "Rank by Submissions": "593",
+    "UID": "2ab66434-c07e-11e6-8775-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recIHW3Dxl0S9nuVU"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 12233.34,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.clisccp.tavg-p7c-hxy-air.day.GLB",
+    "Table Section (CMIP6)": "CFday_3d",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "7",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, plev7c, tau, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "clisccp_tavg-p7c-hxy-air",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "clisccp"
+  },
+  "resolved_data": {
+    "cf_standard_name": "isccp_cloud_area_fraction",
+    "variable_root_name": "clisccp",
+    "units": "",
+    "realm": ""
+  }
+}

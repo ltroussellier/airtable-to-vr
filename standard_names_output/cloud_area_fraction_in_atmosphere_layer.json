@@ -1,0 +1,263 @@
+{
+  "standard_name": {
+    "cloud_area_fraction_in_atmosphere_layer": {
+      "units": "%",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "clcalipsoSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h40-hxy-air": {
+              "brand_description": "Percentage cloud cover in CALIPSO standard atmospheric layers.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alt40",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h40",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "clmcalipso": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-560hPa-hxy-air": {
+              "brand_description": "Percentage cloud cover in layer centred on 560hPa\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "p560"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "560hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "clcalipso": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h40-hxy-air": {
+              "brand_description": "Percentage cloud cover in CALIPSO standard atmospheric layers.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alt40",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h40",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "clmisr": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h16-hxy-air": {
+              "brand_description": "MISR cloud area fraction\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alt16",
+                "tau",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h16",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "cl": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-al-hs-u": {
+              "brand_description": "Includes both large-scale and convective cloud.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "alevel",
+                "site",
+                "time1"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "al",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "clmcalipsoSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-560hPa-hxy-air": {
+              "brand_description": "Percentage cloud cover in layer centred on 560hPa\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "p560"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "560hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "cllcalipso": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-840hPa-hxy-air": {
+              "brand_description": "Percentage cloud cover in layer centred on 840hPa\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "p840"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "840hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "clhcalipso": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-220hPa-hxy-air": {
+              "brand_description": "Percentage cloud cover in layer centred on 220hPa\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "p220"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "220hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "clhcalipsoSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-220hPa-hxy-air": {
+              "brand_description": "Percentage cloud cover in layer centred on 220hPa\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "p220"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "220hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "cllcalipsoSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-840hPa-hxy-air": {
+              "brand_description": "Percentage cloud cover in layer centred on 840hPa\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "p840"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "840hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "clSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "Includes both large-scale and convective cloud.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

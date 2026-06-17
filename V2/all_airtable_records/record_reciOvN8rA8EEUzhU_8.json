@@ -1,0 +1,95 @@
+{
+  "record_id": "reciOvN8rA8EEUzhU",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: [Errno 32] Broken pipe"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eyr.zfullo",
+    "Link to Ranking": [
+      "recGj9qSIwyaEi8Qp"
+    ],
+    "Physical Parameter": [
+      "recbuwBHakfZubiWp"
+    ],
+    "Title": "Depth Below Geoid of Ocean Layer",
+    "Description": "Depth below geoid\n",
+    "Spatial Shape": [
+      "recObJ1uoCQRkTzeP"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recZsZ8cC2E56EHLX"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recc8bqJ92peHil1C"
+    ],
+    "UID": "90e8026c-267c-11e7-8933-ac72891c3257",
+    "Provenance": "C4MIP [C_Basic]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recMww97ieDt3ijoy"
+    ],
+    "Cell Measures": [
+      "rect8r7Q7cnflaof7"
+    ],
+    "CMIP7 Variable Groups": [
+      "recB1BD91CNj0QEnL"
+    ],
+    "Temporal Sampling Rate": 10,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 50,
+    "Size": 34.199999999999996,
+    "Modelling Realm - Primary": [
+      "recF0DHd8AWyrVWWr"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recx80IaXaer969P1"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recn1rC6sW5Csbs2I"
+    ],
+    "CMIP7 Frequency": [
+      "recXiJRKz8CffdqG2"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recNMLreoG32AhWBZ",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWuMKsEfq0KB5LR",
+      "recfeVhcZ8FlYopdO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "List of Experiments": [
+      "recDcKFju6I6iEzcf",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recIrv9AWfTc8FAfy",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "reco8hRl7ZPMzUx14",
+      "rec9b2LirbXsE0FOT",
+      "recP7YWtQUBr4KNze",
+      "recNpgT1Xs4RKNRhp",
+      "recqMfKUXIzEFqEkn"
+    ],
+    "CMIP7 Compound Name": "ocean.yr.zfullo_tavg-l-hxy-sea",
+    "Branded Variable Name": "zfullo_tavg-l-hxy-sea",
+    "Dimensions": "longitude, latitude, olevel, time"
+  },
+  "resolved_data": {}
+}

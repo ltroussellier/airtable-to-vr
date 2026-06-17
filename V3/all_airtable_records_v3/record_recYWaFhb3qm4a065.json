@@ -1,0 +1,114 @@
+{
+  "record_id": "recYWaFhb3qm4a065",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.va",
+    "Link to Ranking": [
+      "recRE36QzH8Zt0MRT"
+    ],
+    "Physical Parameter": [
+      "recBMRXf3sk6C0SQy"
+    ],
+    "Title": "Northward Wind",
+    "Description": "Meridional wind (positive in a northward direction).\n",
+    "Spatial Shape": [
+      "recsxsSPtWl0iZIiE"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recwlLyYxrvL2PPM4"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZJU86wcXdqZRsM"
+    ],
+    "UID": "cad8979a-6e00-11e7-9fbe-5404a60d96b5",
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where air, CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude plev7h time CMIP7:longitude latitude plev19 time,\n",
+    "Provenance": "Emon",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "rec1bnMzagHnrQRNb"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recojiPuAdpx3WiK7"
+    ],
+    "Temporal Sampling Rate": 120,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 19,
+    "Size": 155.952,
+    "Conditional": true,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      313
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recKxAu6oe4uwQsVp"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recYaNAHiulrErmds"
+    ],
+    "CMIP7 Frequency": [
+      "recVO6Y2KhSYcMyn8"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec5rAW3WG7TiUlRi",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "recyhfY0ZGSQAyn31",
+      "recjrzMehzdymLm48",
+      "rec1fDORUcK28AlND"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "List of Experiments": [
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recVsh4gFfGY3iJDV",
+      "reckZOdi51pd8FMH3",
+      "recHso8lpZBXxxce5",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recVGmI4EegTUm3hV",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recbdb8eObdaUhd7i",
+      "rec52AA5TGjkONwsH"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.mon.va_tavg-p19-hxy-air",
+    "Branded Variable Name": "va_tavg-p19-hxy-air",
+    "Dimensions": "longitude, latitude, plev19, time"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recKxAu6oe4uwQsVp",
+    "variable_root_name": "va",
+    "units": "",
+    "realm": "rec9kw2ui1ekt2cxc"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "mrsoLut_",
+  "type": "branded_variable",
+  "drs_name": "mrsoLut_",
+  "cf_standard_name": "mass_content_of_water_in_soil",
+  "cf_units": "kg m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "mrsoLut",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "\"Water\" means water in all phases. \"Content\" indicates a quantity per unit area. The mass content of water in soil refers to the vertical integral from the surface down to the bottom of the soil model. For the content between specified levels in the soil, standard names including \"content\\_of\\_soil\\_layer\" are used.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "landUse",
+    "time"
+  ],
+  "cell_methods": "rec21IG54SX56WBv8",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.mrsoLut",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

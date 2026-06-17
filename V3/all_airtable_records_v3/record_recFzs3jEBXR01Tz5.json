@@ -1,0 +1,63 @@
+{
+  "record_id": "recFzs3jEBXR01Tz5",
+  "status": "invalid",
+  "validation_issues": [
+    "missing_cf_standard_name"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "SIday.sialb",
+    "CF Standard Name (from MIP Variables)": "surface_albedo",
+    "Title": "Surface albedo of Sea Ice",
+    "Description": "Mean surface albedo of entire ice-covered part of grid cell, defined as upward divided by downwelling shortwave broadband radiation.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recLgOItHueLmo9Qh"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recmKqZKCyHHuUjCh"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "Defined as missing variable if there is no sea ice and when downwelling shortwave radiation is below 10 W/m2.\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec2nYzi5rllz6HUn"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "UID": "83bbfb47-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-25T14:09:50.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "CMIP7 Compound Name": "seaIce...day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Junk"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "",
+    "variable_root_name": "sialb",
+    "units": "",
+    "realm": ""
+  }
+}

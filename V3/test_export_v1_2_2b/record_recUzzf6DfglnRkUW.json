@@ -1,0 +1,77 @@
+{
+  "record_id": "recUzzf6DfglnRkUW",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.nppVgt",
+    "Physical Parameter": [
+      "reckkUYnfPfP8dXFu"
+    ],
+    "CF Standard Name (from MIP Variables)": "net_primary_productivity_of_biomass_expressed_as_carbon",
+    "Title": "Net Primary Production on Vegetation type as Carbon Mass Flux [kgC m-2 s-1]",
+    "Description": "\"Production of carbon\" means the production of biomass expressed as the mass of carbon which it contains. Net primary production is the excess of gross primary production (rate of synthesis of biomass from inorganic precursors) by autotrophs (\"producers\"), for example, photosynthesis in plants or phytoplankton, over the rate at which the autotrophs themselves respire some of this biomass. \"Productivity\" means production per unit area. The phrase \"expressed\\_as\" is used in the construction A\\_expressed\\_as\\_B, where B is a chemical constituent of A. It means that the quantity indicated by the standard name is calculated solely with respect to the B contained in A, neglecting all other chemical constituents of A.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "recf3tauKUzsQYYIy"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec21IG54SX56WBv8"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Land & land-ice"
+    ],
+    "Land & land-ice author team review": "In progress",
+    "CMIP7 Variable Groups": "Vegetation_type, plant_phenology_medium",
+    "UID": "83bbfba9-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-06T13:09:46.000Z",
+    "Size": 1747.62,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "land.nppVgt.tavg-u-hxy-lus.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Plant Phenology",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, lmip",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, land-hist",
+    "Dimensions": "longitude, latitude, vegtype, time",
+    "Status": "New",
+    "Branded Variable Name": "nppVgt_tavg-u-hxy-lus",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "nppVgt"
+  },
+  "resolved_data": {
+    "cf_standard_name": "net_primary_productivity_of_biomass_expressed_as_carbon",
+    "variable_root_name": "nppVgt",
+    "units": "",
+    "realm": ""
+  }
+}

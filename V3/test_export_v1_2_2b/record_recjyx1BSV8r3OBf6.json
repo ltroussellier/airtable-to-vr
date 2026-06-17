@@ -1,0 +1,73 @@
+{
+  "record_id": "recjyx1BSV8r3OBf6",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.ocontemptend",
+    "Min Rank": "441",
+    "Physical Parameter": [
+      "recDo0FlL0V4z4AB4"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_sea_water_conservative_temperature_expressed_as_heat_content",
+    "Title": "Tendency of Sea Water Conservative Temperature Expressed as Heat Content",
+    "Description": "Tendency of heat content for a grid cell from all processes. Reported only for models that use conservative temperature as prognostic field.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "FAFMIP [fafOmonB]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "FAFMIP"
+    ],
+    "Rank by File Count": "1550",
+    "Rank by Volume": "441",
+    "Rank by Submissions": "1401",
+    "UID": "8b9e039a-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recklKYSqxKpN1qxH"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 410.4,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "ocean.ocontemptend..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "ocontemptend"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_sea_water_conservative_temperature_expressed_as_heat_content",
+    "variable_root_name": "ocontemptend",
+    "units": "",
+    "realm": ""
+  }
+}

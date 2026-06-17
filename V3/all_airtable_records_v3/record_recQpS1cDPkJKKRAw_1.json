@@ -1,0 +1,82 @@
+{
+  "record_id": "recQpS1cDPkJKKRAw",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Lmon.treeFracPrimDec",
+    "Min Rank": "956",
+    "Physical Parameter": [
+      "recatbkvJuwpW2O06"
+    ],
+    "CF Standard Name (from MIP Variables)": "area_fraction",
+    "Title": "Percentage Cover by Primary Deciduous Tree",
+    "Description": "This is the fraction of the entire grid cell  that is covered by \"total primary deciduous trees.\"\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rectmMGvFLhDMhuI5"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckTnRVMTlLXdLTA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Agregation of model PFTs as defined in 1st priority to aid model intercomparison.  Note that if this variable is independent of time, it should be stored only for a single time (user choice).\nCHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time typepdec CMIP7:longitude latitude time  typepdec,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Lmon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recRBME78TqHTqDbC"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1155",
+    "Rank by Volume": "1529",
+    "Rank by Submissions": "956",
+    "UID": "bababb4c-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recwb6EETZXseIo7o"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "CMIP7 Compound Name": "land...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "area_type"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, typepdec",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "area_fraction",
+    "variable_root_name": "treeFracPrimDec",
+    "units": "",
+    "realm": ""
+  }
+}

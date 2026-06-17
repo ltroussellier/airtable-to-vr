@@ -1,0 +1,61 @@
+{
+  "record_id": "rec5pM7VRUFccmSmG",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.libmassbffl",
+    "Physical Parameter": [
+      "recJbeKJW4Eed2uYD"
+    ],
+    "CF Standard Name (from MIP Variables)": "land_ice_basal_specific_mass_balance_flux",
+    "Title": "Basal Specific Mass Balance Flux of Floating Ice Shelf",
+    "Description": "quantity averaged over floating land ice\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec5hM5nmOwUTOQdi"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "Positive Direction": "down",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recTtMGOSQQErCsn4"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Land & land-ice"
+    ],
+    "UID": "80ab7411-a698-11ef-914a-613c0433d878",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2025-02-12T14:39:24.000Z",
+    "Size": 0,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "landIce.libmassbffl..mon.",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "libmassbffl"
+  },
+  "resolved_data": {
+    "cf_standard_name": "land_ice_basal_specific_mass_balance_flux",
+    "variable_root_name": "libmassbffl",
+    "units": "",
+    "realm": ""
+  }
+}

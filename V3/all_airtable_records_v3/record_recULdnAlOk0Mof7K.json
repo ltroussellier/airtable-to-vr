@@ -1,0 +1,157 @@
+{
+  "record_id": "recULdnAlOk0Mof7K",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.mrsos",
+    "Link to Ranking": [
+      "recqOA6U12vP9xPJR"
+    ],
+    "Physical Parameter": [
+      "recmi27qrfjDkS0LL"
+    ],
+    "Title": "Moisture in Upper Portion of Soil Column",
+    "Description": "the mass of water in all phases in a thin surface soil layer.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "recYCkvfKk7HoqXAE"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recmwlUaA6JQhottA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "reckgSJhfHIu1cI92"
+    ],
+    "UID": "bab1c668-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "integrate over uppermost 10 cm\nCHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time1 sdepth1 CMIP7:longitude latitude time1  sdepth1, \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean where land time: point CMIP7:area: mean where land time: point, area: mean where land time: point copy,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "3hr ((isd.003))",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "recv0OozpzoHiCr2s"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recteedAwqZPt50l0",
+      "rec63fxJjP0twIUgK"
+    ],
+    "Temporal Sampling Rate": 29200,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 1997.28,
+    "CF Standard Name (from Coordinates)": [
+      "depth"
+    ],
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      175
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recm9cREq3lOUFseY"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec0aPsaevdb0QNdG",
+      "rech22ehBs1tN67u4",
+      "rec1u5Gi4iblz5DsQ"
+    ],
+    "CMIP7 Frequency": [
+      "recnBLEvRzVlg0ZzR"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "recNMLreoG32AhWBZ",
+      "rec5rAW3WG7TiUlRi",
+      "rec8NqodsUftAuRbk",
+      "recFvMwjcm9rDYMni",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec2ZdtcLrT5CqSeX",
+      "recNMLreoG32AhWBZ",
+      "rechgwj3pEAEYk2d1",
+      "rec5rAW3WG7TiUlRi",
+      "recFvMwjcm9rDYMni"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recixNj3P46BURPuZ",
+      "rechFw8CPTcXDLjAs",
+      "recBkIg2QoNPRgoyt",
+      "recvZiBrJxzve52C5",
+      "recpoOt4CoEP3LDRu",
+      "recNa3QqOYLxQGJpv",
+      "recmDVFKKY6QA1zgL",
+      "recdgEO7RTB0oZpZY",
+      "recufttlbtrFO621Q",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "recwueJeFhhCbdk4u",
+      "rec6TCxsFpFazCMi7",
+      "recDcKFju6I6iEzcf",
+      "recOeF3Ac3jOkdt3S",
+      "recA9dS373yxJMg73",
+      "rechPHt28EovWSZ1A",
+      "recC4Yg10hlFHhWs6",
+      "recsIYKesJEYeAjG3",
+      "reco21US1rR8Na16E",
+      "recCyD7szAYD6K8BT",
+      "rec5t5Ltu53ikzSK5",
+      "reck1JerMSdPJsjPw",
+      "reciS1XA4fNBTyYwk",
+      "recgAWWMANnXIPjZw",
+      "reck2y2IEf12IMw76",
+      "recF3DCG4R8snbZB3",
+      "rece5BXAMyAecvQ3Q",
+      "recTrQhoNXCJo7c4W",
+      "reckyttPVobSxEOcv",
+      "recfNAXLDgQjU79NW",
+      "recIrv9AWfTc8FAfy",
+      "recCOFxrigPKNw6IH",
+      "reckZOdi51pd8FMH3",
+      "recg41XRjGaoRQong",
+      "recGYfDD24M0Ljju7",
+      "rec4m8BfZR2Ltrvcj",
+      "recXWqgfOUrCMO85O"
+    ],
+    "CMIP7 Compound Name": "land.3hr.mrsol_tpt-z10cm-hxy-lnd",
+    "Branded Variable Name": "mrsol_tpt-z10cm-hxy-lnd",
+    "Dimensions": "longitude, latitude, time1, sdepth1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recm9cREq3lOUFseY",
+    "variable_root_name": "mrsos",
+    "units": "",
+    "realm": "recoltosnidfww9js"
+  }
+}

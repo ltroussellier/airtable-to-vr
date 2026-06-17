@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "tendency_of_specific_humidity_due_to_model_physics": {
+      "units": "s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "tnhusmp": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-al-hs-u": {
+              "brand_description": "This includes sources and sinks from parametrized moist physics (e.g. convection, boundary layer, stratiform condensation/evaporation, etc.) and excludes sources and sinks from resolved dynamics or from horizontal or vertical numerical diffusion not associated with model physicsl.  For example any diffusive mixing by the boundary layer scheme would be included.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "alevel",
+                "site",
+                "time1"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "al",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

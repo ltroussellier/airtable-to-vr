@@ -1,0 +1,73 @@
+{
+  "record_id": "recj6oMfQa4ROk2KM",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.osalttend",
+    "Min Rank": "274",
+    "Physical Parameter": [
+      "recndfRN9zPJfqfMe"
+    ],
+    "CF Standard Name (from MIP Variables)": "tendency_of_sea_water_salinity_expressed_as_salt_content",
+    "Title": "Tendency of Sea Water Salinity Expressed as Salt Content",
+    "Description": "Tendency of salt content for a grid cell from all processes.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "FAFMIP [fafOmonB]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "FAFMIP"
+    ],
+    "Rank by File Count": "1275",
+    "Rank by Volume": "274",
+    "Rank by Submissions": "692",
+    "UID": "8b9e2050-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recMFqulvSRr9j1Lt"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 410.4,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocean.osalttend..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "osalttend"
+  },
+  "resolved_data": {
+    "cf_standard_name": "tendency_of_sea_water_salinity_expressed_as_salt_content",
+    "variable_root_name": "osalttend",
+    "units": "",
+    "realm": ""
+  }
+}

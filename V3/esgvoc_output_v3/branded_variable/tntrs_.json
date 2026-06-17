@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "tntrs_",
+  "type": "branded_variable",
+  "drs_name": "tntrs_",
+  "cf_standard_name": "tendency_of_air_temperature_due_to_shortwave_heating",
+  "cf_units": "K s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "tntrs",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Heating rate due to shortwave radiative flux\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "plev27",
+    "time"
+  ],
+  "cell_methods": "reczxK3SCSq1vFJiH",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.tntrs",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

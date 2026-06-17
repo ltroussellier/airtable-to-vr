@@ -1,0 +1,262 @@
+{
+  "standard_name": {
+    "relative_humidity": {
+      "units": "%",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "hursminCrop": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmin-h2m-hxy-crp": {
+              "brand_description": "The relative humidity with respect to liquid water for T> 0 C, and with respect to ice for T<0 C.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: mean where crops time: minimum",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tmin",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "crp",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hursmin": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmin-h2m-hxy-u": {
+              "brand_description": "This is the relative humidity with respect to liquid water for T> 0 C, and with respect to ice for T<0 C.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: mean time: minimum",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tmin",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hur": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-al-hs-u": {
+              "brand_description": "This is the relative humidity with respect to liquid water for T> 0 C, and with respect to ice for T<0 C.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "alevel",
+                "site",
+                "time1"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "al",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hur850": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-850hPa-hxy-air": {
+              "brand_description": "Relative humidity at 850 hPa\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1",
+                "p850"
+              ],
+              "cell_methods": "area: mean where air time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "850hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hurs": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h2m-hxy-u": {
+              "brand_description": "Relative humidity at 2m above the surface\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hursmax": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tmax-h2m-hxy-u": {
+              "brand_description": "This is the relative humidity with respect to liquid water for T> 0 C, and with respect to ice for T<0 C.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: mean time: maximum",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tmax",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hur700": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-700hPa-hxy-air": {
+              "brand_description": "Relative humidity at 700 hPa\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "p700"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "700hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hurSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p19-hxy-air": {
+              "brand_description": "This is the relative humidity with respect to liquid water for T> 0 C, and with respect to ice for T<0 C.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hursSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h2m-hxy-u": {
+              "brand_description": "Relative humidity at 2m above the surface\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hur500": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-500hPa-hxy-air": {
+              "brand_description": "Relative humidity at 500 hPa, 6 hourly instantaneous\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1",
+                "p500"
+              ],
+              "cell_methods": "area: mean where air time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "500hPa",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "hur100": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-100hPa-hxy-u": {
+              "brand_description": "Relative humidity at 100 hPa\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1",
+                "p100"
+              ],
+              "cell_methods": "area: mean time: point",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "100hPa",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

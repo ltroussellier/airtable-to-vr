@@ -1,0 +1,181 @@
+{
+  "version": "1.2.2b",
+  "analysis_date": "2025-07-02T11:37:47.394257",
+  "overview": {
+    "total_records": 2533,
+    "valid_variables": 2523,
+    "skipped_records": 10,
+    "duplicate_ids": 517,
+    "success_rate": "99.6%"
+  },
+  "skipped_breakdown": {
+    "missing_cf_standard_name": 10,
+    "missing_variable_root_name": 0,
+    "processing_errors": 0
+  },
+  "duplicate_analysis": {
+    "total": 517,
+    "patterns": {
+      "('cmip6_compound_name', 'description')": {
+        "count": 184,
+        "examples": [
+          "mrro_tavg-u-hxy-lnd",
+          "rsds_tavg-u-hxy-u",
+          "uas_tpt-h10m-hxy-u",
+          "snm_tavg-u-hxy-lnd",
+          "prsn_tavg-u-hxy-u"
+        ]
+      },
+      "('cmip6_compound_name',)": {
+        "count": 184,
+        "examples": [
+          "zooc_tavg-l-hxy-sea",
+          "areacellg_ti-u-hxy-u",
+          "sisnmasss_tavg-u-hm-u",
+          "cfc12_",
+          "sitempbot_tavg-u-hxy-si"
+        ]
+      },
+      "('cmip6_compound_name', 'dimensions')": {
+        "count": 54,
+        "examples": [
+          "wpp_tavg-u-hxy-sea",
+          "yvelsurf_tavg-u-hxy-is",
+          "rlds_tavg-u-hxy-is",
+          "siitdconc_tavg-u-hxy-sea",
+          "sbl_tavg-u-hxy-is"
+        ]
+      },
+      "('cell_methods', 'cmip6_compound_name', 'description', 'dimensions')": {
+        "count": 27,
+        "examples": [
+          "prc_",
+          "hfss_",
+          "ua_",
+          "tas_",
+          "wap_"
+        ]
+      },
+      "('cmip6_compound_name', 'description', 'dimensions')": {
+        "count": 15,
+        "examples": [
+          "wap_",
+          "va27_",
+          "ua_",
+          "va_",
+          "litemptop_tavg-u-hxy-is"
+        ]
+      },
+      "('cell_methods', 'cmip6_compound_name', 'dimensions')": {
+        "count": 15,
+        "examples": [
+          "siitdsnconc_tavg-u-hxy-si",
+          "siitdsnthick_tavg-u-hxy-si",
+          "grplmxrat_",
+          "siitdthick_tavg-u-hxy-si",
+          "cldwatmxrat_"
+        ]
+      },
+      "('cell_measures', 'cell_methods', 'cmip6_compound_name', 'description', 'dimensions')": {
+        "count": 10,
+        "examples": [
+          "vtendnogw_",
+          "snw_",
+          "va_",
+          "tsn_tavg-u-hxy-lnd",
+          "tsn_tavg-u-hxy-lnd"
+        ]
+      },
+      "('cell_measures', 'cell_methods', 'cmip6_compound_name')": {
+        "count": 6,
+        "examples": [
+          "siflsenstop_tavg-u-hxy-si",
+          "siflswutop_tavg-u-hxy-si",
+          "sifllattop_tavg-u-hxy-si",
+          "zhalfo_",
+          "sifllwdtop_tavg-u-hxy-si"
+        ]
+      },
+      "('cell_methods', 'cmip6_compound_name', 'description')": {
+        "count": 6,
+        "examples": [
+          "reffcclwtop_tavg-u-hxy-ccl",
+          "reffsclwtop_tavg-u-hxy-scl",
+          "prw_tpt-u-hxy-u",
+          "scldncl_tavg-u-hxy-scl",
+          "prrc_"
+        ]
+      },
+      "('cell_measures', 'cmip6_compound_name', 'description', 'dimensions')": {
+        "count": 4,
+        "examples": [
+          "sftflf_tavg-u-hxy-u",
+          "sftgif_tavg-u-hxy-u",
+          "sftgif_tavg-u-hxy-u",
+          "sftgrf_tavg-u-hxy-u"
+        ]
+      },
+      "('cell_methods', 'cmip6_compound_name')": {
+        "count": 3,
+        "examples": [
+          "sfdsi_",
+          "simpthick_tavg-u-hxy-si",
+          "sirdgthick_tavg-u-hxy-sir"
+        ]
+      },
+      "('cell_measures', 'cmip6_compound_name', 'description')": {
+        "count": 3,
+        "examples": [
+          "albsrfc_",
+          "tauvo_tavg-u-hxy-sea",
+          "ta_tavg-p39-hy-air"
+        ]
+      },
+      "('cell_measures', 'cmip6_compound_name')": {
+        "count": 2,
+        "examples": [
+          "tauuo_tavg-u-hxy-sea",
+          "tauvo_tavg-u-hxy-sea"
+        ]
+      },
+      "('cell_measures', 'cell_methods', 'cmip6_compound_name', 'dimensions')": {
+        "count": 2,
+        "examples": [
+          "ygwdparam_",
+          "xgwdparam_"
+        ]
+      },
+      "('cell_measures', 'cell_methods', 'cmip6_compound_name', 'description')": {
+        "count": 2,
+        "examples": [
+          "siflswdtop_tavg-u-hxy-si",
+          "prra_"
+        ]
+      }
+    },
+    "field_frequency": {
+      "cmip6_compound_name": 517,
+      "description": 251,
+      "dimensions": 127,
+      "cell_methods": 71,
+      "cell_measures": 29
+    },
+    "cmip6_transitions": {
+      "SImon \u2192 SIday": 25,
+      "SIday \u2192 SImon": 20,
+      "Eday \u2192 Emon": 15,
+      "IyrAnt \u2192 IyrGre": 14,
+      "Omon \u2192 Oyr": 14,
+      "Emon \u2192 Eday": 13,
+      "Omon \u2192 Oday": 12,
+      "IyrGre \u2192 IyrAnt": 12,
+      "day \u2192 Amon": 11,
+      "ImonAnt \u2192 ImonGre": 11
+    }
+  },
+  "recommendations": [
+    "Found 517 duplicate IDs (20.5%) - review variable naming logic",
+    "517 duplicates due to CMIP6 table/frequency differences - consider including table in ID generation",
+    "10 records missing CF standard names - check Physical Parameter linkage in Airtable"
+  ]
+}

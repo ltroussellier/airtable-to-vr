@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "sea_surface_wind_wave_mean_period": {
+      "units": "s",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "mpwwindsea": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hxy-sea": {
+              "brand_description": "Average wave period (i.e., time in-between two wave crests) of wind-sea waves only (i.e., local wind waves). In spectral wind wave models, it is calculated using spectral moments, mathematical measures that describe the shape and characteristics of the wave spectrum.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+              ],
+              "cell_methods": "area: mean where sea time: point",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

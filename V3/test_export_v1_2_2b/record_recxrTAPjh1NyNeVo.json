@@ -1,0 +1,64 @@
+{
+  "record_id": "recxrTAPjh1NyNeVo",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.mrsol",
+    "Physical Parameter": [
+      "recMzBZrzlpb3MulX"
+    ],
+    "CF Standard Name (from MIP Variables)": "mass_content_of_water_in_soil_layer",
+    "Title": "Multiple layer soil moisture",
+    "Description": "In response to the opportunity \"Accurate assessment of land-atmosphere coupling\", I'm proposing a soil moisture for multiple layers in a frequency of 3hr.\n",
+    "Spatial Shape": [
+      "rec4PzMqaxeaIzKGE"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recInWKHDZNyJyvGx"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNkVbuX1rp308tb"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Land & land-ice"
+    ],
+    "UID": "83bbfc65-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Created": "2024-09-26T05:46:48.000Z",
+    "Size": 11983.68,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "CMIP7 Compound Name": "land.mrsol..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "6",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, sdepth, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "mrsol"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mass_content_of_water_in_soil_layer",
+    "variable_root_name": "mrsol",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "record_id": "recWLmGOeeV8kVHHW",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.ua",
+    "Min Rank": "48",
+    "Physical Parameter": [
+      "recoZFqIbM0HDZf5h"
+    ],
+    "CF Standard Name (from MIP Variables)": "eastward_wind",
+    "Title": "Eastward Wind",
+    "Description": "Zonal wind (positive in a eastward direction).\n",
+    "Spatial Shape": [
+      "recAJTPKQTjvOpsr8"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m s-1 CMIP7:null,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:time: mean CMIP7:area: time: mean where air,\n",
+    "Provenance": "DynVarMIP [DYVR_daily_d]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DynVarMIP",
+      "HighResMIP"
+    ],
+    "Rank by File Count": "228",
+    "Rank by Volume": "48",
+    "Rank by Submissions": "248",
+    "UID": "8bae00ba-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recM3MOFbMA03rQ0E"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 4743.54,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.ua.tavg-p19-hxy-air.day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "19",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev19, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "ua_tavg-p19-hxy-air",
+    "ESM-BCV 1.4": [
+      "recoO4NFo7eYuEXaw"
+    ],
+    "variableRootDD (from Physical Parameter)": "ua"
+  },
+  "resolved_data": {
+    "cf_standard_name": "eastward_wind",
+    "variable_root_name": "ua",
+    "units": "",
+    "realm": ""
+  }
+}

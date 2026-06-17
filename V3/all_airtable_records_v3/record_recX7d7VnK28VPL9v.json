@@ -1,0 +1,70 @@
+{
+  "record_id": "recX7d7VnK28VPL9v",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "day.irrDem",
+    "Physical Parameter": [
+      "recV5uED4Ad6PVZWh"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_downward_mass_flux_of_water_due_to_irrigation",
+    "Title": "irrigation water demand",
+    "Description": "the total amount of irrigation water demand\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reccQJrfggwyzyuuF"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recppqC575nzhrnXJ"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Impacts & adaptation",
+      "Land & land-ice"
+    ],
+    "CMIP7 Variable Groups": "AgWaterExt",
+    "UID": "80ab7437-a698-11ef-914a-613c0433d878",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2025-03-14T14:22:24.000Z",
+    "Size": 0,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "land.irrDem.tavg-u-hm-u.day.GLB",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Agriculture and Food System Impacts",
+    "Experiment Groups (from Opportunity)": "deck, scenarios, historical, dcpp, irrmip-nonfasttrack, highresmip2-ia",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, esm-hist, historical, dcppB-forecast-cmip6, hist-noirr, hist-irr, amip-irr, amip-noirr, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "Branded Variable Name": "irrDem_tavg-u-hm-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "irrDem"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_downward_mass_flux_of_water_due_to_irrigation",
+    "variable_root_name": "irrDem",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "record_id": "recX35M6j2nyqSuCy",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.loaddust",
+    "Min Rank": "593",
+    "Physical Parameter": [
+      "recB1iLx7cbuHJtac"
+    ],
+    "CF Standard Name (from MIP Variables)": "atmosphere_mass_content_of_dust_dry_aerosol_particles",
+    "Title": "Load of Dust",
+    "Description": "The total dry mass of dust aerosol particles per unit area.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "PMIP [PMIP-aero-02]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "PMIP",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "922",
+    "Rank by Volume": "994",
+    "Rank by Submissions": "593",
+    "UID": "6d5b0b84-a39e-11e6-8a8c-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recmQLUDDJMeLhs6N"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "CMIP7 Compound Name": "atmos.loaddust..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "loaddust"
+  },
+  "resolved_data": {
+    "cf_standard_name": "atmosphere_mass_content_of_dust_dry_aerosol_particles",
+    "variable_root_name": "loaddust",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "record_id": "recJpKkyopHCcgwRe",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "fx.zfull",
+    "Min Rank": "751",
+    "Physical Parameter": [
+      "recKjNyNs1kJMyYgM"
+    ],
+    "CF Standard Name (from MIP Variables)": "height_above_reference_ellipsoid",
+    "Title": "Altitude of Model Full-Levels",
+    "Description": "Provide only if altitude of full model levels is fixed\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recO8PgOt8B5JyaRn"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recI0zNLshg0PYm41"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "scanDreq.py",
+    "Temporal Shape": [
+      "recWkMQsqHF3CzF86"
+    ],
+    "Cell Methods": [
+      "recppqC575nzhrnXJ"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "rec7DRVd6le9LXEVy"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP",
+      "CMIP"
+    ],
+    "CMIP7 Variable Groups": "REJECTED-CFMIP_baseline, CFMIP-aux",
+    "Rank by File Count": "751",
+    "Rank by Volume": "1359",
+    "Rank by Submissions": "956",
+    "UID": "0ea7a738776ef049ed7bef9c701a819c8c9ca036",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recUFLshlImy2iWmL"
+    ],
+    "Link to Ranking": [
+      "rec4HmevjNozIRkQr"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 4.104,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "CMIP7 Compound Name": "atmos.zfull.ti-l-hxy-u.fx.GLB",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, alevel",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "zfull_ti-l-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "zfull"
+  },
+  "resolved_data": {
+    "cf_standard_name": "height_above_reference_ellipsoid",
+    "variable_root_name": "zfull",
+    "units": "",
+    "realm": ""
+  }
+}

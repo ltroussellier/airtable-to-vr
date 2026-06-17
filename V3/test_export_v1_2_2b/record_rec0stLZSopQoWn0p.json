@@ -1,0 +1,74 @@
+{
+  "record_id": "rec0stLZSopQoWn0p",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oyr.dissi14cabio",
+    "Min Rank": "795",
+    "Physical Parameter": [
+      "recIXUjStnTMG6G2i"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_concentration_of_dissolved_inorganic_14C_in_sea_water",
+    "Title": "Abiotic Dissolved Inorganic Carbon-14 Concentration",
+    "Description": "Abiotic Dissolved inorganic 14carbon (CO3+HCO3+H2CO3) concentration\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec4iDxAbcIUCK2qe"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recLkCHAP4sz4DjdD"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol m-3 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Oyr ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "Rank by File Count": "1345",
+    "Rank by Volume": "795",
+    "Rank by Submissions": "1599",
+    "UID": "ba9db7cc-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "rec0IA1qSBJiNycgF"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 34.199999999999996,
+    "Units (from Physical Parameter)": [
+      "mol m-3"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.dissi14cabio..yr.",
+    "Table Section (CMIP6)": "Oyr_3dtr",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "dissi14cabio"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_concentration_of_dissolved_inorganic_14C_in_sea_water",
+    "variable_root_name": "dissi14cabio",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "standard_name": {
+    "downwelling_longwave_flux_in_air": {
+      "units": "W m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "rld": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-alh-hs-u": {
+              "brand_description": "Downwelling Longwave Radiation (includes the fluxes at the surface and TOA)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "alevhalf",
+                "site",
+                "time1"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "alh",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        },
+        "rld4co2": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-alh-hxy-u": {
+              "brand_description": "Downwelling longwave radiation calculated using carbon dioxide concentrations increased fourfold (includes the fluxes at the surface and TOA)\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevhalf",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "alh",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

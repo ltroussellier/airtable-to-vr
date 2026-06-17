@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "grounded_ice_sheet_area_fraction": {
+      "units": "%",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "sftgrf": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-u": {
+              "brand_description": "Percentage of grid cell covered by grounded ice sheet\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "landice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

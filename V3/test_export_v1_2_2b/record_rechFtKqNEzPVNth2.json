@@ -1,0 +1,80 @@
+{
+  "record_id": "rechFtKqNEzPVNth2",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Lmon.treeFracSecEver",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recL2yNck2gW0U1nJ"
+    ],
+    "CF Standard Name (from MIP Variables)": "area_fraction",
+    "Title": "Percentage Cover by Secondary Evergreen Trees",
+    "Description": "fraction of entire grid cell  that is covered by secondary evergreen trees.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rec2SUyANzWucifcH"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckTnRVMTlLXdLTA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Note that if this variable is independent of time, it should be stored only for a single time (user choice).\nCHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time typesever CMIP7:longitude latitude time  typesever,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:% CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "Lmon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recRBME78TqHTqDbC"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CMIP5",
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP",
+      "VIACSAB"
+    ],
+    "UID": "babad172-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "reckqUpERbSHhGDJq"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "CMIP7 Compound Name": "land...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "area_type"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time, typesever",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "area_fraction",
+    "variable_root_name": "treeFracSecEver",
+    "units": "",
+    "realm": ""
+  }
+}

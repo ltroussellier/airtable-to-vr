@@ -1,0 +1,85 @@
+{
+  "record_id": "rec7M1YkkTAE2b9y7",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.thetaot",
+    "Min Rank": "222",
+    "Physical Parameter": [
+      "recGzVcjqM8RckyPi"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_water_potential_temperature",
+    "Title": "Vertically Averaged Sea Water Potential Temperature",
+    "Description": "Vertically averaged ocean temperature\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: depth: time: mean CMIP7:area: depth: time: mean where sea,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:degC CMIP7:null,\n",
+    "Provenance": "PMIP [PMIP-Omon-02]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec0nBIieb6uLXIJ4"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DCPP",
+      "PAMIP",
+      "PMIP"
+    ],
+    "CMIP7 Variable Groups": "DCPP_Essential",
+    "Rank by File Count": "222",
+    "Rank by Volume": "720",
+    "Rank by Submissions": "533",
+    "UID": "6f69f1b4-9acb-11e6-b7ee-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recQ0olF9DUy2L9kC"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "degC"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean.thetao.tavg-u-hxy-sea.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes",
+    "Experiment Groups (from Opportunity)": "dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps",
+    "List of Experiments": "dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "thetao_tavg-u-hxy-sea",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "thetao"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_water_potential_temperature",
+    "variable_root_name": "thetaot",
+    "units": "",
+    "realm": ""
+  }
+}

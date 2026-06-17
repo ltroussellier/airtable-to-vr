@@ -1,0 +1,31 @@
+{
+  "standard_name": {
+    "number_concentration_of_ambient_aerosol_particles_in_air": {
+      "units": "m-3",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "conccn": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hs-u": {
+              "brand_description": "The variable represents the instantaneous Aerosol Number Concentration at CF sites, sampled every 3 hours\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "site",
+                "time1"
+              ],
+              "cell_methods": "area: point time: point",
+              "cell_measures": "--MODEL",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "tendency_of_northward_wind_due_to_orographic_gravity_wave_drag": {
+      "units": "m s-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "vtendogw": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p19-hxy-air": {
+              "brand_description": "Tendency of northward wind induced by the parameterized orographic gravity wave drag\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev19",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p19",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "record_id": "recbogj8uJNZKJtak",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.va",
+    "Min Rank": "313",
+    "Physical Parameter": [
+      "recaSUZAogXdmRNbv"
+    ],
+    "CF Standard Name (from MIP Variables)": "northward_wind",
+    "Title": "Northward Wind",
+    "Description": "Meridional wind (positive in a northward direction).\n",
+    "Spatial Shape": [
+      "recAJTPKQTjvOpsr8"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where air, CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude plev7h time CMIP7:longitude latitude plev19 time,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m s-1 CMIP7:null,\n",
+    "Provenance": "Emon",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recj82upWagLqGWER"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "HighResMIP"
+    ],
+    "Rank by File Count": "313",
+    "Rank by Volume": "366",
+    "Rank by Submissions": "440",
+    "UID": "cad8979a-6e00-11e7-9fbe-5404a60d96b5",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recaUpcLa7K2Xnret"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 155.952,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.va.tavg-p19-hxy-air.mon.",
+    "Conditional": true,
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "19",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, plev19, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "va_tavg-p19-hxy-air",
+    "variableRootDD (from Physical Parameter)": "va"
+  },
+  "resolved_data": {
+    "cf_standard_name": "northward_wind",
+    "variable_root_name": "va",
+    "units": "",
+    "realm": ""
+  }
+}

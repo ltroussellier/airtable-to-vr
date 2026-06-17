@@ -1,0 +1,72 @@
+{
+  "record_id": "recwPccbcK9c2qwWp",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.thkcelloPt",
+    "Physical Parameter": [
+      "rect4hzWd8ifIdONg"
+    ],
+    "CF Standard Name (from MIP Variables)": "cell_thickness",
+    "Title": "Time Varying Gridbox thickness at t-points",
+    "Description": "The time varying thickness of the gridboxes computed on the t-points (points for tracers such as temperature, salinity, etc.). \"Thickness\" means the vertical extent of a layer. \"Cell\" refers to a model grid-cell.\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Point values in a time-variable ocean grid.\nReport on native horizontal grid as well as on a spherical latitude/longitude grid. Online mapping to depth/pressure vertical grid if depth or pressure are not native.\n",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "rec2TLeS4P1sIo7u6"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Comments": [
+      "recu0RNPX13Hk5uNi",
+      "recbHCQhXUM5vqNHG"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "Reject",
+    "Ocean & sea-ice review comment": "Should be removed as duplicate",
+    "UID": "83bbfb61-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-08T22:21:40.000Z",
+    "Size": 410.4,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "CMIP7 Compound Name": "ocean.thkcello..mon.",
+    "Disambiguation": "Pt",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time1",
+    "Status": "New",
+    "variableRootDD (from Physical Parameter)": "thkcello"
+  },
+  "resolved_data": {
+    "cf_standard_name": "cell_thickness",
+    "variable_root_name": "thkcelloPt",
+    "units": "",
+    "realm": ""
+  }
+}

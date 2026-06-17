@@ -1,0 +1,75 @@
+{
+  "record_id": "recRYBTRtmmsKSpvn",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.ch4",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "rec4RyATEjGd7YduP"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_fraction_of_methane_in_air",
+    "Title": "Mole Fraction of CH4",
+    "Description": "CH4 volume mixing ratio\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recHwMqwlLHC0aSSU"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol mol-1 CMIP7:null,\n \nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:atmos CMIP7:atmosChem,\n",
+    "Provenance": "RFMIP [aero_irf]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "RFMIP"
+    ],
+    "UID": "7b307246-a220-11e6-a33f-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recTQg0K7LiSWXKqC"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 119836.79999999999,
+    "Units (from Physical Parameter)": [
+      "mol mol-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "Modeling Realm - Secondary": [
+      "rec1vuRxiDTnZkFOZ",
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP7 Compound Name": "atmosChem.ch4..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevel, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "ch4"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_fraction_of_methane_in_air",
+    "variable_root_name": "ch4",
+    "units": "",
+    "realm": ""
+  }
+}

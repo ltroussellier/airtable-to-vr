@@ -1,0 +1,31 @@
+{
+  "standard_name": {
+    "upward_geothermal_heat_flux_at_sea_floor": {
+      "units": "W m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "hfgeou": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-u-hxy-sea": {
+              "brand_description": "Upward geothermal heat flux per unit area on the sea floor\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude"
+              ],
+              "cell_methods": "area: mean where sea",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

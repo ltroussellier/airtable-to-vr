@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "ocean_volume": {
+      "units": "m3",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "volcello": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-ol-hxy-sea": {
+              "brand_description": "For oceans with more than 1 mesh (e.g. staggered grids), report areas that apply to surface vertical fluxes of energy. If this field is time-dependent then save it instead as one of your Omon and Odec fields\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel"
+              ],
+              "cell_methods": "area: sum where sea",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

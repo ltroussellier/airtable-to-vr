@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "pr_dup_",
+  "type": "branded_variable",
+  "drs_name": "pr_dup_",
+  "cf_standard_name": "precipitation_flux",
+  "cf_units": "kg m-2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "pr_dup",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Hourly precipitation rate at the surface.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recikI5axFizPaxLg",
+  "cell_measures": "rec5XdFZJqmV9cmq8",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "E1hr.pr_dup",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "tnkebto2d_",
+  "type": "branded_variable",
+  "drs_name": "tnkebto2d_",
+  "cf_standard_name": "tendency_of_ocean_eddy_kinetic_energy_content_due_to_parameterized_eddy_advection",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "tnkebto2d",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Depth integrated impacts on kinetic energy arising from parameterized eddy-induced advection. For CMIP5, this diagnostic was 3d, whereas the CMIP6 depth integrated diagnostic is sufficient for many purposes and reduces archive requirements.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time2"
+  ],
+  "cell_methods": "recnSauaAzN5AcbyB",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Oclim.tnkebto2d",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

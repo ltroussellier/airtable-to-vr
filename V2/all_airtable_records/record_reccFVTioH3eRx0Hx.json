@@ -1,0 +1,119 @@
+{
+  "record_id": "reccFVTioH3eRx0Hx",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 'list' object has no attribute 'startswith'"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eyr.grassFrac",
+    "Link to Ranking": [
+      "recl64hTXr1KwDDnQ"
+    ],
+    "Physical Parameter": [
+      "recZQbwdznVp5uvAl"
+    ],
+    "Title": "Natural Grass Area Percentage",
+    "Description": "Percentage of entire grid cell that is covered by natural grass.\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Coordinates": [
+      "rechVOPOsqVKPmqeI"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recZsZ8cC2E56EHLX"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recc8bqJ92peHil1C"
+    ],
+    "UID": "fb01755a-be37-11e6-bac1-5404a60d96b5",
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time typenatgr CMIP7:longitude latitude time  typenatgr,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean where land over all_area_types time: mean CMIP7:area: time: mean,\n",
+    "Provenance": "DCPP [DCPP-year]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recPkdkXDwBzf0DS4"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recFcTGKr8HoWULCb",
+      "rec4j2rYAWZCaBEo4"
+    ],
+    "Temporal Sampling Rate": 10,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 0.6839999999999999,
+    "CF Standard Name (from Coordinates)": [
+      "area_type"
+    ],
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      304
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "reci5kbc2narxBUWR"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recn1rC6sW5Csbs2I",
+      "receF2hKrZpacvzmg"
+    ],
+    "CMIP7 Frequency": [
+      "recXiJRKz8CffdqG2"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "recNMLreoG32AhWBZ",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWuMKsEfq0KB5LR",
+      "recfeVhcZ8FlYopdO",
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec8NqodsUftAuRbk"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "%"
+    ],
+    "List of Experiments": [
+      "recDcKFju6I6iEzcf",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recIrv9AWfTc8FAfy",
+      "recSbx8xhtsLoZ7eu",
+      "recDm5f9haRRwvH1Y",
+      "recVGmI4EegTUm3hV",
+      "reco8hRl7ZPMzUx14",
+      "rec9b2LirbXsE0FOT",
+      "recP7YWtQUBr4KNze",
+      "recNpgT1Xs4RKNRhp",
+      "recqMfKUXIzEFqEkn",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recOeF3Ac3jOkdt3S"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "land.yr.grassFrac_tavg-u-hxy-u",
+    "Branded Variable Name": "grassFrac_tavg-u-hxy-u",
+    "Dimensions": "longitude, latitude, time, typenatgr"
+  },
+  "resolved_data": {}
+}

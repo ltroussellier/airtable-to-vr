@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "ocontemppsmadvect_",
+  "type": "branded_variable",
+  "drs_name": "ocontemppsmadvect_",
+  "cf_standard_name": "tendency_of_sea_water_conservative_temperature_expressed_as_heat_content_due_to_parameterized_submesoscale_eddy_advection",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "ocontemppsmadvect",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Tendency of heat content for a grid cell from parameterized submesoscale eddy advection. Reported only for models that use conservative temperature as prognostic field.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "olevel",
+    "time"
+  ],
+  "cell_methods": "recpJFt9qlhSX8odm",
+  "cell_measures": "recxdGFHrfcEVyUXq",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.ocontemppsmadvect",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

@@ -1,0 +1,89 @@
+{
+  "record_id": "receObIz2Xz7uZWbi",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.ccldncl",
+    "Min Rank": "1392",
+    "Physical Parameter": [
+      "recUoevEc1iGDYXRi"
+    ],
+    "CF Standard Name (from MIP Variables)": "number_concentration_of_convective_cloud_liquid_water_particles_at_convective_liquid_water_cloud_top",
+    "Title": "Cloud Droplet Number Concentration of Convective Cloud Tops",
+    "Description": "Droplets are liquid only.  Report concentration 'as seen from space' over convective liquid cloudy portion of grid cell.  This is the value from uppermost model layer with liquid cloud or, if available, it is better to sum over all liquid cloud tops, no matter where they occur, as long as they are seen from the top of the atmosphere. Weight by total liquid cloud top fraction of  (as seen from TOA) each time sample when computing monthly mean.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m-3 CMIP7:null,\n \nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:atmos CMIP7:aerosol,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where convective\\_cloud (but only in upper-most layer of convective liquid water cloud and weighted by area of convective liquid water cloud top as seen from TOA),\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where convective\\_cloud (mean over the portion of the cell containing ice/liquid topped cloud, as seen from top of atmosphere),\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:area: time: mean where convective\\_cloud (mean over the portion of the cell containing liquid topped cloud, as seen from top of atmosphere),\n",
+    "Provenance": "CFMIP [aeroDay_2d]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec0BUwMQBWaLLJxN"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "REJECTED-CFMIP_baseline, CFMIP-aero",
+    "Rank by File Count": "1719",
+    "Rank by Volume": "1392",
+    "Rank by Submissions": "1681",
+    "UID": "8b8b3ecc-4a5b-11e6-9cd2-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recIF2MyVUMjLV3rv"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "m-3"
+    ],
+    "Flag - known issue": true,
+    "Flag - variable change since CMIP6": true,
+    "Modeling Realm - Secondary": [
+      "rec1vuRxiDTnZkFOZ",
+      "recHwMqwlLHC0aSSU"
+    ],
+    "CMIP7 Compound Name": "aerosol.ccldncl.tavg-u-hxy-ccl.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "longitude, latitude, time",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/62",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "ccldncl_tavg-u-hxy-ccl",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "ccldncl"
+  },
+  "resolved_data": {
+    "cf_standard_name": "number_concentration_of_convective_cloud_liquid_water_particles_at_convective_liquid_water_cloud_top",
+    "variable_root_name": "ccldncl",
+    "units": "",
+    "realm": ""
+  }
+}

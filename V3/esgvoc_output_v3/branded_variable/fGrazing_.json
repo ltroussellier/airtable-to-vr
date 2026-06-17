@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "fGrazing_",
+  "type": "branded_variable",
+  "drs_name": "fGrazing_",
+  "cf_standard_name": "surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_grazing",
+  "cf_units": "kg m-2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "fGrazing",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Carbon mass flux per unit area due to grazing on land\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recK5h5qF1LqdRUw4",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Lmon.fGrazing",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

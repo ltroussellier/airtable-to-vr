@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "phycpico_ti-u-hm-u",
+  "type": "branded_variable",
+  "drs_name": "phycpico_ti-u-hm-u",
+  "cf_standard_name": "recEgtoGWL5skWgVf",
+  "cf_units": "mol m-3",
+  "cf_sn_status": "approved",
+  "variable_root_name": "phycpico",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "ti-u-hm-u",
+  "description": "Mole Concentration of Picophytoplankton Expressed as Carbon in Sea Water\n\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recMww97ieDt3ijoy",
+  "cell_measures": "rect8r7Q7cnflaof7",
+  "history": ": registered",
+  "realm": "recas8grkdrjgfhgs",
+  "cmip6_compound_name": "Oday.phycpico",
+  "temporal_label": "ti",
+  "vertical_label": "u",
+  "horizontal_label": "hm",
+  "area_label": "u",
+  "bn_status": "accepted"
+}

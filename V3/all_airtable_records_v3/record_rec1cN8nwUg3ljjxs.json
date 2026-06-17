@@ -1,0 +1,65 @@
+{
+  "record_id": "rec1cN8nwUg3ljjxs",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.intppdiat",
+    "Physical Parameter": [
+      "recxEh8rA5sknXNX8"
+    ],
+    "CF Standard Name (from MIP Variables)": "net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_diatoms",
+    "Title": "Net Primary Organic Carbon Production by Diatoms",
+    "Description": "Vertically integrated primary (organic carbon) production by the diatom phytoplankton component alone\n",
+    "Spatial Shape": [
+      "reckvHBTLxjE66EtW"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "reccvmTZKlixOuGUy"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recRcscycoMRHxCPV"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recSyjdrYoAr76Hdr"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "Ocean & sea-ice author team review": "In progress",
+    "UID": "83bbfb85-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-15T15:32:18.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "mol m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocnBgchem.intppdiat..day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "intppdiat"
+  },
+  "resolved_data": {
+    "cf_standard_name": "net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_diatoms",
+    "variable_root_name": "intppdiat",
+    "units": "",
+    "realm": ""
+  }
+}

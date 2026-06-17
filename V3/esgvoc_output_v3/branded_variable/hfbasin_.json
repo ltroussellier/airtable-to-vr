@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "hfbasin_",
+  "type": "branded_variable",
+  "drs_name": "hfbasin_",
+  "cf_standard_name": "northward_ocean_heat_transport",
+  "cf_units": "W",
+  "cf_sn_status": "approved",
+  "variable_root_name": "hfbasin",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Contains contributions from all physical processes affecting the northward heat transport, including resolved advection, parameterized advection, lateral diffusion, etc. Diagnosed here as a function of latitude and basin.   Use Celsius for temperature scale.\n",
+  "dimensions": [
+    "latitude",
+    "basin",
+    "time"
+  ],
+  "cell_methods": "recpQntI8Rj92dKKQ",
+  "cell_measures": "",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Odec.hfbasin",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

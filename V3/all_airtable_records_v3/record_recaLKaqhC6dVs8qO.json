@@ -1,0 +1,77 @@
+{
+  "record_id": "recaLKaqhC6dVs8qO",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.mrso100",
+    "Physical Parameter": [
+      "recKAV8ced9vi2wif"
+    ],
+    "CF Standard Name (from MIP Variables)": "mass_content_of_water_in_soil_layer",
+    "Title": "Soil moisture in the top 1 m of the soil column",
+    "Description": "Soil moisture at 3hr but for 0-1m\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recmnUayAwh4t0Q1o"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recInWKHDZNyJyvGx"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Land & land-ice"
+    ],
+    "CMIP7 Variable Groups": "landatm_coupling_3hr_medium",
+    "UID": "80ab7435-a698-11ef-914a-613c0433d878",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Created": "2025-03-04T04:20:01.000Z",
+    "Size": 0,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "land.mrsol.tavg-z1m-hxy-lnd.3hr.GLB",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "depth"
+    ],
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Accurate assessment of land-atmosphere coupling",
+    "Experiment Groups (from Opportunity)": "historical, scenarios",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, time, sdepth10",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/70",
+    "Status": "New",
+    "Branded Variable Name": "mrsol_tavg-z1m-hxy-lnd",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "mrsol"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mass_content_of_water_in_soil_layer",
+    "variable_root_name": "mrso100",
+    "units": "",
+    "realm": ""
+  }
+}

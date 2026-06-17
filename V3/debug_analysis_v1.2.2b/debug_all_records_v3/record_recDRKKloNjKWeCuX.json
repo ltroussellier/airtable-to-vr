@@ -1,0 +1,84 @@
+{
+  "record_id": "recDRKKloNjKWeCuX",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.wsgmax10m",
+    "Physical Parameter": [
+      "recEVc5FWqGVcMPSd"
+    ],
+    "CF Standard Name (from MIP Variables)": "wind_speed_of_gust",
+    "Title": "Maximum Wind Speed of Gust at 10m",
+    "Description": "Maximum Wind Speed of Gust at 10m, monthly\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recefo0wPwPsMZbLN"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Maximum instantaneous gust over grid cell, recorded monthly. Input data at the highest available frequency, ideally model timesteps, should be used to compute the maximum. Modellers are requested to leave in a comment in the netcdf metadata stating the frequency of the input data.\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rechhy6KHmOcnIBFU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Atmosphere",
+      "Impacts & adaptation"
+    ],
+    "Atmosphere author team review": "In progress",
+    "Impacts & adaptation author team review": "In progress",
+    "Cross-thematic group review comment": "JA: ok. Processing note updated to indicate highest frequency data to be used as input.\n",
+    "CMIP7 Variable Groups": "impacts_energy_damaging_wind",
+    "UID": "83bbfc7a-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-15T15:36:58.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.wsgmax.tstat-h10m-hxy-u.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Energy System Impacts",
+    "Experiment Groups (from Opportunity)": "impact_climserv_core_expt, scenarios, scenarios_extensions-low-medium-high, highresmip2-ia",
+    "List of Experiments": "hist-aer, hist-GHG, hist-nat, dcppB-forecast-cmip6, land-hist, g7-1p5K-sai, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, scen7-hc-ext, scen7-mc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-lc-ext, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time, height10m",
+    "Status": "New",
+    "Branded Variable Name": "wsgmax_tstat-h10m-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "wsgmax"
+  },
+  "resolved_data": {
+    "cf_standard_name": "wind_speed_of_gust",
+    "variable_root_name": "wsgmax10m",
+    "units": "",
+    "realm": ""
+  }
+}

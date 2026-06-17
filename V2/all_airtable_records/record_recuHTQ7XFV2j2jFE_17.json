@@ -1,0 +1,100 @@
+{
+  "record_id": "recuHTQ7XFV2j2jFE",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eyr.cProductLut",
+    "Link to Ranking": [
+      "recvNTw576h4Ykt9U"
+    ],
+    "Physical Parameter": [
+      "recnO9U7L13yyMzHr"
+    ],
+    "Title": "Wood and Agricultural Product Pool Carbon Associated with Land-Use Tiles",
+    "Description": "Anthropogenic pools associated with land use tiles into which harvests and cleared carbon are deposited before release into atmosphere PLUS any remaining anthropogenic pools that may be associated with lands which were converted into land use tiles during reported period. Examples of products include paper, cardboard, timber for construction, and crop harvest for food or fuel. Does NOT include residue which is deposited into soil or litter; end of year values (not annual mean).\n",
+    "Spatial Shape": [
+      "rec3vONWn7P1CnmzD"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "recZsZ8cC2E56EHLX"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recZx2ZIRju9NmIId"
+    ],
+    "UID": "3e26d502-b89b-11e6-be04-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude landUse time1 CMIP7:longitude latitude time1 landUse,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LUMIP [Lyr_Lut]",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "recSH7uIr7DpVy1Uo"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "rec4j2rYAWZCaBEo4"
+    ],
+    "Temporal Sampling Rate": 10,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 1,
+    "Size": 2.7359999999999998,
+    "Modelling Realm - Primary": [
+      "recOLtOsnidfWw9JS"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      1368
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recNoCQZRC6OJeWpT"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "receF2hKrZpacvzmg"
+    ],
+    "CMIP7 Frequency": [
+      "recXiJRKz8CffdqG2"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO",
+      "rec8NqodsUftAuRbk"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "recOeF3Ac3jOkdt3S"
+    ],
+    "CMIP7 Compound Name": "land.yr.cProduct_tpt-u-hxy-lus",
+    "Branded Variable Name": "cProduct_tpt-u-hxy-lus",
+    "Dimensions": "longitude, latitude, landUse, time1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "recNoCQZRC6OJeWpT",
+    "variable_root_name": "cProductLut",
+    "units": "",
+    "realm": "land",
+    "cell_methods": "area: mean where sector time: point",
+    "cell_measures": "area: areacella"
+  }
+}

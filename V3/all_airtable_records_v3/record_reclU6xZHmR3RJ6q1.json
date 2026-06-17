@@ -1,0 +1,68 @@
+{
+  "record_id": "reclU6xZHmR3RJ6q1",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Odec.msftmz",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recRaqSDbmmYFWovR"
+    ],
+    "CF Standard Name (from MIP Variables)": "ocean_meridional_overturning_mass_streamfunction",
+    "Title": "Ocean Meridional Overturning Mass Streamfunction",
+    "Description": "Overturning mass streamfunction arising from all advective mass transport processes, resolved and parameterized.\n",
+    "Spatial Shape": [
+      "receDU0UG8Nabr4KI"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8V3mckONBDqVvp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectHjXyV1w1WxoU0"
+    ],
+    "Processing Note": "Function of latitude, Z, basin.  For models not on a cartesian grid, this transport should be approximated as the transport across zig-zag paths corresponding to latitudes with spacing between latitudes appropriate to the model's resolution.\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: sum (comment: basin sum [along zig-zag grid path]) depth: sum time: mean CMIP7:longitude: sum (basin sum [along zig-zag grid path]) depth: sum time: mean,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg s-1 CMIP7:null,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: sum (comment: basin sum [along zig-zag grid path]) depth: sum time: mean CMIP7:depth: longitude: sum where sea (along a zig-zag grid path spanning a basin)  time: mean,\n",
+    "Provenance": "Odec ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpQntI8Rj92dKKQ"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "UID": "4795d5e4-bb0b-11e6-8316-5980f7b176d1",
+    "CMIP7 Frequency": [
+      "recL1Cc1KX7qeYwxD"
+    ],
+    "Link to Ranking": [
+      "recATKiwg0156JbXX"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.049999999999999996,
+    "Units (from Physical Parameter)": [
+      "kg s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean.msftmz..dec.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "1000",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "latitude, olevel, basin, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "msftmz"
+  },
+  "resolved_data": {
+    "cf_standard_name": "ocean_meridional_overturning_mass_streamfunction",
+    "variable_root_name": "msftmz",
+    "units": "",
+    "realm": ""
+  }
+}

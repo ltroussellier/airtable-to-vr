@@ -1,0 +1,19 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "cloud_area_fraction",
+  "type": "variable_registry",
+  "drs_name": "cloud_area_fraction",
+  "cf_standard_name": "cloud_area_fraction",
+  "units": "1",
+  "sn_status": "approved",
+  "variable_roots": [
+    {
+      "variable_root_name": "clt",
+      "var_def_qualifier": "",
+      "branded_variables": [
+        "clt_tavg-z0-hxy-x"
+      ]
+    }
+  ],
+  "description": "Cloud Area Fraction registry"
+}

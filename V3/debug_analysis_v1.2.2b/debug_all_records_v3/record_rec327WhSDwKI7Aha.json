@@ -1,0 +1,84 @@
+{
+  "record_id": "rec327WhSDwKI7Aha",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "EdayZ.zg",
+    "Min Rank": "332",
+    "Physical Parameter": [
+      "recMz4uOAC8skoKzp"
+    ],
+    "CF Standard Name (from MIP Variables)": "geopotential_height",
+    "Title": "Geopotential Height",
+    "Description": "zonal mean; hence YZT\n",
+    "Spatial Shape": [
+      "rec3ANEmWx0SvZauH"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recmB8t4dzORUUxJI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: mean time: mean CMIP7:longitude: time: mean where air, CHANGE SINCE CMIP6 in Dimensions - CMIP6:latitude plev19 time CMIP7:latitude plev39 time,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m CMIP7:null,\n",
+    "Provenance": "DAMIP [DAMIP_day_zm]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec0LZ3kztZluVFST"
+    ],
+    "Comments": [
+      "recX8NUXi2lgkihYa"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DAMIP",
+      "DynVarMIP"
+    ],
+    "CMIP7 Variable Groups": "dynvar_basic",
+    "Rank by File Count": "427",
+    "Rank by Volume": "701",
+    "Rank by Submissions": "332",
+    "UID": "8b983a5a-4a5b-11e6-9cd2-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "rec7bXDAjyreyFUdQ"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 25.622999999999998,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.zg.tavg-p39-hy-air.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "180",
+    "Vertical Dimension": "39",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Atmospheric dynamics and variability ",
+    "Experiment Groups (from Opportunity)": "dynvar",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, scen7-hc, historical, scen7-mc, g7-1p5K-sai, piControl, esm-hist, esm-piControl, esm-scen7-hc, esm-scen7-mc, scen7-lc, scen7-mlc, esm-scen7-lc, esm-scen7-mlc, scen7-hc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext",
+    "Dimensions": "latitude, plev39, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "zg_tavg-p39-hy-air",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "zg"
+  },
+  "resolved_data": {
+    "cf_standard_name": "geopotential_height",
+    "variable_root_name": "zg",
+    "units": "",
+    "realm": ""
+  }
+}

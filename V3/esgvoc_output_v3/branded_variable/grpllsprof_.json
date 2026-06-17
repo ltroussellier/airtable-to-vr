@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "grpllsprof_",
+  "type": "branded_variable",
+  "drs_name": "grpllsprof_",
+  "cf_standard_name": "stratiform_graupel_flux",
+  "cf_units": "kg m-2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "grpllsprof",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics. Stratiform precipitation, whether liquid or frozen, is precipitation that formed in stratiform cloud. Graupel consists of heavily rimed snow particles, often called snow pellets; often indistinguishable from very small soft hail except when the size convention that hail must have a diameter greater than 5 mm is adopted. Reference: American Meteorological Society Glossary <http://glossary.ametsoc.org/wiki/Graupel>. There are also separate standard names for hail. Standard names for \"graupel\\_and\\_hail\" should be used to describe data produced by models that do not distinguish between hail and graupel.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "alevhalf",
+    "time1"
+  ],
+  "cell_methods": "recLPFxYCEJjiqxpU",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "CF3hr.grpllsprof",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

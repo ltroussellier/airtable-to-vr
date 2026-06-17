@@ -1,0 +1,74 @@
+{
+  "record_id": "rec6lvdEmmpjxj3qT",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hrPt.rsdcs",
+    "Min Rank": "549",
+    "Physical Parameter": [
+      "recPqNiAOt8ipoH36"
+    ],
+    "CF Standard Name (from MIP Variables)": "downwelling_shortwave_flux_in_air_assuming_clear_sky",
+    "Title": "Downwelling Clear-Sky Shortwave Radiation",
+    "Description": "Downwelling Clear-Sky Shortwave Raiation\n",
+    "Spatial Shape": [
+      "recgfBKgP5fAzAPDO"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec1ywCsWINPYKgt5"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "down",
+    "Provenance": "RFMIP [aero_irf]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "RFMIP"
+    ],
+    "Rank by File Count": "1572",
+    "Rank by Volume": "549",
+    "Rank by Submissions": "1599",
+    "UID": "7b306e7c-a220-11e6-a33f-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recElTfZMtKUb5WhL"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 119836.79999999999,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "atmos.rsdcs..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevhalf, time1",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "rsdcs"
+  },
+  "resolved_data": {
+    "cf_standard_name": "downwelling_shortwave_flux_in_air_assuming_clear_sky",
+    "variable_root_name": "rsdcs",
+    "units": "",
+    "realm": ""
+  }
+}

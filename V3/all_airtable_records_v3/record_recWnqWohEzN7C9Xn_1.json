@@ -1,0 +1,84 @@
+{
+  "record_id": "recWnqWohEzN7C9Xn",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hr.tslsi",
+    "Min Rank": "273",
+    "Physical Parameter": [
+      "rec4vw328fZmHdeCH"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_temperature",
+    "Title": "Surface Temperature Where Land or Sea Ice",
+    "Description": "Surface temperature of all surfaces except open ocean, sampled synoptically.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recInWKHDZNyJyvGx"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean (comment: over land and sea ice) time: point CMIP7:area: mean (over land and sea ice) time: point,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:K CMIP7:null,\n",
+    "Provenance": "3hr ((isd.003))",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "reccNOqdapoGyM78X"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5",
+      "VIACSAB"
+    ],
+    "CMIP7 Variable Groups": "landatm_coupling_3hA",
+    "Rank by File Count": "616",
+    "Rank by Volume": "304",
+    "Rank by Submissions": "273",
+    "UID": "babb12ae-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "rec7pSSHgcfORXFNb"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "land.tslsi.tpt-u-hxy-u.3hr.GLB",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Accurate assessment of land-atmosphere coupling",
+    "Experiment Groups (from Opportunity)": "historical, scenarios",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "tslsi_tpt-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tslsi"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_temperature",
+    "variable_root_name": "tslsi",
+    "units": "",
+    "realm": ""
+  }
+}

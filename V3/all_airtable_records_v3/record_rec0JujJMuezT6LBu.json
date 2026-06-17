@@ -1,0 +1,84 @@
+{
+  "record_id": "rec0JujJMuezT6LBu",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.tasmaxCrop",
+    "Min Rank": "1364",
+    "Physical Parameter": [
+      "recni6IPaiCWC3UxL"
+    ],
+    "CF Standard Name (from MIP Variables)": "air_temperature",
+    "Title": "Daily Maximum Near-Surface Air Temperature over Crop Tile",
+    "Description": "maximum near-surface (usually, 2 meter) air temperature (add cell\\_method attribute \"time: max\")\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "rec7wqN9JO80dJLik"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean where crops time: maximum within days time: mean over days CMIP7:area: mean where crops time: minimum, CHANGE  SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time height2m CMIP7:longitude latitude time4 height2m,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:K CMIP7:null, CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time height2m CMIP7:longitude latitude time4 height2m,\n",
+    "Provenance": "VIACSAB [viacsabExtra]",
+    "Temporal Shape": [
+      "recv610wB6Z1X45ru"
+    ],
+    "Cell Methods": [
+      "recwuB1SPBkasIB7D"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recSUbe58BCOEY10o"
+    ],
+    "Cross-thematic group review comment": "https://github.com/cmip6dr/CMIP6_DataRequest_VariableDefinitions/issues/400",
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1364",
+    "Rank by Volume": "1541",
+    "Rank by Submissions": "1463",
+    "UID": "124a0c76-c14f-11e6-bb78-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recLFIvXtPcauOmYU"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "K"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.tasmax..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time4, height2m",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "tasmax"
+  },
+  "resolved_data": {
+    "cf_standard_name": "air_temperature",
+    "variable_root_name": "tasmaxCrop",
+    "units": "",
+    "realm": ""
+  }
+}

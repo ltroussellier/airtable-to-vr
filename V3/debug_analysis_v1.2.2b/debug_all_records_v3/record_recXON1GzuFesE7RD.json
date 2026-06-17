@@ -1,0 +1,79 @@
+{
+  "record_id": "recXON1GzuFesE7RD",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.tauvcorr",
+    "Min Rank": "1681",
+    "Physical Parameter": [
+      "recFubgQtKDBMbL8Q"
+    ],
+    "CF Standard Name (from MIP Variables)": "downward_y_stress_correction_at_sea_water_surface",
+    "Title": "Surface Downward Y Stress Correction",
+    "Description": "This is the stress on the liquid ocean from overlying atmosphere, sea ice, ice shelf, etc.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "If this does not vary from one year to the next, report only a single year. Report on native horizontal grid.\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:time: mean CMIP7:area: mean where sea time: mean,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:N m-2 CMIP7:null,\n",
+    "Positive Direction": "down",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "rec8ykaAPjEhV6ukO"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "VIACSAB"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5",
+      "VIACSAB"
+    ],
+    "Rank by File Count": "1778",
+    "Rank by Volume": "1786",
+    "Rank by Submissions": "1681",
+    "UID": "baa6dbb8-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec1lWMSOCrBvPzJy"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "N m-2"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean...mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "downward_y_stress_correction_at_sea_water_surface",
+    "variable_root_name": "tauvcorr",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "record_id": "recdg6CUCajukkmUr",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "EdayZ.tauvnogw",
+    "Physical Parameter": [
+      "rec8pQorcjxcMorxp"
+    ],
+    "CF Standard Name (from MIP Variables)": "upward_northward_momentum_flux_in_air_due_to_nonorographic_gravity_waves",
+    "Title": "Zonal mean northward Reynolds stress from non-orographic gravity wave parameterization ",
+    "Description": "Zonal mean vertical wave flux of meridional momentum within the non-orographic gravity wave parameterization\n",
+    "Spatial Shape": [
+      "rec3ANEmWx0SvZauH"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recmB8t4dzORUUxJI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec0LZ3kztZluVFST"
+    ],
+    "Comments": [
+      "recepVFCJ6dtYTW0b",
+      "rec6CJjZ6JeZ0rMWo"
+    ],
+    "Theme": [
+      "Atmosphere"
+    ],
+    "Atmosphere author team review": "In progress",
+    "Cross-thematic group review comment": "JA: ok",
+    "CMIP7 Variable Groups": "dynvar_basic",
+    "UID": "83bbfc8b-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-05T10:43:04.000Z",
+    "Size": 25.622999999999998,
+    "Units (from Physical Parameter)": [
+      "Pa"
+    ],
+    "CMIP7 Compound Name": "atmos.tauvnogw.tavg-p39-hy-air.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "180",
+    "Vertical Dimension": "39",
+    "Status (from Physical Parameter)": [
+      "Accepted"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Atmospheric dynamics and variability ",
+    "Experiment Groups (from Opportunity)": "dynvar",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, amip-p4k, scen7-hc, historical, scen7-mc, g7-1p5K-sai, piControl, esm-hist, esm-piControl, esm-scen7-hc, esm-scen7-mc, scen7-lc, scen7-mlc, esm-scen7-lc, esm-scen7-mlc, scen7-hc-ext, scen7-mc-ext, scen7-mlc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-mlc-ext, esm-scen7-lc-ext",
+    "Dimensions": "latitude, plev39, time",
+    "Status": "New",
+    "Branded Variable Name": "tauvnogw_tavg-p39-hy-air",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "tauvnogw"
+  },
+  "resolved_data": {
+    "cf_standard_name": "upward_northward_momentum_flux_in_air_due_to_nonorographic_gravity_waves",
+    "variable_root_name": "tauvnogw",
+    "units": "",
+    "realm": ""
+  }
+}

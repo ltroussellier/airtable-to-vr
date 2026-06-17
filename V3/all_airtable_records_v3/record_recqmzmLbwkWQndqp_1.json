@@ -1,0 +1,76 @@
+{
+  "record_id": "recqmzmLbwkWQndqp",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.fahLut",
+    "Min Rank": "1505",
+    "Physical Parameter": [
+      "rececYvjRUvaavSiP"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_upward_heat_flux_due_to_anthropogenic_energy_consumption",
+    "Title": "Anthropogenic Heat Flux Generated from non-Renewable Human Primary Energy Consumption",
+    "Description": "Anthropogenic heat flux generated from non-renewable human primary energy consumption, including energy use by vehicles, commercial and residential buildings, industry, and power plants.  Primary energy refers to energy in natural resources, fossil and nonfossil, before conversion into other forms, such as electricity.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "recVCnmShdwvU82wX"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude landUse time CMIP7:longitude latitude time landUse,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Positive Direction": "up",
+    "Provenance": "LUMIP [Lmon_Lut]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec21IG54SX56WBv8"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LUMIP"
+    ],
+    "Rank by File Count": "1505",
+    "Rank by Volume": "1745",
+    "Rank by Submissions": "1599",
+    "UID": "3e26b0c2-b89b-11e6-be04-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recBTbuk8HAH8qoDs"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 32.832,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "land...mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, landUse, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_upward_heat_flux_due_to_anthropogenic_energy_consumption",
+    "variable_root_name": "fahLut",
+    "units": "",
+    "realm": ""
+  }
+}

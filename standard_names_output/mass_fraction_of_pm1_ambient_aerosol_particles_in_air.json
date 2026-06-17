@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "mass_fraction_of_pm1_ambient_aerosol_particles_in_air": {
+      "units": "kg kg-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "sfpm1": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-h2m-hxy-u": {
+              "brand_description": "Daily mean PM1.0 mass mixing ratio near surface.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "height2m"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "h2m",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

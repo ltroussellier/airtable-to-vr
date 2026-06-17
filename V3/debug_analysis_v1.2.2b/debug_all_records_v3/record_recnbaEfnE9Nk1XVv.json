@@ -1,0 +1,73 @@
+{
+  "record_id": "recnbaEfnE9Nk1XVv",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E3hr.prra",
+    "Min Rank": "634",
+    "Physical Parameter": [
+      "rec3Lghsa4NTbMrcp"
+    ],
+    "CF Standard Name (from MIP Variables)": "rainfall_flux",
+    "Title": "Rainfall Flux",
+    "Description": "Rainfall rate\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reca1YbPpvBN2NPqr"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recNkVbuX1rp308tb"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LS3MIP [L3hr]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "LS3MIP"
+    ],
+    "Rank by File Count": "1410",
+    "Rank by Volume": "634",
+    "Rank by Submissions": "1069",
+    "UID": "7b1a3990-a220-11e6-a33f-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recItrTUveg1sQ7Ru"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.prra..3hr.",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "prra"
+  },
+  "resolved_data": {
+    "cf_standard_name": "rainfall_flux",
+    "variable_root_name": "prra",
+    "units": "",
+    "realm": ""
+  }
+}

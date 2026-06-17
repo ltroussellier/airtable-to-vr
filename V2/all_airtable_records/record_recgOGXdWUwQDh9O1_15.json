@@ -1,0 +1,101 @@
+{
+  "record_id": "recgOGXdWUwQDh9O1",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.dtauc",
+    "Link to Ranking": [
+      "recNfYCc1m8X5Orhi"
+    ],
+    "Physical Parameter": [
+      "recfUuDxp7P5Xx6r8"
+    ],
+    "Title": "Convective Cloud Optical Depth",
+    "Description": "This is the in-cloud optical depth obtained by considering only the cloudy portion of the grid cell\n",
+    "Spatial Shape": [
+      "rec7t0p4F9Q03ikzG"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "reczRg0GIJ2zY0Aqr"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "reckgSJhfHIu1cI92"
+    ],
+    "UID": "baac7816-e5dd-11e5-8482-ac72891c3257",
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Provenance": "CF3hr ((isd.003))",
+    "Temporal Shape": [
+      "rec6ApBnbJMrTTVN6"
+    ],
+    "Cell Methods": [
+      "rece7qIER1NrJWyUp"
+    ],
+    "Cell Measures": [
+      "recdBwnCcXotiBfpX"
+    ],
+    "CMIP7 Variable Groups": [
+      "recCxLt3uhPVptTfA"
+    ],
+    "Temporal Sampling Rate": 29200,
+    "Horizontal Mesh": 68400,
+    "Vertical Dimension": 60,
+    "Size": 119836.79999999999,
+    "Modelling Realm - Primary": [
+      "rec9KW2Ui1EKT2CxC"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "rec6gOWgzV3O8kyef"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "rec6Yl6lvYzv7Nf25"
+    ],
+    "CMIP7 Frequency": [
+      "recnBLEvRzVlg0ZzR"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "rec35UPGFy5CEzsGK",
+      "reckpVQitN1RJq1vO"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "List of Experiments": [
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4"
+    ],
+    "Flag - known issue": true,
+    "CMIP7 Compound Name": "atmos.3hr.dtauc_tpt-l-hxy-ccl",
+    "Branded Variable Name": "dtauc_tpt-l-hxy-ccl",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/63",
+    "Dimensions": "longitude, latitude, alevel, time1"
+  },
+  "resolved_data": {
+    "cf_standard_name": "rec6gOWgzV3O8kyef",
+    "variable_root_name": "dtauc",
+    "units": "",
+    "realm": "atmos",
+    "cell_methods": "area: mean time: point",
+    "cell_measures": "area: areacella"
+  }
+}

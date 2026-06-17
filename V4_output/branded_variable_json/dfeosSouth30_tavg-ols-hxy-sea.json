@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "dfeosSouth30_tavg-ols-hxy-sea",
+  "type": "branded_variable",
+  "drs_name": "dfeosSouth30_tavg-ols-hxy-sea",
+  "cf_standard_name": "rec0uspB2xhoFpXSj",
+  "cf_units": "mol m-3",
+  "cf_sn_status": "approved",
+  "variable_root_name": "dfeosSouth30",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-ols-hxy-sea",
+  "description": "dissolved iron in sea water is meant to include both Fe2+ and Fe3+ ions (but not, e.g., particulate detrital iron)\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "osurf"
+  ],
+  "cell_methods": "area: mean where sea time: mean",
+  "cell_measures": "area: areacello",
+  "history": ": registered",
+  "realm": "recaj7btdsyppa6j2",
+  "temporal_label": "tavg",
+  "vertical_label": "ols",
+  "horizontal_label": "hxy",
+  "area_label": "sea",
+  "bn_status": "accepted",
+  "positive_direction": ""
+}

@@ -1,0 +1,86 @@
+{
+  "record_id": "recTrSH5tj4xMRYR4",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "CF3hr.dtaus",
+    "Min Rank": "1765",
+    "Physical Parameter": [
+      "recuGgtrZciS10DtZ"
+    ],
+    "CF Standard Name (from MIP Variables)": "atmosphere_optical_thickness_due_to_stratiform_cloud",
+    "Title": "Stratiform Cloud Optical Depth",
+    "Description": "This is the in-cloud optical depth obtained by considering only the cloudy portion of the grid cell.\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "reckCAe99sVsEpuTK"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:3hrPt CMIP7:3hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: point CMIP7:mean where stratiform\\_cloud time: point,\n",
+    "Provenance": "CF3hr ((isd.003))",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "rec2ipEce4IEA6wgz"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "CFMIP"
+    ],
+    "CMIP7 Variable Groups": "cfmip_3hr, clouds_basic_instantaneous",
+    "Rank by File Count": "1848",
+    "Rank by Volume": "1848",
+    "Rank by Submissions": "1765",
+    "UID": "baac7a96-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Link to Ranking": [
+      "recKYkdtr0uWQnYL2"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 119836.79999999999,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "Flag - known issue": true,
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.dtaus.tpt-l-hxy-ccl.3hr.GLB",
+    "Table Section (CMIP6)": "CF3hr_grid",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, radiation & precipitation\"",
+    "Experiment Groups (from Opportunity)": "historical, scenarios",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, alevel, time1",
+    "Open discussion(s) on variable issue": "https://github.com/CMIP-Data-Request/Harmonised-Public-Consultation/issues/63",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "dtaus_tpt-l-hxy-ccl",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "dtaus"
+  },
+  "resolved_data": {
+    "cf_standard_name": "atmosphere_optical_thickness_due_to_stratiform_cloud",
+    "variable_root_name": "dtaus",
+    "units": "",
+    "realm": ""
+  }
+}

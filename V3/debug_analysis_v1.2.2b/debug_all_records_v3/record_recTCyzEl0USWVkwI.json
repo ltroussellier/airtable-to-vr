@@ -1,0 +1,71 @@
+{
+  "record_id": "recTCyzEl0USWVkwI",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Odec.soga",
+    "Min Rank": "1570",
+    "Physical Parameter": [
+      "recuTVRdTH9CJWoS2"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_water_salinity",
+    "Title": "Global Mean Sea Water Salinity",
+    "Description": "Sea water salinity is the salt content of sea water, often on the Practical Salinity Scale of 1978. However, the unqualified term 'salinity' is generic and does not necessarily imply any particular method of calculation. The units of salinity are dimensionless and the units attribute should normally be given as 1e-3 or 0.001 i.e. parts per thousand. \n",
+    "Spatial Shape": [
+      "recbjX919DEtLxtUF"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8V3mckONBDqVvp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectHjXyV1w1WxoU0"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:time CMIP7:olevel time, CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:0.001 CMIP7:1E-03,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:0.001 CMIP7:null,\n",
+    "Provenance": "Odec ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "Rank by File Count": "1604",
+    "Rank by Volume": "1570",
+    "Rank by Submissions": "1599",
+    "UID": "479575c2-bb0b-11e6-8316-5980f7b176d1",
+    "CMIP7 Frequency": [
+      "recL1Cc1KX7qeYwxD"
+    ],
+    "Link to Ranking": [
+      "recOAkIIUdiav8fPv"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 4.9999999999999996e-05,
+    "Units (from Physical Parameter)": [
+      "1E-03"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean.so..dec.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "1",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "olevel, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "so"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_water_salinity",
+    "variable_root_name": "soga",
+    "units": "",
+    "realm": ""
+  }
+}

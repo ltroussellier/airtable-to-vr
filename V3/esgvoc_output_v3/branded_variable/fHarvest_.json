@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "fHarvest_",
+  "type": "branded_variable",
+  "drs_name": "fHarvest_",
+  "cf_standard_name": "surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_crop_harvesting",
+  "cf_units": "kg m-2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "fHarvest",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Carbon mass flux per unit area due to crop harvesting\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recK5h5qF1LqdRUw4",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Lmon.fHarvest",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

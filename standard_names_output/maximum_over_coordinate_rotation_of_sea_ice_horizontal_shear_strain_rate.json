@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "maximum_over_coordinate_rotation_of_sea_ice_horizontal_shear_strain_rate": {
+      "units": "s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "sishearvel": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hxy-si": {
+              "brand_description": "Maximum shear of sea-ice velocity field (second shear strain invariant). Requested as instantaneous value at the center of the month (i.e., first timestep of the 15th day of the month).\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+              ],
+              "cell_methods": "area: mean where sea_ice (mask=siconc) time: point",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "si",
+              "realm": "seaice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

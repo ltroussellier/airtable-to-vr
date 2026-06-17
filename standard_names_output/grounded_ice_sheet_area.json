@@ -1,0 +1,30 @@
+{
+  "standard_name": {
+    "grounded_ice_sheet_area": {
+      "units": "m2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "iareagr": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hm-gis": {
+              "brand_description": "Antarctica\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "time"
+              ],
+              "cell_methods": "area: sum where grounded_ice_sheet (mask=sfgrlf) time: mean",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hm",
+              "area_label": "gis",
+              "realm": "landice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

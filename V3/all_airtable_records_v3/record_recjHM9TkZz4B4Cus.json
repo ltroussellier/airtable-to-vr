@@ -1,0 +1,72 @@
+{
+  "record_id": "recjHM9TkZz4B4Cus",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "6hrPlevPt.lwsffluxaero",
+    "Min Rank": "1117",
+    "Physical Parameter": [
+      "recy8EEnYDeSY6Jss"
+    ],
+    "CF Standard Name (from MIP Variables)": "surface_downwelling_longwave_flux_in_air_due_to_volcanic_ambient_aerosol_particles",
+    "Title": "Longwave Flux Due to Volcanic Aerosols at the Surface",
+    "Description": "downwelling longwave  flux  due to volcanic aerosols at the surface to be diagnosed through double radiation call\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recXhFyLStem4QvlA"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rechKRUz4jAswJ6Vd"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:6hrPt CMIP7:6hr,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "VolMIP [VIRF]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 2 (CMIP6 - OLD": [
+      "VolMIP"
+    ],
+    "Rank by File Count": "1782",
+    "Rank by Volume": "1117",
+    "Rank by Submissions": "1159",
+    "UID": "f2900bb8-26b8-11e7-8344-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recJTz0dZgh0rV4Qf"
+    ],
+    "Link to Ranking": [
+      "recOqCZP5j0OIew8w"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 998.64,
+    "Units (from Physical Parameter)": [
+      "W m-2"
+    ],
+    "CMIP7 Compound Name": "atmos...6hr.",
+    "Temporal Sampling Rate": "14600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "surface_downwelling_longwave_flux_in_air_due_to_volcanic_ambient_aerosol_particles",
+    "variable_root_name": "lwsffluxaero",
+    "units": "",
+    "realm": ""
+  }
+}

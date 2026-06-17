@@ -1,0 +1,85 @@
+{
+  "record_id": "recEguEb2Ss1hC4fn",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.laiLut",
+    "Min Rank": "622",
+    "Physical Parameter": [
+      "recdXxOZBIQD4eMx8"
+    ],
+    "CF Standard Name (from MIP Variables)": "leaf_area_index",
+    "Title": "Leaf Area Index on Land-Use Tile",
+    "Description": "A ratio obtained by dividing the total upper leaf surface area of vegetation by the (horizontal) surface area of the land on which it grows.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "recVCnmShdwvU82wX"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude landUse time CMIP7:longitude latitude time landUse,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LUMIP [Lmon_Lut]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec21IG54SX56WBv8"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LUMIP"
+    ],
+    "CMIP7 Variable Groups": "landuse",
+    "Rank by File Count": "623",
+    "Rank by Volume": "1103",
+    "Rank by Submissions": "622",
+    "UID": "d22dd6ac-4a9f-11e6-b84e-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recmBaQFv2tIet2H3"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 32.832,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "CMIP7 Compound Name": "land.lai.tavg-u-hxy-lus.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Land use change",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, lmip",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, land-hist",
+    "Dimensions": "longitude, latitude, landUse, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "lai_tavg-u-hxy-lus",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "lai"
+  },
+  "resolved_data": {
+    "cf_standard_name": "leaf_area_index",
+    "variable_root_name": "laiLut",
+    "units": "",
+    "realm": ""
+  }
+}

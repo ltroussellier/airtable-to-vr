@@ -1,0 +1,83 @@
+{
+  "record_id": "recL2E4Md6rLnlWJN",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "3hrPt.bldep",
+    "Physical Parameter": [
+      "rec9tUxbcioXo37bI"
+    ],
+    "CF Standard Name (from MIP Variables)": "atmosphere_boundary_layer_thickness",
+    "Title": "Boundary Layer Depth",
+    "Description": "Boundary Layer Depth every 3 hours\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recT5B7TbJt1zYcVu"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recHEwdwp7riGa4B5"
+    ],
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "recLPFxYCEJjiqxpU"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recvr4Ew96La0XLUW"
+    ],
+    "Theme": [
+      "Atmosphere",
+      "Land & land-ice"
+    ],
+    "Atmosphere author team review": "In progress",
+    "Land & land-ice author team review": "In progress",
+    "CMIP7 Variable Groups": "urban_impacts_essential, landatm_coupling_3hA",
+    "UID": "83bbfc71-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recIicYqFg0Bl5Opc"
+    ],
+    "Created": "2024-08-20T23:44:53.000Z",
+    "Size": 1997.28,
+    "Units (from Physical Parameter)": [
+      "m"
+    ],
+    "Modeling Realm - Secondary": [
+      "recjb4fDOeMVN8oID",
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP7 Compound Name": "atmos.bldep.tpt-u-hxy-u.3hr.GLB",
+    "Temporal Sampling Rate": "29200",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Vulnerability of urban systems, infrastructure and populations\", Accurate assessment of land-atmosphere coupling",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, highresmip2-ia, historical, scenarios",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, hist-1950, highresSST-pxxkpat, highres-future-xxx, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc",
+    "Dimensions": "longitude, latitude, time1",
+    "Status": "New",
+    "Branded Variable Name": "bldep_tpt-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "bldep"
+  },
+  "resolved_data": {
+    "cf_standard_name": "atmosphere_boundary_layer_thickness",
+    "variable_root_name": "bldep",
+    "units": "",
+    "realm": ""
+  }
+}

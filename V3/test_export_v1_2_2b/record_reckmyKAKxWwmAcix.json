@@ -1,0 +1,90 @@
+{
+  "record_id": "reckmyKAKxWwmAcix",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.sfcWindmax",
+    "Min Rank": "274",
+    "Physical Parameter": [
+      "recqKmzFJUUyk9X0k"
+    ],
+    "CF Standard Name (from MIP Variables)": "wind_speed",
+    "Title": "Daily Maximum Near-Surface Wind Speed",
+    "Description": "Daily maximum near-surface (usually, 10 meters) wind speed.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recefo0wPwPsMZbLN"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude time height10m CMIP7:longitude latitude time2 height10m,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m s-1 CMIP7:null,\n",
+    "Provenance": "DCPP [DCPP-mon]",
+    "Temporal Shape": [
+      "recLkfM3DEviZi55e"
+    ],
+    "Cell Methods": [
+      "reciJ5K9FFJO5StB8"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "DCPP",
+      "PAMIP"
+    ],
+    "CMIP7 Variable Groups": "DCPP_Essential",
+    "Rank by File Count": "274",
+    "Rank by Volume": "793",
+    "Rank by Submissions": "593",
+    "UID": "fee11078-5270-11e6-bffa-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recxB3pIKqRXfH8Ua"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "m s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.sfcWindmax.tstat-h10m-hxy-u.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "height"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Multi-annual-to-decadal predictability of the Earth System and risk assessment of climate extremes",
+    "Experiment Groups (from Opportunity)": "dcpp, historical, picontrol, climate_extreme, dcpp-cmip6-exps",
+    "List of Experiments": "dcppB-forecast-cmip6, esm-hist, historical, esm-piControl, piControl, amip, hist-aer, hist-GHG, hist-nat, scen7-mc, esm-scen7-mc, dcppA-hindcast, dcppB-forecast, dcppA-assim",
+    "Dimensions": "longitude, latitude, time2, height10m",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "sfcWindmax_tstat-h10m-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "sfcWindmax"
+  },
+  "resolved_data": {
+    "cf_standard_name": "wind_speed",
+    "variable_root_name": "sfcWindmax",
+    "units": "",
+    "realm": ""
+  }
+}

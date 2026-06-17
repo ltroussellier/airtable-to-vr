@@ -1,0 +1,74 @@
+{
+  "record_id": "recNLrS3aAgp37Hbf",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.evspsblveg",
+    "Physical Parameter": [
+      "recfph4Didj1vDCN7"
+    ],
+    "CF Standard Name (from MIP Variables)": "water_evaporation_flux_from_canopy",
+    "Title": "Daily water evaporation flux from canopy",
+    "Description": "The same as the current variable evspsblveg but defined on daily timescales.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Theme": [
+      "Land & land-ice"
+    ],
+    "Land & land-ice author team review": "In progress",
+    "CMIP7 Variable Groups": "temperature_variability_daily_highpriority",
+    "UID": "83bbfbaf-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-05T20:47:11.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "land.evspsblveg.tavg-u-hxy-u.day.GLB",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Diagnosing temperature variability and extremes",
+    "Experiment Groups (from Opportunity)": "temperature_variability_opportunity, scenarios, highresmip2-ia",
+    "List of Experiments": "1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, historical, dcppB-forecast-cmip6, g7-1p5K-sai, piControl, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "Branded Variable Name": "evspsblveg_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "evspsblveg"
+  },
+  "resolved_data": {
+    "cf_standard_name": "water_evaporation_flux_from_canopy",
+    "variable_root_name": "evspsblveg",
+    "units": "",
+    "realm": ""
+  }
+}

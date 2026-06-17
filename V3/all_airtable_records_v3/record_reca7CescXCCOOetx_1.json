@@ -1,0 +1,77 @@
+{
+  "record_id": "reca7CescXCCOOetx",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "fx.lon",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recTpaEvK5lqXUstL"
+    ],
+    "CF Standard Name (from MIP Variables)": "longitude",
+    "Title": "Longitude",
+    "Description": "Longitude is positive eastward; its units of degree\\_east (or equivalent) indicate this explicitly. In a latitude-longitude system defined with respect to a rotated North Pole, the standard name of grid\\_longitude should be used instead of longitude. Grid longitude is positive in the grid-eastward direction, but its units should be plain degree.\n",
+    "Spatial Shape": [
+      "rec7Lk3SNdOoDkLtc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recO8PgOt8B5JyaRn"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recI0zNLshg0PYm41"
+    ],
+    "Processing Note": "Note that the CF convention and CMOR2 require that this field will be included in each file that contains a variable that is a function of the \"site\" dimension, so there is no need to save this field by itself.  It is included here simply to indicate that longitudes should be stored for the site grid in each file written.\nCHANGE SINCE CMIP6: compound name,\n",
+    "Provenance": "CFsubhr ((isd.003))",
+    "Temporal Shape": [
+      "recWkMQsqHF3CzF86"
+    ],
+    "Cell Methods": [
+      "recTDdIgvBP9Nno7Z"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "CMIP7 Variable Groups": "cfmip_subhr, CFMIP_cfSites",
+    "UID": "a95605f6-817c-11e6-a4e2-5404a60d96b5",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recUFLshlImy2iWmL"
+    ],
+    "Link to Ranking": [
+      "reczGEHeHP8xQEEzR"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.00011999999999999999,
+    "Units (from Physical Parameter)": [
+      "degrees_east"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmos.lon.ti-u-hxys-u.fx.GLB",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "120",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "site",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "lon_ti-u-hxys-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "lon"
+  },
+  "resolved_data": {
+    "cf_standard_name": "longitude",
+    "variable_root_name": "lon",
+    "units": "",
+    "realm": ""
+  }
+}

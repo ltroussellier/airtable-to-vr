@@ -1,0 +1,56 @@
+{
+  "standard_name": {
+    "mole_concentration_of_zooplankton_expressed_as_carbon_in_sea_water": {
+      "units": "mol m-3",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "zooc": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ol-hxy-sea": {
+              "brand_description": "sum of zooplankton carbon component concentrations\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "olevel",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello volume: volcello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ol",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        },
+        "zoocos": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-ols-hxy-sea": {
+              "brand_description": "sum of zooplankton carbon component concentrations\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "osurf"
+              ],
+              "cell_methods": "area: mean where sea time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "ols",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

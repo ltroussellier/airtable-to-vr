@@ -1,0 +1,7 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "h2m",
+  "type": "vertical_label",
+  "regex": "^h2m$",
+  "description": "Vertical label: h2m"
+}

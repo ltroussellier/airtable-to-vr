@@ -1,0 +1,71 @@
+{
+  "record_id": "recmEj15h9X9ugktG",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Odec.hfbasin",
+    "Min Rank": "1649",
+    "Physical Parameter": [
+      "recghJkH9l2M7UNjc"
+    ],
+    "CF Standard Name (from MIP Variables)": "northward_ocean_heat_transport",
+    "Title": "Northward Ocean Heat Transport",
+    "Description": "Contains contributions from all physical processes affecting the northward heat transport, including resolved advection, parameterized advection, lateral diffusion, etc. Diagnosed here as a function of latitude and basin.   Use Celsius for temperature scale.\n",
+    "Spatial Shape": [
+      "recqRWhcszcN9wxYj"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8V3mckONBDqVvp"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rectHjXyV1w1WxoU0"
+    ],
+    "Processing Note": "For models which do not have a Cartesian lat-long grid, this transport can be approximated as thetransport across zig-zag paths corresponding to latitudes with spacing between latitudes appropriate tothe model's resolution, as is done for the ocean meridional overturning mass streamfunction.\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: sum (comment: basin sum [along zig-zag grid path]) depth: sum time: mean CMIP7:longitude: sum (basin sum [along zig-zag grid path]) depth: sum time: mean,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:W CMIP7:null,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: sum (comment: basin sum [along zig-zag grid path]) depth: sum time: mean CMIP7:depth: longitude: sum where sea (along a zig-zag grid path spanning a basin)  time: mean,\n",
+    "Provenance": "Odec ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpQntI8Rj92dKKQ"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5"
+    ],
+    "Rank by File Count": "1649",
+    "Rank by Volume": "1834",
+    "Rank by Submissions": "1681",
+    "UID": "4795e390-bb0b-11e6-8316-5980f7b176d1",
+    "CMIP7 Frequency": [
+      "recL1Cc1KX7qeYwxD"
+    ],
+    "Link to Ranking": [
+      "recMcQsPHin9wR5FJ"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 7e-06,
+    "Units (from Physical Parameter)": [
+      "W"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean.hfbasin..dec.",
+    "Temporal Sampling Rate": "1",
+    "Horizontal Mesh": "7",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "latitude, basin, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "hfbasin"
+  },
+  "resolved_data": {
+    "cf_standard_name": "northward_ocean_heat_transport",
+    "variable_root_name": "hfbasin",
+    "units": "",
+    "realm": ""
+  }
+}

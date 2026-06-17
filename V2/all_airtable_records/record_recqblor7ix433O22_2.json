@@ -1,0 +1,108 @@
+{
+  "record_id": "recqblor7ix433O22",
+  "status": "error",
+  "validation_issues": [
+    "processing_error: 1 validation error for BrandedVariable\ncf_standard_name\n  Input should be a valid string [type=string_type, input_value=['recaXWeiPGfAR7GNF'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+  ],
+  "raw_fields": {
+    "CMIP6 Compound Name": "IyrAnt.licalvf",
+    "Link to Ranking": [
+      "rec9W4Q0R8OqgdMu0"
+    ],
+    "Physical Parameter": [
+      "recN9zAG6VhX0Q0c6"
+    ],
+    "Title": "Land Ice Calving Flux",
+    "Description": "Loss of ice mass resulting from iceberg calving. Computed as the rate of mass loss by the ice shelf (in kg s-1) divided by the horizontal area of the ice sheet (m2) in the grid box.\n",
+    "Spatial Shape": [
+      "rec4ERFQgE8nFxLWz"
+    ],
+    "Type": "real",
+    "CMIP6 Table (legacy)": [
+      "rec5klVzV8yg3hBIR"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recc8bqJ92peHil1C"
+    ],
+    "UID": "d5b453da-c78d-11e6-9b25-5404a60d96b5",
+    "Processing Note": "CHANGE SINCE CMIP6 in Modeling Realm - CMIP6:landIce CMIP7:ocean,\n",
+    "Provenance": "ISMIP6 [IyrAnt]",
+    "Temporal Shape": [
+      "recSB2o8CFnYvmz3P"
+    ],
+    "Cell Methods": [
+      "recN0gGrGc02ItTSq"
+    ],
+    "Cell Measures": [
+      "recHHf3wLkWMEkXdS"
+    ],
+    "CMIP7 Variable Groups": [
+      "recnkFJnKj775GQAf"
+    ],
+    "Temporal Sampling Rate": 10,
+    "Horizontal Mesh": 40000,
+    "Vertical Dimension": 1,
+    "Size": 0.39999999999999997,
+    "Modelling Realm - Primary": [
+      "reciCWqLml00LpGnx"
+    ],
+    "Min Rank in CMIP6 download statistics": [
+      9999
+    ],
+    "CF Standard Name (from Physical Parameter)": [
+      "recaXWeiPGfAR7GNF"
+    ],
+    "Physical Parameter Status": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": [
+      "recV4Z5CcaAXCAvIq"
+    ],
+    "CMIP7 Frequency": [
+      "recXiJRKz8CffdqG2"
+    ],
+    "Experiment Groups (from Opportunity)": [
+      "reckpVQitN1RJq1vO",
+      "rec35UPGFy5CEzsGK",
+      "rec5rAW3WG7TiUlRi",
+      "recWGd1fwbr9YhBMA"
+    ],
+    "Variable Status": "CMIP6 CMOR variable",
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "List of Experiments": [
+      "recneeglnOfEBbcEx",
+      "recm5z2AQBFUz3KGb",
+      "recYdW8WxvA4tuWLQ",
+      "recBl38sIXE3wAI3M",
+      "reco8hRl7ZPMzUx14",
+      "recX1h4cJFpESOUYk",
+      "recNKMC34ENdJOyLQ",
+      "rec9b2LirbXsE0FOT",
+      "recKla8fYlWsDnBJP",
+      "recAWXufdKC343bDO",
+      "recVyFosAoGF50Y7s",
+      "recBQG193V5gH7nF4",
+      "rechhoOdy6FTRYhSN",
+      "recYIKwPXy28RI0Sm",
+      "recCOFxrigPKNw6IH",
+      "recg41XRjGaoRQong",
+      "recrHmwJ1SrFxtBbc",
+      "rec0KRGZsNEruEeeC",
+      "recoH7846lX43Fmac",
+      "recvmVtoQKim8YTIx",
+      "recOmLZL8jjjrRFHm",
+      "recf0Y1yypl8cpDwp",
+      "recgG3k3qumao8oud",
+      "recOsWqiDvsuMYuun",
+      "recu1khU2L7SmD5BW",
+      "recl1K0BXvgQjMCI8"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "landIce.yr.licalvf_tavg-u-hxy-is",
+    "Branded Variable Name": "licalvf_tavg-u-hxy-is",
+    "Dimensions": "xant, yant, time"
+  },
+  "resolved_data": {}
+}

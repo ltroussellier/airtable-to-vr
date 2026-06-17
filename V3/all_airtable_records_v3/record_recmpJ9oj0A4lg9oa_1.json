@@ -1,0 +1,85 @@
+{
+  "record_id": "recmpJ9oj0A4lg9oa",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.gppLut",
+    "Min Rank": "593",
+    "Physical Parameter": [
+      "rec1R0SH1SUsr3VAG"
+    ],
+    "CF Standard Name (from MIP Variables)": "gross_primary_productivity_of_biomass_expressed_as_carbon",
+    "Title": "Gross Primary Production on Land-Use Tile as Carbon Mass Flux [kgC m-2 s-1]",
+    "Description": "The rate of synthesis of biomass from inorganic precursors by autotrophs (\"producers\") expressed as the mass of carbon which it contains. For example, photosynthesis in plants or phytoplankton. The producers also respire some of this biomass and the difference is referred to as the net primary production. Reported on land-use tiles.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "recVCnmShdwvU82wX"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude landUse time CMIP7:longitude latitude time landUse,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LUMIP [Lmon_Lut]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "rec21IG54SX56WBv8"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LUMIP"
+    ],
+    "CMIP7 Variable Groups": "landuse",
+    "Rank by File Count": "631",
+    "Rank by Volume": "1150",
+    "Rank by Submissions": "593",
+    "UID": "d22d8a9e-4a9f-11e6-b84e-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recAMWsS3x07HhN6o"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 32.832,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "land.gpp.tavg-u-hxy-lus.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Land use change",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, lmip",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, land-hist",
+    "Dimensions": "longitude, latitude, landUse, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "gpp_tavg-u-hxy-lus",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "gpp"
+  },
+  "resolved_data": {
+    "cf_standard_name": "gross_primary_productivity_of_biomass_expressed_as_carbon",
+    "variable_root_name": "gppLut",
+    "units": "",
+    "realm": ""
+  }
+}

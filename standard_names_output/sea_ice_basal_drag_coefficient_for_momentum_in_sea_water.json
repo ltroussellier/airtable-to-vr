@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "sea_ice_basal_drag_coefficient_for_momentum_in_sea_water": {
+      "units": "1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "sidragbot": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-si": {
+              "brand_description": "Oceanic drag coefficient that is used to calculate the oceanic momentum drag on sea ice.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sea_ice (mask=siconc)",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "si",
+              "realm": "seaice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

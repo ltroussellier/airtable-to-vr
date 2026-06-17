@@ -1,0 +1,72 @@
+{
+  "record_id": "recD42yRfkVfjb1lB",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Omon.msftyzsmpa",
+    "Min Rank": "1727",
+    "Physical Parameter": [
+      "recXDmbzrrYln5Pik"
+    ],
+    "CF Standard Name (from MIP Variables)": "ocean_meridional_overturning_mass_streamfunction_due_to_parameterized_submesoscale_eddy_advection",
+    "Title": "Ocean Y Overturning Mass Streamfunction Due to Parameterized Submesoscale Advection",
+    "Description": "Report only if there is a submesoscale eddy parameterization.\n",
+    "Spatial Shape": [
+      "receDU0UG8Nabr4KI"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec9Zbn8ytd54M3RI"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Function of Y, Z, basin. For a model with a cartesian latxlon grid, this is the same as the \"Ocean Meridional Overturning Mass Streamfunction\" (msftmzsmpa) and should in this case be omitted. \nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: sum (comment: basin sum [along zig-zag grid path]) depth: sum time: mean CMIP7:longitude: sum (basin sum [along zig-zag grid path]) depth: sum time: mean,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg s-1 CMIP7:null,\nCHANGE SINCE CMIP6 in Cell Methods - CMIP6:longitude: sum (comment: basin sum [along zig-zag grid path]) depth: sum time: mean CMIP7:depth: longitude: sum where sea (along a zig-zag grid path spanning a basin)  time: mean,\n",
+    "Provenance": "Omon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpQntI8Rj92dKKQ"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CMIP5",
+      "DAMIP"
+    ],
+    "Rank by File Count": "1727",
+    "Rank by Volume": "1774",
+    "Rank by Submissions": "1765",
+    "UID": "baa5c44e-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recEZV5mPafzxvoEY"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 6,
+    "Units (from Physical Parameter)": [
+      "kg s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean...mon.",
+    "Table Section (CMIP6)": "Omon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "1000",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "latitude, olevel, basin, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "ocean_meridional_overturning_mass_streamfunction_due_to_parameterized_submesoscale_eddy_advection",
+    "variable_root_name": "msftyzsmpa",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "effective_radius_of_convective_cloud_liquid_water_particles_at_convective_liquid_water_cloud_top": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "reffcclwtop": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-ccl": {
+              "brand_description": "Droplets are liquid only.  This is the effective radius \"as seen from space\" over convective liquid cloudy portion of grid cell.  This is the value from uppermost model layer with liquid cloud or, if available, or for some models it is the sum over all liquid cloud tops, no matter where they occur, as long as they are seen from the top of the atmosphere. Reported values are weighted by total liquid cloud top fraction of  (as seen from TOA) each time sample when computing monthly mean.daily data, separated to large-scale clouds, convective clouds. If any of the cloud is from more than one process (i.e. shallow convection), please provide them separately.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where convective_cloud (weighted by area of upper-most convective liquid water cloud layer)",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "ccl",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

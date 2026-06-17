@@ -1,0 +1,84 @@
+{
+  "record_id": "recKp0BfjIevholUM",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.aod550volso4",
+    "Physical Parameter": [
+      "recM2uGA40VQ8o52b"
+    ],
+    "CF Standard Name (from MIP Variables)": "stratosphere_optical_thickness_due_to_volcanic_ambient_aerosol_particles",
+    "Title": "Monthly Aerosol Optical Depth at 550nm Due to Stratospheric Volcanic Aerosols",
+    "Description": "This is the monthly averaged aerosol optical thickness at 550 nm due to stratospheric volcanic sulphate aerosols\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Coordinates": [
+      "recVQ30MzTql01p6s"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec2ZlMmpB0BNZT2U"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Comments": [
+      "recgilLNmogqgIW3d"
+    ],
+    "Theme": [
+      "Atmosphere"
+    ],
+    "Atmosphere author team review": "In progress",
+    "Cross-thematic group review comment": "FOC - looks okay!",
+    "CMIP7 Variable Groups": "DAMIP_monthly",
+    "UID": "83bbfbe2-7f07-11ef-9308-b1dd71e64bec",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-06T15:43:02.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "1E-09"
+    ],
+    "CMIP7 Compound Name": "atmos.aod550volso4.tavg-u-hxy-u.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "CF Standard Name (from Coordinates)": [
+      "radiation_wavelength"
+    ],
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Detection and Attribution",
+    "Experiment Groups (from Opportunity)": "damip_experiment_group",
+    "List of Experiments": "1pctCO2, 1pctCO2-bgc, 1pctCO2-rad, abrupt-4xCO2, amip, amip-p4k, amip-piForcing, esm-hist, esm-piControl, hist-aer, hist-GHG, hist-nat, hist-piAer, hist-piAQ, historical, dcppB-forecast-cmip6, piClim-anthro, piControl",
+    "Dimensions": "longitude, latitude, time, lambda550nm",
+    "Status": "New",
+    "Branded Variable Name": "aod550volso4_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "aod550volso4"
+  },
+  "resolved_data": {
+    "cf_standard_name": "stratosphere_optical_thickness_due_to_volcanic_ambient_aerosol_particles",
+    "variable_root_name": "aod550volso4",
+    "units": "",
+    "realm": ""
+  }
+}

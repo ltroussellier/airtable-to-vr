@@ -1,0 +1,73 @@
+{
+  "record_id": "recPvGig15SRE8gZS",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oclim.difvmbo",
+    "Min Rank": "9999",
+    "Physical Parameter": [
+      "recHosLwVyXTmRr3f"
+    ],
+    "CF Standard Name (from MIP Variables)": "ocean_vertical_momentum_diffusivity_due_to_background",
+    "Title": "Ocean Vertical Momentum Diffusivity Due to Background",
+    "Description": "Vertical/dianeutral diffusivity applied to momentum due to the background (i.e. caused by a time invariant imposed field which may be either constant over the globe or spatially varying, depending on the ocean model used).\n",
+    "Spatial Shape": [
+      "recc6uQw5RAS1YKKc"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recoYVnixKA3seVcC"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec3ufFr1BKCMhQP4"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in CMIP7 Frequency - CMIP6:monC CMIP7:mon, CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: mean time: mean within years time: mean over years CMIP7:area: mean where sea time: mean within years time: mean over years,\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:m2 s-1 CMIP7:null,\n",
+    "Provenance": "Oclim ((isd.003))",
+    "Temporal Shape": [
+      "recLkfM3DEviZi55e"
+    ],
+    "Cell Methods": [
+      "recnSauaAzN5AcbyB"
+    ],
+    "Cell Measures": [
+      "recxdGFHrfcEVyUXq"
+    ],
+    "Priority 3 (CMIP6 - OLD)": [
+      "CMIP5"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "VIACSAB"
+    ],
+    "UID": "baabe63a-e5dd-11e5-8482-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "rec0ZGw5Yq9vNEneB"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 41.04,
+    "Units (from Physical Parameter)": [
+      "m2 s-1"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "ocean...mon.",
+    "Temporal Sampling Rate": "12",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "50",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, olevel, time2",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "ocean_vertical_momentum_diffusivity_due_to_background",
+    "variable_root_name": "difvmbo",
+    "units": "",
+    "realm": ""
+  }
+}

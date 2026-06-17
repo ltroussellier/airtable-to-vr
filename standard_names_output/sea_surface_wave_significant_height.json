@@ -1,0 +1,54 @@
+{
+  "standard_name": {
+    "sea_surface_wave_significant_height": {
+      "units": "m",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "swhmax": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hxy-sea": {
+              "brand_description": "Highest value of the significant wave height simulated within a given time range (e.g., daily or monthly). The significant wave height (swh) is derived from the wave spectrum using spectral moments. Specifically, swh is four times the square root of the integral over all directions and all frequencies of the two-dimensional wave spectrum.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+              ],
+              "cell_methods": "area: mean where sea time: point",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        },
+        "swh": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tpt-u-hxy-sea": {
+              "brand_description": "Average height of the highest one-third of waves present in the sea state, incorporating both wind-sea and swell waves. This is a key parameter for describing wave energy and is derived from the wave spectrum using spectral moments. Specifically, this parameter is four times the square root of the integral over all directions and all frequencies of the two-dimensional wave spectrum.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+              ],
+              "cell_methods": "area: mean where sea time: point",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tpt",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "standard_name": {
+    "isccp_cloud_area_fraction": {
+      "units": "%",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "clisccpSouth30": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p7c-hxy-air": {
+              "brand_description": "Percentage cloud cover in optical depth categories.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev7c",
+                "tau",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p7c",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        },
+        "clisccp": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-p7c-hxy-air": {
+              "brand_description": "Percentage cloud cover in optical depth categories.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "plev7c",
+                "tau",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where air",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "p7c",
+              "horizontal_label": "hxy",
+              "area_label": "air",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

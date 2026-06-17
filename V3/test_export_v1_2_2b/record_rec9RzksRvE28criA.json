@@ -1,0 +1,66 @@
+{
+  "record_id": "rec9RzksRvE28criA",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Oday.friver",
+    "Physical Parameter": [
+      "recREiAAxzAC3flXR"
+    ],
+    "CF Standard Name (from MIP Variables)": "water_flux_into_sea_water_from_rivers",
+    "Title": "Water Flux into Sea Water from Rivers",
+    "Description": "computed as the river flux of water into the ocean divided by the area of the ocean portion of the grid cell.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recRcscycoMRHxCPV"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "Report on native horizontal grid.\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Ocean & sea-ice"
+    ],
+    "CMIP7 Variable Groups": "DynDownscale_day",
+    "UID": "83bbfb8d-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Created": "2024-09-22T17:51:14.000Z",
+    "Size": 249.66,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "ocean.friver..day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "New",
+    "variableRootDD (from Physical Parameter)": "friver"
+  },
+  "resolved_data": {
+    "cf_standard_name": "water_flux_into_sea_water_from_rivers",
+    "variable_root_name": "friver",
+    "units": "",
+    "realm": ""
+  }
+}

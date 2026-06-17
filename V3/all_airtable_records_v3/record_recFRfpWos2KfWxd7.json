@@ -1,0 +1,69 @@
+{
+  "record_id": "recFRfpWos2KfWxd7",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.thetao",
+    "Physical Parameter": [
+      "recyAqTPD6j0xPXtS"
+    ],
+    "CF Standard Name (from MIP Variables)": "sea_water_potential_temperature",
+    "Title": " 17C Depth of Isosurface of Sea Water Potential Temperature ",
+    "Description": "The depth of the 17\u00b0C isosurface of sea water potential temperature serves as the threshold for the survival of various fish species.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec2ZlMmpB0BNZT2U"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "Similar to t20d, but in 17C\n",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Theme": [
+      "Impacts & adaptation",
+      "Ocean & sea-ice"
+    ],
+    "Impacts & adaptation author team review": "In progress",
+    "Ocean & sea-ice author team review": "In progress",
+    "CMIP7 Variable Groups": "fish_model_expand_mon",
+    "UID": "83bbfbde-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Created": "2024-09-14T06:57:39.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "degC"
+    ],
+    "CMIP7 Compound Name": "ocean.thetao..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "thetao"
+  },
+  "resolved_data": {
+    "cf_standard_name": "sea_water_potential_temperature",
+    "variable_root_name": "thetao",
+    "units": "",
+    "realm": ""
+  }
+}

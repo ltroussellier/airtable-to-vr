@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "tavg",
+  "type": "temporal_label",
+  "drs_name": "tavg",
+  "description": "Temporal label: tavg",
+  "label": "tavg"
+}

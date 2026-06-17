@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_nanophytoplankton": {
+      "units": "mol m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "intppnano": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "Vertically integrated total primary (organic carbon) production by nanophytoplankton.\n\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea depth: sum where sea (over entire ocean column) time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

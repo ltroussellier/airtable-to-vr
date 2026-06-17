@@ -1,0 +1,33 @@
+{
+  "standard_name": {
+    "atmosphere_mass_of_air_per_unit_area": {
+      "units": "kg m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "airmass": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-al-hxy-u": {
+              "brand_description": "The mass of air in an atmospheric layer.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+              ],
+              "cell_methods": "area: time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "al",
+              "horizontal_label": "hxy",
+              "area_label": "u",
+              "realm": "aerosol"
+            }
+          }
+        }
+      }
+    }
+  }
+}

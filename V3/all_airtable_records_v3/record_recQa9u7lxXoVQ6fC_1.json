@@ -1,0 +1,82 @@
+{
+  "record_id": "recQa9u7lxXoVQ6fC",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.flashrate",
+    "Min Rank": "1295",
+    "Physical Parameter": [
+      "recVbuRvtZB4LKUDN"
+    ],
+    "CF Standard Name (from MIP Variables)": "frequency_of_lightning_flashes_per_unit_area",
+    "Title": "Lightning Flash Rate",
+    "Description": "Lightning Flash Rate\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recHwMqwlLHC0aSSU"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:km-2 s-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "PMIP [PMIP-Amon-02]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "PMIP"
+    ],
+    "CMIP7 Variable Groups": "impact_energy_damaging_other",
+    "Rank by File Count": "1416",
+    "Rank by Volume": "1432",
+    "Rank by Submissions": "1295",
+    "UID": "6f691c58-9acb-11e6-b7ee-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recVEa4Ja4e0TFLqp"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "km-2 s-1"
+    ],
+    "CMIP7 Compound Name": "atmosChem.flashrate.tavg-u-hxy-u.mon.GLB",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Energy System Impacts",
+    "Experiment Groups (from Opportunity)": "impact_climserv_core_expt, scenarios, scenarios_extensions-low-medium-high, highresmip2-ia",
+    "List of Experiments": "hist-aer, hist-GHG, hist-nat, dcppB-forecast-cmip6, land-hist, g7-1p5K-sai, esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, scen7-hc-ext, scen7-mc-ext, scen7-lc-ext, esm-scen7-hc-ext, esm-scen7-mc-ext, esm-scen7-lc-ext, hist-1950, highresSST-pxxkpat, highres-future-xxx",
+    "Dimensions": "longitude, latitude, time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "flashrate_tavg-u-hxy-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "flashrate"
+  },
+  "resolved_data": {
+    "cf_standard_name": "frequency_of_lightning_flashes_per_unit_area",
+    "variable_root_name": "flashrate",
+    "units": "",
+    "realm": ""
+  }
+}

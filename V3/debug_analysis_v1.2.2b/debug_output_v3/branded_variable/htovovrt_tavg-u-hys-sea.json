@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "htovovrt_tavg-u-hys-sea",
+  "type": "branded_variable",
+  "drs_name": "htovovrt_tavg-u-hys-sea",
+  "cf_standard_name": "northward_ocean_heat_transport_due_to_overturning",
+  "cf_units": "W",
+  "cf_sn_status": "approved",
+  "variable_root_name": "htovovrt",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-u-hys-sea",
+  "description": "From all advective mass transport processes, resolved and parameterized.\n",
+  "dimensions": [
+    "latitude",
+    "basin",
+    "time"
+  ],
+  "cell_methods": "recpQntI8Rj92dKKQ",
+  "cell_measures": "",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Omon.htovovrt",
+  "temporal_label": "tavg",
+  "vertical_label": "u",
+  "horizontal_label": "hys",
+  "area_label": "sea",
+  "bn_status": "accepted"
+}

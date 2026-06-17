@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "fddtalk_",
+  "type": "branded_variable",
+  "drs_name": "fddtalk_",
+  "cf_standard_name": "integral_wrt_depth_of_tendency_of_sea_water_alkalinity_expressed_as_mole_equivalent",
+  "cf_units": "mol m-2 s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "fddtalk",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "vertical integral of net time rate of change of total alkalinity\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "olayer100m"
+  ],
+  "cell_methods": "recKzuX76gEb2JnHA",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Omon.fddtalk",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "vegHeightCrop_",
+  "type": "branded_variable",
+  "drs_name": "vegHeightCrop_",
+  "cf_standard_name": "canopy_height",
+  "cf_units": "m",
+  "cf_sn_status": "approved",
+  "variable_root_name": "vegHeightCrop",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Vegetation height averaged over the crop fraction of a grid cell.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "reciKnzSdlizSXox0",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.vegHeightCrop",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

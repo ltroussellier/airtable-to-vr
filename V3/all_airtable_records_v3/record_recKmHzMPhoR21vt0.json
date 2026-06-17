@@ -1,0 +1,72 @@
+{
+  "record_id": "recKmHzMPhoR21vt0",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eday.mrfsofr",
+    "Min Rank": "689",
+    "Physical Parameter": [
+      "rec9UN3d7s3MZP15g"
+    ],
+    "CF Standard Name (from MIP Variables)": "mass_fraction_of_frozen_water_in_soil_moisture",
+    "Title": "Average Layer Fraction of Frozen Moisture",
+    "Description": "mass\\_fraction\\_of\\_frozen\\_water\\_in\\_soil\\_layer\n",
+    "Spatial Shape": [
+      "rec4PzMqaxeaIzKGE"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recq5P0gfywXKDYa0"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recWpQtQIpPLIAtCr"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LS3MIP [LWday]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recK5h5qF1LqdRUw4"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LS3MIP"
+    ],
+    "Rank by File Count": "1092",
+    "Rank by Volume": "689",
+    "Rank by Submissions": "1295",
+    "UID": "d228b96a-4a9f-11e6-b84e-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recjrJCVpIi2Lkcar"
+    ],
+    "Link to Ranking": [
+      "recejJZYOH32UOzQ9"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 1497.96,
+    "Units (from Physical Parameter)": [
+      "1"
+    ],
+    "CMIP7 Compound Name": "land...day.",
+    "Temporal Sampling Rate": "3650",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "6",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, sdepth, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mass_fraction_of_frozen_water_in_soil_moisture",
+    "variable_root_name": "mrfsofr",
+    "units": "",
+    "realm": ""
+  }
+}

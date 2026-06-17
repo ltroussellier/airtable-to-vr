@@ -1,0 +1,73 @@
+{
+  "record_id": "recovDdjXagyNYuJ0",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Emon.opottempmint",
+    "Min Rank": "727",
+    "Physical Parameter": [
+      "recvFin5xXtXwzZy5"
+    ],
+    "CF Standard Name (from MIP Variables)": "integral_wrt_depth_of_product_of_potential_temperature_and_sea_water_density",
+    "Title": "Integral with Respect to Depth of Product of Sea Water Density and Potential Temperature",
+    "Description": "Integral over the full ocean depth of the product of sea water density and potential temperature.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec00NBKAFDv8GUDs"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recrLqA1rK7eGzn3I"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:degC kg m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "FAFMIP [fafOmon]",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recpJFt9qlhSX8odm"
+    ],
+    "Cell Measures": [
+      "recdWlLVgWuRs0LGa"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "FAFMIP"
+    ],
+    "Rank by File Count": "949",
+    "Rank by Volume": "1025",
+    "Rank by Submissions": "727",
+    "UID": "8b9dbfe8-4a5b-11e6-9cd2-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recdLApTDQQFR6Tgy"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 8.208,
+    "Units (from Physical Parameter)": [
+      "degC kg m-2"
+    ],
+    "CMIP7 Compound Name": "ocean.opottempmint..mon.",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "opottempmint"
+  },
+  "resolved_data": {
+    "cf_standard_name": "integral_wrt_depth_of_product_of_potential_temperature_and_sea_water_density",
+    "variable_root_name": "opottempmint",
+    "units": "",
+    "realm": ""
+  }
+}

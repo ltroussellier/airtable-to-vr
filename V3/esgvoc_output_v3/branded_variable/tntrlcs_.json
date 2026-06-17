@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "tntrlcs_",
+  "type": "branded_variable",
+  "drs_name": "tntrlcs_",
+  "cf_standard_name": "tendency_of_air_temperature_due_to_longwave_heating_assuming_clear_sky",
+  "cf_units": "K s-1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "tntrlcs",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "clear-sky longwave heating rates\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "alevel",
+    "time"
+  ],
+  "cell_methods": "recikI5axFizPaxLg",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "AERmon.tntrlcs",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

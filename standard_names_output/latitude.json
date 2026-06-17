@@ -1,0 +1,30 @@
+{
+  "standard_name": {
+    "latitude": {
+      "units": "degrees_north",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "lat": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "ti-u-hs-u": {
+              "brand_description": "Latitude is positive northward; its units of degree\\_north (or equivalent) indicate this explicitly. In a latitude-longitude system defined with respect to a rotated North Pole, the standard name of grid\\_latitude should be used instead of latitude. Grid latitude is positive in the grid-northward direction, but its units should be plain degree.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "site"
+              ],
+              "cell_methods": "area: point",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "ti",
+              "vertical_label": "u",
+              "horizontal_label": "hs",
+              "area_label": "u",
+              "realm": "atmos"
+            }
+          }
+        }
+      }
+    }
+  }
+}

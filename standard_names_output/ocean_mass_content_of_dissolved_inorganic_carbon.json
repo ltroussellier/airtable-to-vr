@@ -1,0 +1,32 @@
+{
+  "standard_name": {
+    "ocean_mass_content_of_dissolved_inorganic_carbon": {
+      "units": "kg m-2",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "intdic": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-sea": {
+              "brand_description": "Vertically integrated DIC\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where sea depth: sum where sea (over entire ocean column) time: mean",
+              "cell_measures": "area: areacello",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "sea",
+              "realm": "ocnbgchem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "standard_name": {
+    "surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration": {
+      "units": "kg m-2 s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "raShrub": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-shb": {
+              "brand_description": "Total RA of shrubs in the grid cell\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where shrubs (mask=shrubFrac)",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "shb",
+              "realm": "land"
+            }
+          }
+        },
+        "ra": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-lnd": {
+              "brand_description": "Carbon mass flux per unit area into atmosphere due to autotrophic respiration on land (respiration by producers) [see rh for heterotrophic production]\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: mean where land time: mean",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "lnd",
+              "realm": "land"
+            }
+          }
+        },
+        "raGrass": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-ng": {
+              "brand_description": "Total RA of grass in the grid cell\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where natural_grasses (mask=grassFrac)",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "ng",
+              "realm": "land"
+            }
+          }
+        },
+        "raTree": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-tree": {
+              "brand_description": "Total RA of trees in the grid cell\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where trees (mask=treeFrac)",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "tree",
+              "realm": "land"
+            }
+          }
+        },
+        "raVgt": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-multi": {
+              "brand_description": "Carbon mass flux per unit area into atmosphere due to autotrophic respiration on land (respiration by producers) [see rh for heterotrophic production]. Calculated on vegetation type.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "vegtype",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sector",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "multi",
+              "realm": "land"
+            }
+          }
+        },
+        "raLut": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hxy-multi": {
+              "brand_description": "Carbon mass flux per unit area into atmosphere due to autotrophic respiration on land (respiration by producers) [see rh for heterotrophic production]. Calculated on land-use tiles.\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "longitude",
+                "latitude",
+                "landuse",
+                "time"
+              ],
+              "cell_methods": "area: time: mean where sector",
+              "cell_measures": "area: areacella",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hxy",
+              "area_label": "multi",
+              "realm": "land"
+            }
+          }
+        }
+      }
+    }
+  }
+}

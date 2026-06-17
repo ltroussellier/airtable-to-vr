@@ -1,0 +1,67 @@
+{
+  "record_id": "recIWmudXPgTkx7nj",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "E1hr.pr_dup",
+    "Physical Parameter": [
+      "recWrFmeU5w0UHLC7"
+    ],
+    "CF Standard Name (from MIP Variables)": "precipitation_flux",
+    "Title": "Hourly precipitation rate at the surface",
+    "Description": "Hourly precipitation rate at the surface.\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1vuRxiDTnZkFOZ"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recgaMbMOhCao3mR3"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "rec69t92SVfwHuF4X"
+    ],
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "rec5XdFZJqmV9cmq8"
+    ],
+    "Theme": [
+      "Impacts & adaptation"
+    ],
+    "Impacts & adaptation author team review": "In progress",
+    "UID": "83bbfbc6-7f07-11ef-9308-b1dd71e64bec",
+    "CMIP7 Frequency": [
+      "reciPhcxeakNVntJ9"
+    ],
+    "Created": "2024-09-13T20:14:57.000Z",
+    "Size": 5991.84,
+    "Units (from Physical Parameter)": [
+      "kg m-2 s-1"
+    ],
+    "CMIP7 Compound Name": "atmos.pr..1hr.",
+    "Conditional": true,
+    "Disambiguation": "_dup",
+    "Temporal Sampling Rate": "87600",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, time",
+    "Status": "Rejected",
+    "variableRootDD (from Physical Parameter)": "pr"
+  },
+  "resolved_data": {
+    "cf_standard_name": "precipitation_flux",
+    "variable_root_name": "pr_dup",
+    "units": "",
+    "realm": ""
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "record_id": "recVizojMrbrWndJE",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Amon.ch4global",
+    "Min Rank": "440",
+    "Physical Parameter": [
+      "recTt1WccS0oAgIVL"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_fraction_of_methane_in_air",
+    "Title": "Global Mean Mole Fraction of CH4",
+    "Description": "Global Mean Mole Fraction of CH4\n",
+    "Spatial Shape": [
+      "recoDb6p8Qjm7VaLZ"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recHwMqwlLHC0aSSU"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec2ZlMmpB0BNZT2U"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "For some simulations (e.g., prescribed concentration pi-control run), this will not vary from one year to the next, and so report instead the variable described in the next table entry.  If CH4 is spatially nonuniform, omit this field, but report Mole Fraction of CH4 (see the table entry before the previous one).  Are these the preferred units or should it be a unitless fraction?  Should this field be reported instead on model levels?  Or should we also require either the vertically integrated mole fraction (or mass?) of this species or the vertically integrated globally averaged mole fraction (or mass?)?\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1.00E-09 CMIP7:1E-09, CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:height: sum (through atmospheric column) area: sum time: mean,\nCHANGE SINCE CMIP6 in Modeling Realm - primary - CMIP6:atmos, atmosChem CMIP7:atmosChem, CHANGE SINCE CMIP6 in Cell Methods - CMIP6:area: time: mean CMIP7:height: area: time: mean (with all samples weighted by the number of moles of air in the sample),\nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:1.00E-09 CMIP7:null,\n",
+    "Provenance": "Amon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recHPGp1dp3zQLoyO"
+    ],
+    "Comments": [
+      "recnJHVsBJj7TYWHM"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "CFMIP",
+      "CMIP",
+      "CMIP5",
+      "PMIP"
+    ],
+    "CMIP7 Variable Groups": "REJECTED-CFMIP_baseline, CFMIP-monthly",
+    "Rank by File Count": "536",
+    "Rank by Volume": "1744",
+    "Rank by Submissions": "440",
+    "UID": "baa9e22c-e5dd-11e5-8482-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recpQFSH3hNvgVPrl"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 0.00011999999999999999,
+    "Units (from Physical Parameter)": [
+      "1E-09"
+    ],
+    "Flag - variable change since CMIP6": true,
+    "CMIP7 Compound Name": "atmosChem.ch4.tavg-u-hm-u.mon.GLB",
+    "Conditional": true,
+    "Table Section (CMIP6)": "Amon_oth",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "1",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "\"Clouds, circulation and climate sensitivity: baseline\", \"Clouds, circulation and climate sensitivity: extension for process-level studies\"",
+    "Experiment Groups (from Opportunity)": "deck, fast-track_cfmip, cfmip-additional-nonfasttrack, cfmip_amip_amip4K, cfmip-additional-nonfasttrack",
+    "List of Experiments": "1pctCO2, abrupt-4xCO2, amip, esm-hist, esm-piControl, historical, piClim-4xCO2, piClim-anthro, piClim-control, piControl, abrupt-0p5CO2, abrupt-2xCO2, amip-p4k, amip-piForcing, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb, amip, amip-p4k, amip-m4K, amip-p4K-SST-rad, amip-p4K-SST-turb",
+    "Dimensions": "time",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "ch4_tavg-u-hm-u",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "ch4"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_fraction_of_methane_in_air",
+    "variable_root_name": "ch4global",
+    "units": "",
+    "realm": ""
+  }
+}

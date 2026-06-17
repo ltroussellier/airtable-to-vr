@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "wtd_",
+  "type": "branded_variable",
+  "drs_name": "wtd_",
+  "cf_standard_name": "water_table_depth",
+  "cf_units": "m",
+  "cf_sn_status": "approved",
+  "variable_root_name": "wtd",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Depth is the vertical distance below the surface. The water table is the surface below which the soil is saturated with water such that all pore spaces are filled.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "recK5h5qF1LqdRUw4",
+  "cell_measures": "recQUAec9Wk1HPC86",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.wtd",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

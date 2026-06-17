@@ -1,0 +1,28 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "sichl_",
+  "type": "branded_variable",
+  "drs_name": "sichl_",
+  "cf_standard_name": "sea_ice_mass_content_of_ice_algae_expressed_as_chlorophyll",
+  "cf_units": "kg m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "sichl",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Vertically-integrated content of Chl-a in ice algae, expressed as kg of Chl-a per square meter of sea ice.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time"
+  ],
+  "cell_methods": "rec6WpCn4CHN7jaHK",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "SIday.sichl",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

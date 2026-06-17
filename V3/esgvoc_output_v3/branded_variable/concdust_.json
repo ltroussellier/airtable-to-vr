@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "concdust_",
+  "type": "branded_variable",
+  "drs_name": "concdust_",
+  "cf_standard_name": "mass_concentration_of_dust_dry_aerosol_particles_in_air",
+  "cf_units": "kg m-3",
+  "cf_sn_status": "approved",
+  "variable_root_name": "concdust",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Mass concentration means mass per unit volume and is used in the construction mass\\_concentration\\_of\\_X\\_in\\_Y, where X is a material constituent of Y. A chemical species denoted by X may be described by a single term such as \"nitrogen\" or a phrase such as \"nox\\_expressed\\_as\\_nitrogen\". \"Aerosol\" means the system of suspended liquid or solid particles in air (except cloud droplets) and their carrier gas, the air itself. Aerosol particles take up ambient water (a process known as hygroscopic growth) depending on the relative humidity and the composition of the particles. \"Dry aerosol particles\" means aerosol particles without any water uptake.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "alevel",
+    "time"
+  ],
+  "cell_methods": "recikI5axFizPaxLg",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.concdust",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

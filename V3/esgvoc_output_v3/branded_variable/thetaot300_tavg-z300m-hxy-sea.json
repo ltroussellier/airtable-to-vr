@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "thetaot300_tavg-z300m-hxy-sea",
+  "type": "branded_variable",
+  "drs_name": "thetaot300_tavg-z300m-hxy-sea",
+  "cf_standard_name": "sea_water_potential_temperature",
+  "cf_units": "degC",
+  "cf_sn_status": "approved",
+  "variable_root_name": "thetaot300",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "tavg-z300m-hxy-sea",
+  "description": "Upper 300m, 2D field\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "depth300m"
+  ],
+  "cell_methods": "rec0nBIieb6uLXIJ4",
+  "cell_measures": "recdWlLVgWuRs0LGa",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "Emon.thetaot300",
+  "temporal_label": "tavg",
+  "vertical_label": "z300m",
+  "horizontal_label": "hxy",
+  "area_label": "sea",
+  "bn_status": "accepted"
+}

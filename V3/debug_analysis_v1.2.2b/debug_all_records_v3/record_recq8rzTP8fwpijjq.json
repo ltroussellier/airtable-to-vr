@@ -1,0 +1,85 @@
+{
+  "record_id": "recq8rzTP8fwpijjq",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "Eyr.cProductLut",
+    "Min Rank": "1368",
+    "Physical Parameter": [
+      "recc1v8pfkbR6VQKG"
+    ],
+    "CF Standard Name (from MIP Variables)": "carbon_mass_content_of_forestry_and_agricultural_products",
+    "Title": "Wood and Agricultural Product Pool Carbon Associated with Land-Use Tiles",
+    "Description": "Anthropogenic pools associated with land use tiles into which harvests and cleared carbon are deposited before release into atmosphere PLUS any remaining anthropogenic pools that may be associated with lands which were converted into land use tiles during reported period. Examples of products include paper, cardboard, timber for construction, and crop harvest for food or fuel. Does NOT include residue which is deposited into soil or litter; end of year values (not annual mean).\n",
+    "Spatial Shape": [
+      "rec1eFSEpR5EWjdLK"
+    ],
+    "Extra Dimensions": [
+      "recVCnmShdwvU82wX"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "rec1FHywIMmMk6vhK"
+    ],
+    "CMIP6 Table (legacy)": [
+      "recwNELZxd5JxjLty"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recctMYFPKJT1cwmA"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Dimensions - CMIP6:longitude latitude landUse time1 CMIP7:longitude latitude time1 landUse,\n \nCHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:kg m-2 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "LUMIP [Lyr_Lut]",
+    "Temporal Shape": [
+      "rec5ZPGemyHnH3yno"
+    ],
+    "Cell Methods": [
+      "rec8fAdhzzz5JKAI8"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "LUMIP"
+    ],
+    "CMIP7 Variable Groups": "landuse",
+    "Rank by File Count": "1368",
+    "Rank by Volume": "1750",
+    "Rank by Submissions": "1599",
+    "UID": "3e26d502-b89b-11e6-be04-ac72891c3257",
+    "Opportunity Status (from CMIP7 Variable Groups)": [
+      "Accepted"
+    ],
+    "CMIP7 Frequency": [
+      "recA1qN7icAyT6MZz"
+    ],
+    "Link to Ranking": [
+      "recnvn2OuDuyLvpmc"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 2.7359999999999998,
+    "Units (from Physical Parameter)": [
+      "kg m-2"
+    ],
+    "CMIP7 Compound Name": "land.cProduct.tpt-u-hxy-lus.yr.GLB",
+    "Temporal Sampling Rate": "10",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "1",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Opportunity (from CMIP7 Variable Groups)": "Land use change",
+    "Experiment Groups (from Opportunity)": "historical, scenarios, lmip",
+    "List of Experiments": "esm-hist, historical, scen7-vlloc, scen7-hc, scen7-vlhoc, scen7-mlc, scen7-mc, scen7-lc, esm-scen7-hc, esm-scen7-mc, esm-scen7-mlc, esm-scen7-lc, esm-scen7-vlloc, esm-scen7-vlhoc, land-hist",
+    "Dimensions": "longitude, latitude, landUse, time1",
+    "Status": "CMIP6 CMOR variable",
+    "Branded Variable Name": "cProduct_tpt-u-hxy-lus",
+    "Region": "GLB",
+    "variableRootDD (from Physical Parameter)": "cProduct"
+  },
+  "resolved_data": {
+    "cf_standard_name": "carbon_mass_content_of_forestry_and_agricultural_products",
+    "variable_root_name": "cProductLut",
+    "units": "",
+    "realm": ""
+  }
+}

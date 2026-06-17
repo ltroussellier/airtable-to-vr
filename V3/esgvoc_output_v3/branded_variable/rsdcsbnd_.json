@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "rsdcsbnd_",
+  "type": "branded_variable",
+  "drs_name": "rsdcsbnd_",
+  "cf_standard_name": "downwelling_shortwave_flux_in_air_assuming_clear_sky",
+  "cf_units": "W m-2",
+  "cf_sn_status": "approved",
+  "variable_root_name": "rsdcsbnd",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "Calculated with aerosols but without clouds. This is a standard clear-sky calculation\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "time",
+    "height2m"
+  ],
+  "cell_methods": "recob5edAUZgh8jPS",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "E3hrPt.rsdcsbnd",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}

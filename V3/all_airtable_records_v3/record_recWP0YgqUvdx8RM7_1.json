@@ -1,0 +1,73 @@
+{
+  "record_id": "recWP0YgqUvdx8RM7",
+  "status": "valid",
+  "validation_issues": [],
+  "raw_fields": {
+    "CMIP6 Compound Name": "AERmon.c2h2",
+    "Min Rank": "590",
+    "Physical Parameter": [
+      "recevamiEVjtpKHZk"
+    ],
+    "CF Standard Name (from MIP Variables)": "mole_fraction_of_ethyne_in_air",
+    "Title": "C2H2 Volume Mixing Ratio",
+    "Description": "Mole fraction is used in the construction mole\\_fraction\\_of\\_X\\_in\\_Y, where X is a material constituent of Y.\n",
+    "Spatial Shape": [
+      "rece7NrwMj9ACYd39"
+    ],
+    "Type": "real",
+    "Modeling Realm - Primary": [
+      "recjb4fDOeMVN8oID"
+    ],
+    "CMIP6 Table (legacy)": [
+      "rec8PrPg7U6V50s1D"
+    ],
+    "CMIP6 Frequency (legacy)": [
+      "recGp9oKeOMHqgxqG"
+    ],
+    "Processing Note": "CHANGE SINCE CMIP6 in Units (from Physical Parameter) - CMIP6:mol mol-1 CMIP7:null,\n Changes since reverted/fixed. Variable now matches CMIP6 definition.\n",
+    "Provenance": "AERmon ((isd.003))",
+    "Temporal Shape": [
+      "recF1jvxHxPzKHG62"
+    ],
+    "Cell Methods": [
+      "recikI5axFizPaxLg"
+    ],
+    "Cell Measures": [
+      "recb1V00ayWZnmm79"
+    ],
+    "Priority 1 (CMIP6) -- OLD": [
+      "AerChemMIP"
+    ],
+    "Rank by File Count": "1628",
+    "Rank by Volume": "590",
+    "Rank by Submissions": "1681",
+    "UID": "19be6d72-81b1-11e6-92de-ac72891c3257",
+    "CMIP7 Frequency": [
+      "recvYBsXyo4ucD3Dv"
+    ],
+    "Link to Ranking": [
+      "recv2gTYGCdw9dROy"
+    ],
+    "Created": "2024-06-05T21:04:17.000Z",
+    "Size": 492.47999999999996,
+    "Units (from Physical Parameter)": [
+      "mol mol-1"
+    ],
+    "CMIP7 Compound Name": "aerosol...mon.",
+    "Table Section (CMIP6)": "AERmon-3d",
+    "Temporal Sampling Rate": "120",
+    "Horizontal Mesh": "68400",
+    "Vertical Dimension": "60",
+    "Status (from Physical Parameter)": [
+      "Existing physical parameter"
+    ],
+    "Dimensions": "longitude, latitude, alevel, time",
+    "Status": "Rejected"
+  },
+  "resolved_data": {
+    "cf_standard_name": "mole_fraction_of_ethyne_in_air",
+    "variable_root_name": "c2h2",
+    "units": "",
+    "realm": ""
+  }
+}

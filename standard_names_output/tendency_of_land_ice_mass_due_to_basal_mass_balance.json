@@ -1,0 +1,30 @@
+{
+  "standard_name": {
+    "tendency_of_land_ice_mass_due_to_basal_mass_balance": {
+      "units": "kg s-1",
+      "sn_status": "approved",
+      "variable_root_name": {
+        "tendlibmassbf": {
+          "var_def_qualifier": "",
+          "branding_suffix": {
+            "tavg-u-hm-is": {
+              "brand_description": "Antarctica\n",
+              "bn_status": "accepted",
+              "dimensions": [
+                "time"
+              ],
+              "cell_methods": "area: sum where ice_sheet time: mean",
+              "cell_measures": "",
+              "history": ": registered",
+              "temporal_label": "tavg",
+              "vertical_label": "u",
+              "horizontal_label": "hm",
+              "area_label": "is",
+              "realm": "landice"
+            }
+          }
+        }
+      }
+    }
+  }
+}

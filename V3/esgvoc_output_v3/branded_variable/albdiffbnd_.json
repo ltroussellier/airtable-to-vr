@@ -1,0 +1,29 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "albdiffbnd_",
+  "type": "branded_variable",
+  "drs_name": "albdiffbnd_",
+  "cf_standard_name": "surface_diffuse_shortwave_hemispherical_reflectance",
+  "cf_units": "1",
+  "cf_sn_status": "approved",
+  "variable_root_name": "albdiffbnd",
+  "var_def_qualifier": "",
+  "branding_suffix_name": "",
+  "description": "The fraction of the surface diffuse downwelling shortwave radiation flux which is reflected. If the diffuse radiation is isotropic, this term is equivalent to the integral of surface bidirectional reflectance over all incident angles and over all outgoing angles in the hemisphere above the surface. Reported in spectral frequency bands.\n",
+  "dimensions": [
+    "longitude",
+    "latitude",
+    "spectband",
+    "time1"
+  ],
+  "cell_methods": "recGEN8vTgVCovQPt",
+  "cell_measures": "recb1V00ayWZnmm79",
+  "history": ": registered",
+  "realm": "",
+  "cmip6_compound_name": "E3hrPt.albdiffbnd",
+  "temporal_label": "",
+  "vertical_label": "",
+  "horizontal_label": "",
+  "area_label": "",
+  "bn_status": "accepted"
+}
